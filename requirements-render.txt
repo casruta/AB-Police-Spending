@@ -1,0 +1,4 @@
+# Optional dependencies for the PDF and offline HTML. Also install Pandoc and Chromium.
+lxml==6.1.1
+playwright==1.62.0
+PyMuPDF==1.26.6
