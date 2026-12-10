@@ -1,0 +1,23 @@
+{
+  "as_of": "2026-12-10",
+  "release": "2026-11-26",
+  "statscan_table": "10-10-0005-01",
+  "vector": "v116700235",
+  "coordinate": "10.2.11",
+  "selected_function": "Police services [7031]",
+  "source_citation": "https://doi.org/10.25318/1010000501-eng",
+  "full_table_url": "https://www150.statcan.gc.ca/n1/tbl/csv/10100005-eng.zip",
+  "wds_url": "https://www150.statcan.gc.ca/t1/wds/rest/getDataFromVectorsAndLatestNPeriods",
+  "wds_post": [
+    {
+      "vectorId": 116700235,
+      "latestN": 18
+    }
+  ],
+  "alberta_disclosure_source": "https://open.alberta.ca/opendata/grant-disclosure",
+  "sha256": {
+    "alberta_government_policing_grant_rows.csv": "180bdd9cb9a901f46bd1b821ea8281fa4f1aa93148bc0d89677ad784a013586c",
+    "statcan_10100005_20261126.zip": "7795416f54365b9165f25fb844487004e12979b530beaae402015bc645993564",
+    "statcan_v116700235_wds.json": "a086d0fc4ad21c7d848225e702a8e733e83309be2a2949960ffea6b50a5c482f"
+  }
+}

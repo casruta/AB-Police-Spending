@@ -1,0 +1,98 @@
+{
+  "2014": {
+    "source_url": "https://open.alberta.ca/dataset/faef5592-9ea0-4b60-92db-79a8a9673fe5/resource/3a822e71-4dc9-41da-8147-cc693a4e2829/download/tbf-grants-disclosure-2014-15.csv",
+    "sha256": "509bd99a40c00ab27972de226353f9003b3d56182711c940c36ea3df4178e146",
+    "encoding": "utf-8-sig",
+    "records_selected": 100,
+    "file_data_records": 126592,
+    "nominal_cash_cad": "82596886"
+  },
+  "2015": {
+    "source_url": "https://open.alberta.ca/dataset/faef5592-9ea0-4b60-92db-79a8a9673fe5/resource/73f0fc9b-de26-49d1-a6d2-26a150e20c9d/download/tbf-grants-disclosure-2015-16.csv",
+    "sha256": "81efe780e66ee65891766a7e100eb35860f1a6894c1e2c59a72b8de70a7afaaa",
+    "encoding": "utf-8-sig",
+    "records_selected": 100,
+    "file_data_records": 139394,
+    "nominal_cash_cad": "84652376"
+  },
+  "2016": {
+    "source_url": "https://open.alberta.ca/dataset/faef5592-9ea0-4b60-92db-79a8a9673fe5/resource/8b6af39d-5815-4e5d-9a4f-29c7f4bf63a5/download/tbf-grants-disclosure-2016-17.csv",
+    "sha256": "cc2afc2cb635a2837f17439a6ca757f0f650cfb5e34a4ffdff67ddffd8a05d13",
+    "encoding": "utf-8-sig",
+    "records_selected": 101,
+    "file_data_records": 156182,
+    "nominal_cash_cad": "85980844"
+  },
+  "2017": {
+    "source_url": "https://open.alberta.ca/dataset/faef5592-9ea0-4b60-92db-79a8a9673fe5/resource/ee66f4db-2668-4faf-a208-1d426a6fb580/download/tbf-grants-disclosure-2017-18.csv",
+    "sha256": "9916d6f3575e4ca284824804879afab99ffdc25bd2a92427f2bd89d68391ee6b",
+    "encoding": "utf-8-sig",
+    "records_selected": 101,
+    "file_data_records": 162325,
+    "nominal_cash_cad": "86597984"
+  },
+  "2018": {
+    "source_url": "https://open.alberta.ca/dataset/faef5592-9ea0-4b60-92db-79a8a9673fe5/resource/abf3ef21-8a22-418a-bf8f-7d93b9ec6da5/download/tbf-grants-disclosure-2018-19.csv",
+    "sha256": "eaeefa9471aef8f20f2dda29d184392d669e3c7d1f7abe3edef86753c17c98d1",
+    "encoding": "utf-8-sig",
+    "records_selected": 102,
+    "file_data_records": 165601,
+    "nominal_cash_cad": "87458072"
+  },
+  "2019": {
+    "source_url": "https://open.alberta.ca/dataset/faef5592-9ea0-4b60-92db-79a8a9673fe5/resource/bd6f09bc-5db3-46ec-959c-e30a0b1d09f3/download/tbf-grants-disclosure-2019-20.csv",
+    "sha256": "d625bfa224971607ba7ae0a31a12a010300987a66386df920190b8648ffdd906",
+    "encoding": "utf-8-sig",
+    "records_selected": 204,
+    "file_data_records": 163536,
+    "nominal_cash_cad": "88207926"
+  },
+  "2020": {
+    "source_url": "https://open.alberta.ca/dataset/faef5592-9ea0-4b60-92db-79a8a9673fe5/resource/ef6f0f85-7f5e-449e-8a54-3d45e37f3dc4/download/tbf-grants-disclosure-2020-21.csv",
+    "sha256": "6355221c6dc2a72bedcea568e00b2cf146ce6b963f7d9b400fc9ebf8a00189ed",
+    "encoding": "utf-8-sig",
+    "records_selected": 208,
+    "file_data_records": 237073,
+    "nominal_cash_cad": "89760600"
+  },
+  "2021": {
+    "source_url": "https://open.alberta.ca/dataset/faef5592-9ea0-4b60-92db-79a8a9673fe5/resource/bda2903e-8106-47be-824e-2b22636c8a05/download/tbf-grants-disclosure-2021-22.csv",
+    "sha256": "a710b9783e4761e76460aba5d4c1b1c43c906bbdbace94e796cbf5f3e936eb20",
+    "encoding": "utf-8-sig",
+    "records_selected": 1,
+    "file_data_records": 198714,
+    "nominal_cash_cad": "89760600"
+  },
+  "2022": {
+    "source_url": "https://open.alberta.ca/dataset/faef5592-9ea0-4b60-92db-79a8a9673fe5/resource/a9a92ce7-c005-418d-a411-b663254c601a/download/tbf-grants-disclosure-2022-23.csv",
+    "sha256": "1c3fc88a93def48b02a242534a5b860fa7d6a60920a00d64e0626c8b0b79650f",
+    "encoding": "utf-8-sig",
+    "records_selected": 1,
+    "file_data_records": 166138,
+    "nominal_cash_cad": "89519792"
+  },
+  "2023": {
+    "source_url": "https://open.alberta.ca/dataset/faef5592-9ea0-4b60-92db-79a8a9673fe5/resource/0c7e93c1-1c28-460d-92eb-f6934e9ba4a8/download/tbf-grants-disclosure-2023-24.csv",
+    "sha256": "841d47c9e884ed77af30d0f9b4e222232cd15e8a41295008f0c98c1498c3e909",
+    "encoding": "cp1252",
+    "records_selected": 1,
+    "file_data_records": 150850,
+    "nominal_cash_cad": "90703336.940"
+  },
+  "2024": {
+    "source_url": "https://open.alberta.ca/dataset/faef5592-9ea0-4b60-92db-79a8a9673fe5/resource/f4197a5a-b3c3-4045-b2ce-7f77d700935f/download/tbf-grants-disclosure-2024-25.csv",
+    "sha256": "80fba61a60bf1782dff35ec4e20c62e26e94afd8efaa224d02b687f0275cbdbb",
+    "encoding": "cp1252",
+    "records_selected": 2,
+    "file_data_records": 139816,
+    "nominal_cash_cad": "90761696.000"
+  },
+  "2025": {
+    "source_url": "https://open.alberta.ca/dataset/faef5592-9ea0-4b60-92db-79a8a9673fe5/resource/1e95ba75-b4b1-44df-9426-988d60b6cff7/download/tbf-grants-disclosure-2025-26.csv",
+    "sha256": "c3c61b734be5816b263b2515749520370e59c769a3684d8c04a387ed2c6a5f65",
+    "encoding": "utf-8-sig",
+    "records_selected": 2,
+    "file_data_records": 180468,
+    "nominal_cash_cad": "93006525.47"
+  }
+}

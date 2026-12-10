@@ -1,0 +1,28 @@
+[
+  {
+    "id": "35100183",
+    "release": "2026-07-22",
+    "retrieved": "2026-12-10",
+    "table_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510018301",
+    "archive_url": "https://www150.statcan.gc.ca/n1/tbl/csv/35100183-eng.zip",
+    "archive_bytes": 301536463,
+    "archive_sha256": "6ded4ac04c9e1219701758e7e20b6d9bc9ac03b1927c43e6622fb5e039bd48e7",
+    "filename": "ucr_extract.csv.gz",
+    "extract_rows": 43422,
+    "extract_sha256": "e3c6f293144ee9a977c8283db454f79909aae886e021cdfd89b5824d3d2e3cf0",
+    "table_metadata_sha256": "7f06363fd989fe40d031990a5c2535f4affad2f92f84e9cd0923e8ec2be50fe7"
+  },
+  {
+    "id": "35100190",
+    "release": "2026-07-22",
+    "retrieved": "2026-12-10",
+    "table_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510019001",
+    "archive_url": "https://www150.statcan.gc.ca/n1/tbl/csv/35100190-eng.zip",
+    "archive_bytes": 1304098,
+    "archive_sha256": "4b4d8a41f2de09664f31b115691b559f8a5fccc1518661f8d6668d1575924c5a",
+    "filename": "csi_extract.csv.gz",
+    "extract_rows": 252,
+    "extract_sha256": "017a83812d04bade95a7c5bbd7f9d317889d399e35cd0fa4181b0a9146d82a52",
+    "table_metadata_sha256": "d3961ac02b2d44e759de11d4e460647c06b80b8d7cc32a7dad732ba390520615"
+  }
+]

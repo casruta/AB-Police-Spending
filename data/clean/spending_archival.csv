@@ -1,0 +1,9 @@
+year,service_excluding_commission_cad,commission_cad,program_including_commission_cad,source_summary_scope_uncertain_cad,source_id,scope_note
+1999,123629000,749000,124378000,,gov2005,Police Service and Commission reported separately
+2000,130542000,634000,131176000,,gov2005,Police Service and Commission reported separately
+2001,142049000,338000,142387000,,gov2005,Police Service and Commission reported separately
+2002,153016000,351000,153367000,,gov2005,Police Service and Commission reported separately
+2003,164815000,646000,165461000,,gov2005,Police Service and Commission reported separately
+2004,176823000,531000,177354000,,gov2005,Police Service and Commission reported separately
+2005,191912000,813000,192725000,,council2006,Service calculated as total including grants minus Commission
+2006,,,,203170000,budget2008,Police Service summary value; Commission scope not separable from this source

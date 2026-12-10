@@ -1,0 +1,484 @@
+city,year,ucr_code,violation,count,rate_per_100k,count_vector,rate_vector
+Alberta,2019,110,Homicide,100,2.30,v71824708,v71824709
+Alberta,2019,120,Total other violations causing death,2,0.05,v71824778,v71824779
+Alberta,2019,1210,Attempted murder,53,1.22,v71824820,v71824821
+Alberta,2019,1300,"Sexual offence which occurred prior to January 4, 1983",48,1.10,v1210506888,v1210506889
+Alberta,2019,1310,"Sexual assault, level 3, aggravated",27,0.62,v71824834,v71824835
+Alberta,2019,1320,"Sexual assault, level 2, weapon or bodily harm",79,1.81,v71824848,v71824849
+Alberta,2019,1330,"Sexual assault, level 1",3870,88.86,v71824862,v71824863
+Alberta,2019,130,Total sexual violations against children,1396,32.05,v71824876,v71824877
+Alberta,2019,1410,"Assault, level 3, aggravated",835,19.17,v71824946,v71824947
+Alberta,2019,1420,"Assault, level 2, weapon or bodily harm",9373,215.21,v71824960,v71824961
+Alberta,2019,1430,"Assault, level 1",24752,568.31,v71824974,v71824975
+Alberta,2019,135,Total assaults against a peace officer,1555,35.70,v71827732,v71827733
+Alberta,2019,140,Total other assaults,249,5.72,v71824988,v71824989
+Alberta,2019,150,"Total firearms, use of, discharge, pointing",567,13.02,v71825044,v71825045
+Alberta,2019,160,Total robbery,3651,83.83,v71825100,v71825101
+Alberta,2019,510,Total forcible confinement or kidnapping,534,12.26,v71827746,v71827747
+Alberta,2019,170,Total abduction,69,1.58,v71825156,v71825157
+Alberta,2019,1620,Extortion,437,10.03,v71825240,v71825241
+Alberta,2019,1625,Criminal harassment,2212,50.79,v71825254,v71825255
+Alberta,2019,1627,Uttering threats,9162,210.36,v71825268,v71825269
+Alberta,2019,1626,Indecent/Harassing communications,3844,88.26,v71825282,v71825283
+Alberta,2019,190,Total offences in relation to sexual services,208,4.78,v107867566,v107867567
+Alberta,2019,180,Total other violent violations,683,15.68,v71825296,v71825297
+Alberta,2020,110,Homicide,141,3.20,v71824708,v71824709
+Alberta,2020,120,Total other violations causing death,11,0.25,v71824778,v71824779
+Alberta,2020,1210,Attempted murder,62,1.41,v71824820,v71824821
+Alberta,2020,1300,"Sexual offence which occurred prior to January 4, 1983",41,0.93,v1210506888,v1210506889
+Alberta,2020,1310,"Sexual assault, level 3, aggravated",25,0.57,v71824834,v71824835
+Alberta,2020,1320,"Sexual assault, level 2, weapon or bodily harm",103,2.34,v71824848,v71824849
+Alberta,2020,1330,"Sexual assault, level 1",3516,79.77,v71824862,v71824863
+Alberta,2020,130,Total sexual violations against children,1455,33.01,v71824876,v71824877
+Alberta,2020,1410,"Assault, level 3, aggravated",919,20.85,v71824946,v71824947
+Alberta,2020,1420,"Assault, level 2, weapon or bodily harm",10466,237.46,v71824960,v71824961
+Alberta,2020,1430,"Assault, level 1",23279,528.17,v71824974,v71824975
+Alberta,2020,135,Total assaults against a peace officer,1697,38.50,v71827732,v71827733
+Alberta,2020,140,Total other assaults,189,4.29,v71824988,v71824989
+Alberta,2020,150,"Total firearms, use of, discharge, pointing",774,17.56,v71825044,v71825045
+Alberta,2020,160,Total robbery,2950,66.93,v71825100,v71825101
+Alberta,2020,510,Total forcible confinement or kidnapping,431,9.78,v71827746,v71827747
+Alberta,2020,170,Total abduction,48,1.09,v71825156,v71825157
+Alberta,2020,1620,Extortion,603,13.68,v71825240,v71825241
+Alberta,2020,1625,Criminal harassment,2379,53.98,v71825254,v71825255
+Alberta,2020,1627,Uttering threats,9655,219.06,v71825268,v71825269
+Alberta,2020,1626,Indecent/Harassing communications,4469,101.40,v71825282,v71825283
+Alberta,2020,190,Total offences in relation to sexual services,105,2.38,v107867566,v107867567
+Alberta,2020,180,Total other violent violations,817,18.54,v71825296,v71825297
+Alberta,2021,110,Homicide,118,2.66,v71824708,v71824709
+Alberta,2021,120,Total other violations causing death,8,0.18,v71824778,v71824779
+Alberta,2021,1210,Attempted murder,47,1.06,v71824820,v71824821
+Alberta,2021,1300,"Sexual offence which occurred prior to January 4, 1983",42,0.95,v1210506888,v1210506889
+Alberta,2021,1310,"Sexual assault, level 3, aggravated",21,0.47,v71824834,v71824835
+Alberta,2021,1320,"Sexual assault, level 2, weapon or bodily harm",105,2.37,v71824848,v71824849
+Alberta,2021,1330,"Sexual assault, level 1",4370,98.61,v71824862,v71824863
+Alberta,2021,130,Total sexual violations against children,1906,43.01,v71824876,v71824877
+Alberta,2021,1410,"Assault, level 3, aggravated",868,19.59,v71824946,v71824947
+Alberta,2021,1420,"Assault, level 2, weapon or bodily harm",11145,251.49,v71824960,v71824961
+Alberta,2021,1430,"Assault, level 1",23811,537.31,v71824974,v71824975
+Alberta,2021,135,Total assaults against a peace officer,1655,37.35,v71827732,v71827733
+Alberta,2021,140,Total other assaults,223,5.03,v71824988,v71824989
+Alberta,2021,150,"Total firearms, use of, discharge, pointing",835,18.84,v71825044,v71825045
+Alberta,2021,160,Total robbery,2878,64.94,v71825100,v71825101
+Alberta,2021,510,Total forcible confinement or kidnapping,504,11.37,v71827746,v71827747
+Alberta,2021,170,Total abduction,32,0.72,v71825156,v71825157
+Alberta,2021,1620,Extortion,737,16.63,v71825240,v71825241
+Alberta,2021,1625,Criminal harassment,2692,60.75,v71825254,v71825255
+Alberta,2021,1627,Uttering threats,9674,218.30,v71825268,v71825269
+Alberta,2021,1626,Indecent/Harassing communications,4629,104.46,v71825282,v71825283
+Alberta,2021,190,Total offences in relation to sexual services,99,2.23,v107867566,v107867567
+Alberta,2021,180,Total other violent violations,931,21.01,v71825296,v71825297
+Alberta,2022,110,Homicide,119,2.64,v71824708,v71824709
+Alberta,2022,120,Total other violations causing death,9,0.20,v71824778,v71824779
+Alberta,2022,1210,Attempted murder,57,1.26,v71824820,v71824821
+Alberta,2022,1300,"Sexual offence which occurred prior to January 4, 1983",40,0.89,v1210506888,v1210506889
+Alberta,2022,1310,"Sexual assault, level 3, aggravated",15,0.33,v71824834,v71824835
+Alberta,2022,1320,"Sexual assault, level 2, weapon or bodily harm",105,2.33,v71824848,v71824849
+Alberta,2022,1330,"Sexual assault, level 1",4236,93.87,v71824862,v71824863
+Alberta,2022,130,Total sexual violations against children,1566,34.70,v71824876,v71824877
+Alberta,2022,1410,"Assault, level 3, aggravated",884,19.59,v71824946,v71824947
+Alberta,2022,1420,"Assault, level 2, weapon or bodily harm",11551,255.96,v71824960,v71824961
+Alberta,2022,1430,"Assault, level 1",25645,568.28,v71824974,v71824975
+Alberta,2022,135,Total assaults against a peace officer,1584,35.10,v71827732,v71827733
+Alberta,2022,140,Total other assaults,205,4.54,v71824988,v71824989
+Alberta,2022,150,"Total firearms, use of, discharge, pointing",1019,22.58,v71825044,v71825045
+Alberta,2022,160,Total robbery,3016,66.83,v71825100,v71825101
+Alberta,2022,510,Total forcible confinement or kidnapping,458,10.15,v71827746,v71827747
+Alberta,2022,170,Total abduction,49,1.09,v71825156,v71825157
+Alberta,2022,1620,Extortion,1184,26.24,v71825240,v71825241
+Alberta,2022,1625,Criminal harassment,2764,61.25,v71825254,v71825255
+Alberta,2022,1627,Uttering threats,9930,220.04,v71825268,v71825269
+Alberta,2022,1626,Indecent/Harassing communications,4981,110.38,v71825282,v71825283
+Alberta,2022,190,Total offences in relation to sexual services,77,1.71,v107867566,v107867567
+Alberta,2022,180,Total other violent violations,946,20.96,v71825296,v71825297
+Alberta,2023,110,Homicide,117,2.50,v71824708,v71824709
+Alberta,2023,120,Total other violations causing death,12,0.26,v71824778,v71824779
+Alberta,2023,1210,Attempted murder,56,1.19,v71824820,v71824821
+Alberta,2023,1300,"Sexual offence which occurred prior to January 4, 1983",36,0.77,v1210506888,v1210506889
+Alberta,2023,1310,"Sexual assault, level 3, aggravated",15,0.32,v71824834,v71824835
+Alberta,2023,1320,"Sexual assault, level 2, weapon or bodily harm",129,2.75,v71824848,v71824849
+Alberta,2023,1330,"Sexual assault, level 1",4327,92.29,v71824862,v71824863
+Alberta,2023,130,Total sexual violations against children,1517,32.36,v71824876,v71824877
+Alberta,2023,1410,"Assault, level 3, aggravated",905,19.30,v71824946,v71824947
+Alberta,2023,1420,"Assault, level 2, weapon or bodily harm",12903,275.20,v71824960,v71824961
+Alberta,2023,1430,"Assault, level 1",27730,591.44,v71824974,v71824975
+Alberta,2023,135,Total assaults against a peace officer,1798,38.35,v71827732,v71827733
+Alberta,2023,140,Total other assaults,242,5.16,v71824988,v71824989
+Alberta,2023,150,"Total firearms, use of, discharge, pointing",1084,23.12,v71825044,v71825045
+Alberta,2023,160,Total robbery,3321,70.83,v71825100,v71825101
+Alberta,2023,510,Total forcible confinement or kidnapping,489,10.43,v71827746,v71827747
+Alberta,2023,170,Total abduction,51,1.09,v71825156,v71825157
+Alberta,2023,1620,Extortion,1575,33.59,v71825240,v71825241
+Alberta,2023,1625,Criminal harassment,2956,63.05,v71825254,v71825255
+Alberta,2023,1627,Uttering threats,10321,220.13,v71825268,v71825269
+Alberta,2023,1626,Indecent/Harassing communications,4975,106.11,v71825282,v71825283
+Alberta,2023,190,Total offences in relation to sexual services,88,1.88,v107867566,v107867567
+Alberta,2023,180,Total other violent violations,1219,26.00,v71825296,v71825297
+Alberta,2024,110,Homicide,99,2.02,v71824708,v71824709
+Alberta,2024,120,Total other violations causing death,17,0.35,v71824778,v71824779
+Alberta,2024,1210,Attempted murder,70,1.43,v71824820,v71824821
+Alberta,2024,1300,"Sexual offence which occurred prior to January 4, 1983",23,0.47,v1210506888,v1210506889
+Alberta,2024,1310,"Sexual assault, level 3, aggravated",14,0.29,v71824834,v71824835
+Alberta,2024,1320,"Sexual assault, level 2, weapon or bodily harm",131,2.67,v71824848,v71824849
+Alberta,2024,1330,"Sexual assault, level 1",4020,81.89,v71824862,v71824863
+Alberta,2024,130,Total sexual violations against children,1504,30.64,v71824876,v71824877
+Alberta,2024,1410,"Assault, level 3, aggravated",879,17.91,v71824946,v71824947
+Alberta,2024,1420,"Assault, level 2, weapon or bodily harm",12886,262.50,v71824960,v71824961
+Alberta,2024,1430,"Assault, level 1",28264,575.76,v71824974,v71824975
+Alberta,2024,135,Total assaults against a peace officer,1869,38.07,v71827732,v71827733
+Alberta,2024,140,Total other assaults,201,4.09,v71824988,v71824989
+Alberta,2024,150,"Total firearms, use of, discharge, pointing",982,20.00,v71825044,v71825045
+Alberta,2024,160,Total robbery,3247,66.14,v71825100,v71825101
+Alberta,2024,510,Total forcible confinement or kidnapping,511,10.41,v71827746,v71827747
+Alberta,2024,170,Total abduction,45,0.92,v71825156,v71825157
+Alberta,2024,1620,Extortion,1416,28.84,v71825240,v71825241
+Alberta,2024,1625,Criminal harassment,3037,61.87,v71825254,v71825255
+Alberta,2024,1627,Uttering threats,10457,213.02,v71825268,v71825269
+Alberta,2024,1626,Indecent/Harassing communications,5296,107.88,v71825282,v71825283
+Alberta,2024,190,Total offences in relation to sexual services,103,2.10,v107867566,v107867567
+Alberta,2024,180,Total other violent violations,1278,26.03,v71825296,v71825297
+Alberta,2025,110,Homicide,89,1.77,v71824708,v71824709
+Alberta,2025,120,Total other violations causing death,3,0.06,v71824778,v71824779
+Alberta,2025,1210,Attempted murder,38,0.76,v71824820,v71824821
+Alberta,2025,1300,"Sexual offence which occurred prior to January 4, 1983",25,0.50,v1210506888,v1210506889
+Alberta,2025,1310,"Sexual assault, level 3, aggravated",14,0.28,v71824834,v71824835
+Alberta,2025,1320,"Sexual assault, level 2, weapon or bodily harm",139,2.76,v71824848,v71824849
+Alberta,2025,1330,"Sexual assault, level 1",3971,78.96,v71824862,v71824863
+Alberta,2025,130,Total sexual violations against children,1613,32.07,v71824876,v71824877
+Alberta,2025,1410,"Assault, level 3, aggravated",811,16.13,v71824946,v71824947
+Alberta,2025,1420,"Assault, level 2, weapon or bodily harm",12844,255.38,v71824960,v71824961
+Alberta,2025,1430,"Assault, level 1",28979,576.20,v71824974,v71824975
+Alberta,2025,135,Total assaults against a peace officer,1873,37.24,v71827732,v71827733
+Alberta,2025,140,Total other assaults,215,4.27,v71824988,v71824989
+Alberta,2025,150,"Total firearms, use of, discharge, pointing",816,16.22,v71825044,v71825045
+Alberta,2025,160,Total robbery,3183,63.29,v71825100,v71825101
+Alberta,2025,510,Total forcible confinement or kidnapping,486,9.66,v71827746,v71827747
+Alberta,2025,170,Total abduction,36,0.72,v71825156,v71825157
+Alberta,2025,1620,Extortion,1313,26.11,v71825240,v71825241
+Alberta,2025,1625,Criminal harassment,3299,65.60,v71825254,v71825255
+Alberta,2025,1627,Uttering threats,10739,213.53,v71825268,v71825269
+Alberta,2025,1626,Indecent/Harassing communications,5410,107.57,v71825282,v71825283
+Alberta,2025,190,Total offences in relation to sexual services,186,3.70,v107867566,v107867567
+Alberta,2025,180,Total other violent violations,1407,27.98,v71825296,v71825297
+Calgary,2019,110,Homicide,19,1.43,v71853058,v71853059
+Calgary,2019,120,Total other violations causing death,0,0.00,v71853128,v71853129
+Calgary,2019,1210,Attempted murder,8,0.60,v71853170,v71853171
+Calgary,2019,1300,"Sexual offence which occurred prior to January 4, 1983",9,0.68,v1210507032,v1210507033
+Calgary,2019,1310,"Sexual assault, level 3, aggravated",6,0.45,v71853184,v71853185
+Calgary,2019,1320,"Sexual assault, level 2, weapon or bodily harm",29,2.18,v71853198,v71853199
+Calgary,2019,1330,"Sexual assault, level 1",928,69.84,v71853212,v71853213
+Calgary,2019,130,Total sexual violations against children,255,19.19,v71853226,v71853227
+Calgary,2019,1410,"Assault, level 3, aggravated",120,9.03,v71853296,v71853297
+Calgary,2019,1420,"Assault, level 2, weapon or bodily harm",2680,201.68,v71853310,v71853311
+Calgary,2019,1430,"Assault, level 1",6238,469.44,v71853324,v71853325
+Calgary,2019,135,Total assaults against a peace officer,323,24.31,v71856082,v71856083
+Calgary,2019,140,Total other assaults,64,4.82,v71853338,v71853339
+Calgary,2019,150,"Total firearms, use of, discharge, pointing",120,9.03,v71853394,v71853395
+Calgary,2019,160,Total robbery,1341,100.92,v71853450,v71853451
+Calgary,2019,510,Total forcible confinement or kidnapping,100,7.53,v71856096,v71856097
+Calgary,2019,170,Total abduction,22,1.66,v71853506,v71853507
+Calgary,2019,1620,Extortion,87,6.55,v71853590,v71853591
+Calgary,2019,1625,Criminal harassment,392,29.50,v71853604,v71853605
+Calgary,2019,1627,Uttering threats,1169,87.97,v71853618,v71853619
+Calgary,2019,1626,Indecent/Harassing communications,246,18.51,v71853632,v71853633
+Calgary,2019,190,Total offences in relation to sexual services,20,1.51,v107868196,v107868197
+Calgary,2019,180,Total other violent violations,126,9.48,v71853646,v71853647
+Calgary,2020,110,Homicide,34,2.52,v71853058,v71853059
+Calgary,2020,120,Total other violations causing death,0,0.00,v71853128,v71853129
+Calgary,2020,1210,Attempted murder,11,0.82,v71853170,v71853171
+Calgary,2020,1300,"Sexual offence which occurred prior to January 4, 1983",7,0.52,v1210507032,v1210507033
+Calgary,2020,1310,"Sexual assault, level 3, aggravated",3,0.22,v71853184,v71853185
+Calgary,2020,1320,"Sexual assault, level 2, weapon or bodily harm",44,3.26,v71853198,v71853199
+Calgary,2020,1330,"Sexual assault, level 1",764,56.63,v71853212,v71853213
+Calgary,2020,130,Total sexual violations against children,289,21.42,v71853226,v71853227
+Calgary,2020,1410,"Assault, level 3, aggravated",112,8.30,v71853296,v71853297
+Calgary,2020,1420,"Assault, level 2, weapon or bodily harm",2558,189.62,v71853310,v71853311
+Calgary,2020,1430,"Assault, level 1",5223,387.17,v71853324,v71853325
+Calgary,2020,135,Total assaults against a peace officer,298,22.09,v71856082,v71856083
+Calgary,2020,140,Total other assaults,50,3.71,v71853338,v71853339
+Calgary,2020,150,"Total firearms, use of, discharge, pointing",135,10.01,v71853394,v71853395
+Calgary,2020,160,Total robbery,1013,75.09,v71853450,v71853451
+Calgary,2020,510,Total forcible confinement or kidnapping,80,5.93,v71856096,v71856097
+Calgary,2020,170,Total abduction,11,0.82,v71853506,v71853507
+Calgary,2020,1620,Extortion,125,9.27,v71853590,v71853591
+Calgary,2020,1625,Criminal harassment,390,28.91,v71853604,v71853605
+Calgary,2020,1627,Uttering threats,1173,86.95,v71853618,v71853619
+Calgary,2020,1626,Indecent/Harassing communications,306,22.68,v71853632,v71853633
+Calgary,2020,190,Total offences in relation to sexual services,17,1.26,v107868196,v107868197
+Calgary,2020,180,Total other violent violations,143,10.60,v71853646,v71853647
+Calgary,2021,110,Homicide,20,1.47,v71853058,v71853059
+Calgary,2021,120,Total other violations causing death,0,0.00,v71853128,v71853129
+Calgary,2021,1210,Attempted murder,10,0.74,v71853170,v71853171
+Calgary,2021,1300,"Sexual offence which occurred prior to January 4, 1983",16,1.18,v1210507032,v1210507033
+Calgary,2021,1310,"Sexual assault, level 3, aggravated",8,0.59,v71853184,v71853185
+Calgary,2021,1320,"Sexual assault, level 2, weapon or bodily harm",45,3.32,v71853198,v71853199
+Calgary,2021,1330,"Sexual assault, level 1",914,67.39,v71853212,v71853213
+Calgary,2021,130,Total sexual violations against children,406,29.93,v71853226,v71853227
+Calgary,2021,1410,"Assault, level 3, aggravated",121,8.92,v71853296,v71853297
+Calgary,2021,1420,"Assault, level 2, weapon or bodily harm",2995,220.82,v71853310,v71853311
+Calgary,2021,1430,"Assault, level 1",5481,404.12,v71853324,v71853325
+Calgary,2021,135,Total assaults against a peace officer,353,26.03,v71856082,v71856083
+Calgary,2021,140,Total other assaults,85,6.27,v71853338,v71853339
+Calgary,2021,150,"Total firearms, use of, discharge, pointing",133,9.81,v71853394,v71853395
+Calgary,2021,160,Total robbery,1195,88.11,v71853450,v71853451
+Calgary,2021,510,Total forcible confinement or kidnapping,89,6.56,v71856096,v71856097
+Calgary,2021,170,Total abduction,9,0.66,v71853506,v71853507
+Calgary,2021,1620,Extortion,165,12.17,v71853590,v71853591
+Calgary,2021,1625,Criminal harassment,447,32.96,v71853604,v71853605
+Calgary,2021,1627,Uttering threats,1206,88.92,v71853618,v71853619
+Calgary,2021,1626,Indecent/Harassing communications,309,22.78,v71853632,v71853633
+Calgary,2021,190,Total offences in relation to sexual services,4,0.29,v107868196,v107868197
+Calgary,2021,180,Total other violent violations,198,14.60,v71853646,v71853647
+Calgary,2022,110,Homicide,26,1.86,v71853058,v71853059
+Calgary,2022,120,Total other violations causing death,1,0.07,v71853128,v71853129
+Calgary,2022,1210,Attempted murder,11,0.79,v71853170,v71853171
+Calgary,2022,1300,"Sexual offence which occurred prior to January 4, 1983",12,0.86,v1210507032,v1210507033
+Calgary,2022,1310,"Sexual assault, level 3, aggravated",5,0.36,v71853184,v71853185
+Calgary,2022,1320,"Sexual assault, level 2, weapon or bodily harm",46,3.30,v71853198,v71853199
+Calgary,2022,1330,"Sexual assault, level 1",814,58.32,v71853212,v71853213
+Calgary,2022,130,Total sexual violations against children,286,20.49,v71853226,v71853227
+Calgary,2022,1410,"Assault, level 3, aggravated",96,6.88,v71853296,v71853297
+Calgary,2022,1420,"Assault, level 2, weapon or bodily harm",2937,210.44,v71853310,v71853311
+Calgary,2022,1430,"Assault, level 1",5543,397.16,v71853324,v71853325
+Calgary,2022,135,Total assaults against a peace officer,396,28.37,v71856082,v71856083
+Calgary,2022,140,Total other assaults,75,5.37,v71853338,v71853339
+Calgary,2022,150,"Total firearms, use of, discharge, pointing",187,13.40,v71853394,v71853395
+Calgary,2022,160,Total robbery,1122,80.39,v71853450,v71853451
+Calgary,2022,510,Total forcible confinement or kidnapping,112,8.02,v71856096,v71856097
+Calgary,2022,170,Total abduction,4,0.29,v71853506,v71853507
+Calgary,2022,1620,Extortion,260,18.63,v71853590,v71853591
+Calgary,2022,1625,Criminal harassment,404,28.95,v71853604,v71853605
+Calgary,2022,1627,Uttering threats,1052,75.38,v71853618,v71853619
+Calgary,2022,1626,Indecent/Harassing communications,312,22.35,v71853632,v71853633
+Calgary,2022,190,Total offences in relation to sexual services,1,0.07,v107868196,v107868197
+Calgary,2022,180,Total other violent violations,176,12.61,v71853646,v71853647
+Calgary,2023,110,Homicide,22,1.49,v71853058,v71853059
+Calgary,2023,120,Total other violations causing death,1,0.07,v71853128,v71853129
+Calgary,2023,1210,Attempted murder,13,0.88,v71853170,v71853171
+Calgary,2023,1300,"Sexual offence which occurred prior to January 4, 1983",5,0.34,v1210507032,v1210507033
+Calgary,2023,1310,"Sexual assault, level 3, aggravated",3,0.20,v71853184,v71853185
+Calgary,2023,1320,"Sexual assault, level 2, weapon or bodily harm",60,4.05,v71853198,v71853199
+Calgary,2023,1330,"Sexual assault, level 1",923,62.37,v71853212,v71853213
+Calgary,2023,130,Total sexual violations against children,274,18.52,v71853226,v71853227
+Calgary,2023,1410,"Assault, level 3, aggravated",131,8.85,v71853296,v71853297
+Calgary,2023,1420,"Assault, level 2, weapon or bodily harm",3387,228.89,v71853310,v71853311
+Calgary,2023,1430,"Assault, level 1",6376,430.88,v71853324,v71853325
+Calgary,2023,135,Total assaults against a peace officer,453,30.61,v71856082,v71856083
+Calgary,2023,140,Total other assaults,114,7.70,v71853338,v71853339
+Calgary,2023,150,"Total firearms, use of, discharge, pointing",176,11.89,v71853394,v71853395
+Calgary,2023,160,Total robbery,1251,84.54,v71853450,v71853451
+Calgary,2023,510,Total forcible confinement or kidnapping,128,8.65,v71856096,v71856097
+Calgary,2023,170,Total abduction,15,1.01,v71853506,v71853507
+Calgary,2023,1620,Extortion,294,19.87,v71853590,v71853591
+Calgary,2023,1625,Criminal harassment,479,32.37,v71853604,v71853605
+Calgary,2023,1627,Uttering threats,1243,84.00,v71853618,v71853619
+Calgary,2023,1626,Indecent/Harassing communications,318,21.49,v71853632,v71853633
+Calgary,2023,190,Total offences in relation to sexual services,10,0.68,v107868196,v107868197
+Calgary,2023,180,Total other violent violations,243,16.42,v71853646,v71853647
+Calgary,2024,110,Homicide,23,1.46,v71853058,v71853059
+Calgary,2024,120,Total other violations causing death,0,0.00,v71853128,v71853129
+Calgary,2024,1210,Attempted murder,15,0.95,v71853170,v71853171
+Calgary,2024,1300,"Sexual offence which occurred prior to January 4, 1983",5,0.32,v1210507032,v1210507033
+Calgary,2024,1310,"Sexual assault, level 3, aggravated",2,0.13,v71853184,v71853185
+Calgary,2024,1320,"Sexual assault, level 2, weapon or bodily harm",66,4.20,v71853198,v71853199
+Calgary,2024,1330,"Sexual assault, level 1",833,52.96,v71853212,v71853213
+Calgary,2024,130,Total sexual violations against children,297,18.88,v71853226,v71853227
+Calgary,2024,1410,"Assault, level 3, aggravated",103,6.55,v71853296,v71853297
+Calgary,2024,1420,"Assault, level 2, weapon or bodily harm",3471,220.66,v71853310,v71853311
+Calgary,2024,1430,"Assault, level 1",6812,433.06,v71853324,v71853325
+Calgary,2024,135,Total assaults against a peace officer,450,28.61,v71856082,v71856083
+Calgary,2024,140,Total other assaults,93,5.91,v71853338,v71853339
+Calgary,2024,150,"Total firearms, use of, discharge, pointing",146,9.28,v71853394,v71853395
+Calgary,2024,160,Total robbery,1241,78.89,v71853450,v71853451
+Calgary,2024,510,Total forcible confinement or kidnapping,116,7.37,v71856096,v71856097
+Calgary,2024,170,Total abduction,14,0.89,v71853506,v71853507
+Calgary,2024,1620,Extortion,295,18.75,v71853590,v71853591
+Calgary,2024,1625,Criminal harassment,524,33.31,v71853604,v71853605
+Calgary,2024,1627,Uttering threats,1402,89.13,v71853618,v71853619
+Calgary,2024,1626,Indecent/Harassing communications,327,20.79,v71853632,v71853633
+Calgary,2024,190,Total offences in relation to sexual services,21,1.34,v107868196,v107868197
+Calgary,2024,180,Total other violent violations,234,14.88,v71853646,v71853647
+Calgary,2025,110,Homicide,15,0.93,v71853058,v71853059
+Calgary,2025,120,Total other violations causing death,1,0.06,v71853128,v71853129
+Calgary,2025,1210,Attempted murder,3,0.19,v71853170,v71853171
+Calgary,2025,1300,"Sexual offence which occurred prior to January 4, 1983",6,0.37,v1210507032,v1210507033
+Calgary,2025,1310,"Sexual assault, level 3, aggravated",7,0.43,v71853184,v71853185
+Calgary,2025,1320,"Sexual assault, level 2, weapon or bodily harm",57,3.53,v71853198,v71853199
+Calgary,2025,1330,"Sexual assault, level 1",780,48.36,v71853212,v71853213
+Calgary,2025,130,Total sexual violations against children,253,15.69,v71853226,v71853227
+Calgary,2025,1410,"Assault, level 3, aggravated",103,6.39,v71853296,v71853297
+Calgary,2025,1420,"Assault, level 2, weapon or bodily harm",3634,225.32,v71853310,v71853311
+Calgary,2025,1430,"Assault, level 1",7123,441.64,v71853324,v71853325
+Calgary,2025,135,Total assaults against a peace officer,433,26.85,v71856082,v71856083
+Calgary,2025,140,Total other assaults,108,6.70,v71853338,v71853339
+Calgary,2025,150,"Total firearms, use of, discharge, pointing",93,5.77,v71853394,v71853395
+Calgary,2025,160,Total robbery,1083,67.15,v71853450,v71853451
+Calgary,2025,510,Total forcible confinement or kidnapping,141,8.74,v71856096,v71856097
+Calgary,2025,170,Total abduction,9,0.56,v71853506,v71853507
+Calgary,2025,1620,Extortion,291,18.04,v71853590,v71853591
+Calgary,2025,1625,Criminal harassment,637,39.50,v71853604,v71853605
+Calgary,2025,1627,Uttering threats,1457,90.34,v71853618,v71853619
+Calgary,2025,1626,Indecent/Harassing communications,361,22.38,v71853632,v71853633
+Calgary,2025,190,Total offences in relation to sexual services,40,2.48,v107868196,v107868197
+Calgary,2025,180,Total other violent violations,247,15.31,v71853646,v71853647
+Edmonton,2019,110,Homicide,26,2.54,v71865658,v71865659
+Edmonton,2019,120,Total other violations causing death,0,0.00,v71865728,v71865729
+Edmonton,2019,1210,Attempted murder,13,1.27,v71865770,v71865771
+Edmonton,2019,1300,"Sexual offence which occurred prior to January 4, 1983",13,1.27,v1210507160,v1210507161
+Edmonton,2019,1310,"Sexual assault, level 3, aggravated",7,0.68,v71865784,v71865785
+Edmonton,2019,1320,"Sexual assault, level 2, weapon or bodily harm",18,1.76,v71865798,v71865799
+Edmonton,2019,1330,"Sexual assault, level 1",1045,102.12,v71865812,v71865813
+Edmonton,2019,130,Total sexual violations against children,289,28.24,v71865826,v71865827
+Edmonton,2019,1410,"Assault, level 3, aggravated",380,37.13,v71865896,v71865897
+Edmonton,2019,1420,"Assault, level 2, weapon or bodily harm",2517,245.97,v71865910,v71865911
+Edmonton,2019,1430,"Assault, level 1",4138,404.38,v71865924,v71865925
+Edmonton,2019,135,Total assaults against a peace officer,447,43.68,v71868682,v71868683
+Edmonton,2019,140,Total other assaults,100,9.77,v71865938,v71865939
+Edmonton,2019,150,"Total firearms, use of, discharge, pointing",63,6.16,v71865994,v71865995
+Edmonton,2019,160,Total robbery,1484,145.02,v71866050,v71866051
+Edmonton,2019,510,Total forcible confinement or kidnapping,115,11.24,v71868696,v71868697
+Edmonton,2019,170,Total abduction,19,1.86,v71866106,v71866107
+Edmonton,2019,1620,Extortion,141,13.78,v71866190,v71866191
+Edmonton,2019,1625,Criminal harassment,270,26.39,v71866204,v71866205
+Edmonton,2019,1627,Uttering threats,1436,140.33,v71866218,v71866219
+Edmonton,2019,1626,Indecent/Harassing communications,426,41.63,v71866232,v71866233
+Edmonton,2019,190,Total offences in relation to sexual services,117,11.43,v107868546,v107868547
+Edmonton,2019,180,Total other violent violations,163,15.93,v71866246,v71866247
+Edmonton,2020,110,Homicide,39,3.74,v71865658,v71865659
+Edmonton,2020,120,Total other violations causing death,1,0.10,v71865728,v71865729
+Edmonton,2020,1210,Attempted murder,8,0.77,v71865770,v71865771
+Edmonton,2020,1300,"Sexual offence which occurred prior to January 4, 1983",9,0.86,v1210507160,v1210507161
+Edmonton,2020,1310,"Sexual assault, level 3, aggravated",12,1.15,v71865784,v71865785
+Edmonton,2020,1320,"Sexual assault, level 2, weapon or bodily harm",30,2.87,v71865798,v71865799
+Edmonton,2020,1330,"Sexual assault, level 1",1015,97.23,v71865812,v71865813
+Edmonton,2020,130,Total sexual violations against children,292,27.97,v71865826,v71865827
+Edmonton,2020,1410,"Assault, level 3, aggravated",431,41.29,v71865896,v71865897
+Edmonton,2020,1420,"Assault, level 2, weapon or bodily harm",3076,294.66,v71865910,v71865911
+Edmonton,2020,1430,"Assault, level 1",3486,333.93,v71865924,v71865925
+Edmonton,2020,135,Total assaults against a peace officer,474,45.41,v71868682,v71868683
+Edmonton,2020,140,Total other assaults,79,7.57,v71865938,v71865939
+Edmonton,2020,150,"Total firearms, use of, discharge, pointing",73,6.99,v71865994,v71865995
+Edmonton,2020,160,Total robbery,1188,113.80,v71866050,v71866051
+Edmonton,2020,510,Total forcible confinement or kidnapping,102,9.77,v71868696,v71868697
+Edmonton,2020,170,Total abduction,19,1.82,v71866106,v71866107
+Edmonton,2020,1620,Extortion,190,18.20,v71866190,v71866191
+Edmonton,2020,1625,Criminal harassment,292,27.97,v71866204,v71866205
+Edmonton,2020,1627,Uttering threats,1462,140.05,v71866218,v71866219
+Edmonton,2020,1626,Indecent/Harassing communications,467,44.73,v71866232,v71866233
+Edmonton,2020,190,Total offences in relation to sexual services,13,1.25,v107868546,v107868547
+Edmonton,2020,180,Total other violent violations,236,22.61,v71866246,v71866247
+Edmonton,2021,110,Homicide,42,4.00,v71865658,v71865659
+Edmonton,2021,120,Total other violations causing death,0,0.00,v71865728,v71865729
+Edmonton,2021,1210,Attempted murder,5,0.48,v71865770,v71865771
+Edmonton,2021,1300,"Sexual offence which occurred prior to January 4, 1983",8,0.76,v1210507160,v1210507161
+Edmonton,2021,1310,"Sexual assault, level 3, aggravated",5,0.48,v71865784,v71865785
+Edmonton,2021,1320,"Sexual assault, level 2, weapon or bodily harm",27,2.57,v71865798,v71865799
+Edmonton,2021,1330,"Sexual assault, level 1",1188,113.04,v71865812,v71865813
+Edmonton,2021,130,Total sexual violations against children,425,40.44,v71865826,v71865827
+Edmonton,2021,1410,"Assault, level 3, aggravated",414,39.39,v71865896,v71865897
+Edmonton,2021,1420,"Assault, level 2, weapon or bodily harm",2950,280.70,v71865910,v71865911
+Edmonton,2021,1430,"Assault, level 1",3601,342.64,v71865924,v71865925
+Edmonton,2021,135,Total assaults against a peace officer,386,36.73,v71868682,v71868683
+Edmonton,2021,140,Total other assaults,50,4.76,v71865938,v71865939
+Edmonton,2021,150,"Total firearms, use of, discharge, pointing",63,5.99,v71865994,v71865995
+Edmonton,2021,160,Total robbery,975,92.77,v71866050,v71866051
+Edmonton,2021,510,Total forcible confinement or kidnapping,109,10.37,v71868696,v71868697
+Edmonton,2021,170,Total abduction,9,0.86,v71866106,v71866107
+Edmonton,2021,1620,Extortion,186,17.70,v71866190,v71866191
+Edmonton,2021,1625,Criminal harassment,308,29.31,v71866204,v71866205
+Edmonton,2021,1627,Uttering threats,1508,143.49,v71866218,v71866219
+Edmonton,2021,1626,Indecent/Harassing communications,473,45.01,v71866232,v71866233
+Edmonton,2021,190,Total offences in relation to sexual services,52,4.95,v107868546,v107868547
+Edmonton,2021,180,Total other violent violations,211,20.08,v71866246,v71866247
+Edmonton,2022,110,Homicide,32,2.98,v71865658,v71865659
+Edmonton,2022,120,Total other violations causing death,0,0.00,v71865728,v71865729
+Edmonton,2022,1210,Attempted murder,8,0.74,v71865770,v71865771
+Edmonton,2022,1300,"Sexual offence which occurred prior to January 4, 1983",7,0.65,v1210507160,v1210507161
+Edmonton,2022,1310,"Sexual assault, level 3, aggravated",5,0.47,v71865784,v71865785
+Edmonton,2022,1320,"Sexual assault, level 2, weapon or bodily harm",24,2.23,v71865798,v71865799
+Edmonton,2022,1330,"Sexual assault, level 1",1136,105.76,v71865812,v71865813
+Edmonton,2022,130,Total sexual violations against children,386,35.93,v71865826,v71865827
+Edmonton,2022,1410,"Assault, level 3, aggravated",455,42.36,v71865896,v71865897
+Edmonton,2022,1420,"Assault, level 2, weapon or bodily harm",3407,317.17,v71865910,v71865911
+Edmonton,2022,1430,"Assault, level 1",4787,445.64,v71865924,v71865925
+Edmonton,2022,135,Total assaults against a peace officer,408,37.98,v71868682,v71868683
+Edmonton,2022,140,Total other assaults,37,3.44,v71865938,v71865939
+Edmonton,2022,150,"Total firearms, use of, discharge, pointing",129,12.01,v71865994,v71865995
+Edmonton,2022,160,Total robbery,1194,111.15,v71866050,v71866051
+Edmonton,2022,510,Total forcible confinement or kidnapping,89,8.29,v71868696,v71868697
+Edmonton,2022,170,Total abduction,16,1.49,v71866106,v71866107
+Edmonton,2022,1620,Extortion,286,26.63,v71866190,v71866191
+Edmonton,2022,1625,Criminal harassment,298,27.74,v71866204,v71866205
+Edmonton,2022,1627,Uttering threats,1542,143.55,v71866218,v71866219
+Edmonton,2022,1626,Indecent/Harassing communications,688,64.05,v71866232,v71866233
+Edmonton,2022,190,Total offences in relation to sexual services,20,1.86,v107868546,v107868547
+Edmonton,2022,180,Total other violent violations,237,22.06,v71866246,v71866247
+Edmonton,2023,110,Homicide,42,3.73,v71865658,v71865659
+Edmonton,2023,120,Total other violations causing death,1,0.09,v71865728,v71865729
+Edmonton,2023,1210,Attempted murder,8,0.71,v71865770,v71865771
+Edmonton,2023,1300,"Sexual offence which occurred prior to January 4, 1983",7,0.62,v1210507160,v1210507161
+Edmonton,2023,1310,"Sexual assault, level 3, aggravated",7,0.62,v71865784,v71865785
+Edmonton,2023,1320,"Sexual assault, level 2, weapon or bodily harm",26,2.31,v71865798,v71865799
+Edmonton,2023,1330,"Sexual assault, level 1",1158,102.73,v71865812,v71865813
+Edmonton,2023,130,Total sexual violations against children,376,33.36,v71865826,v71865827
+Edmonton,2023,1410,"Assault, level 3, aggravated",393,34.87,v71865896,v71865897
+Edmonton,2023,1420,"Assault, level 2, weapon or bodily harm",3656,324.35,v71865910,v71865911
+Edmonton,2023,1430,"Assault, level 1",5249,465.67,v71865924,v71865925
+Edmonton,2023,135,Total assaults against a peace officer,550,48.79,v71868682,v71868683
+Edmonton,2023,140,Total other assaults,38,3.37,v71865938,v71865939
+Edmonton,2023,150,"Total firearms, use of, discharge, pointing",189,16.77,v71865994,v71865995
+Edmonton,2023,160,Total robbery,1307,115.95,v71866050,v71866051
+Edmonton,2023,510,Total forcible confinement or kidnapping,107,9.49,v71868696,v71868697
+Edmonton,2023,170,Total abduction,14,1.24,v71866106,v71866107
+Edmonton,2023,1620,Extortion,359,31.85,v71866190,v71866191
+Edmonton,2023,1625,Criminal harassment,308,27.32,v71866204,v71866205
+Edmonton,2023,1627,Uttering threats,1573,139.55,v71866218,v71866219
+Edmonton,2023,1626,Indecent/Harassing communications,638,56.60,v71866232,v71866233
+Edmonton,2023,190,Total offences in relation to sexual services,22,1.95,v107868546,v107868547
+Edmonton,2023,180,Total other violent violations,379,33.62,v71866246,v71866247
+Edmonton,2024,110,Homicide,31,2.59,v71865658,v71865659
+Edmonton,2024,120,Total other violations causing death,2,0.17,v71865728,v71865729
+Edmonton,2024,1210,Attempted murder,9,0.75,v71865770,v71865771
+Edmonton,2024,1300,"Sexual offence which occurred prior to January 4, 1983",4,0.33,v1210507160,v1210507161
+Edmonton,2024,1310,"Sexual assault, level 3, aggravated",7,0.58,v71865784,v71865785
+Edmonton,2024,1320,"Sexual assault, level 2, weapon or bodily harm",27,2.25,v71865798,v71865799
+Edmonton,2024,1330,"Sexual assault, level 1",1163,97.10,v71865812,v71865813
+Edmonton,2024,130,Total sexual violations against children,360,30.06,v71865826,v71865827
+Edmonton,2024,1410,"Assault, level 3, aggravated",380,31.73,v71865896,v71865897
+Edmonton,2024,1420,"Assault, level 2, weapon or bodily harm",3758,313.75,v71865910,v71865911
+Edmonton,2024,1430,"Assault, level 1",5638,470.71,v71865924,v71865925
+Edmonton,2024,135,Total assaults against a peace officer,616,51.43,v71868682,v71868683
+Edmonton,2024,140,Total other assaults,47,3.92,v71865938,v71865939
+Edmonton,2024,150,"Total firearms, use of, discharge, pointing",152,12.69,v71865994,v71865995
+Edmonton,2024,160,Total robbery,1278,106.70,v71866050,v71866051
+Edmonton,2024,510,Total forcible confinement or kidnapping,100,8.35,v71868696,v71868697
+Edmonton,2024,170,Total abduction,9,0.75,v71866106,v71866107
+Edmonton,2024,1620,Extortion,362,30.22,v71866190,v71866191
+Edmonton,2024,1625,Criminal harassment,306,25.55,v71866204,v71866205
+Edmonton,2024,1627,Uttering threats,1574,131.41,v71866218,v71866219
+Edmonton,2024,1626,Indecent/Harassing communications,710,59.28,v71866232,v71866233
+Edmonton,2024,190,Total offences in relation to sexual services,34,2.84,v107868546,v107868547
+Edmonton,2024,180,Total other violent violations,455,37.99,v71866246,v71866247
+Edmonton,2025,110,Homicide,30,2.42,v71865658,v71865659
+Edmonton,2025,120,Total other violations causing death,0,0.00,v71865728,v71865729
+Edmonton,2025,1210,Attempted murder,12,0.97,v71865770,v71865771
+Edmonton,2025,1300,"Sexual offence which occurred prior to January 4, 1983",9,0.73,v1210507160,v1210507161
+Edmonton,2025,1310,"Sexual assault, level 3, aggravated",3,0.24,v71865784,v71865785
+Edmonton,2025,1320,"Sexual assault, level 2, weapon or bodily harm",32,2.58,v71865798,v71865799
+Edmonton,2025,1330,"Sexual assault, level 1",1164,94.00,v71865812,v71865813
+Edmonton,2025,130,Total sexual violations against children,544,43.93,v71865826,v71865827
+Edmonton,2025,1410,"Assault, level 3, aggravated",339,27.38,v71865896,v71865897
+Edmonton,2025,1420,"Assault, level 2, weapon or bodily harm",3471,280.30,v71865910,v71865911
+Edmonton,2025,1430,"Assault, level 1",5641,455.55,v71865924,v71865925
+Edmonton,2025,135,Total assaults against a peace officer,700,56.53,v71868682,v71868683
+Edmonton,2025,140,Total other assaults,44,3.55,v71865938,v71865939
+Edmonton,2025,150,"Total firearms, use of, discharge, pointing",169,13.65,v71865994,v71865995
+Edmonton,2025,160,Total robbery,1416,114.35,v71866050,v71866051
+Edmonton,2025,510,Total forcible confinement or kidnapping,94,7.59,v71868696,v71868697
+Edmonton,2025,170,Total abduction,13,1.05,v71866106,v71866107
+Edmonton,2025,1620,Extortion,282,22.77,v71866190,v71866191
+Edmonton,2025,1625,Criminal harassment,306,24.71,v71866204,v71866205
+Edmonton,2025,1627,Uttering threats,1623,131.07,v71866218,v71866219
+Edmonton,2025,1626,Indecent/Harassing communications,692,55.88,v71866232,v71866233
+Edmonton,2025,190,Total offences in relation to sexual services,50,4.04,v107868546,v107868547
+Edmonton,2025,180,Total other violent violations,522,42.15,v71866246,v71866247
