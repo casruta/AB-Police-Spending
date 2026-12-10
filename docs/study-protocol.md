@@ -4,6 +4,14 @@
 
 **Decision this study should inform.** When Edmonton spent more on policing, did residents receive more policing after inflation and population growth, and is there credible evidence that the additional resources changed violent or nonviolent crime? The study will distinguish three questions. How much did spending change? What happened to recorded crime? How much of that change, if any, can we attribute to the additional spending?
 
+## Approved amendment · 10 December 2026
+
+The study describes empirical relationships and will make no policy recommendations. Robbery is a primary outcome alongside violent and nonviolent crime. Robbery is part of violent crime, so these two outcomes overlap. Use municipal service populations for Edmonton and Calgary, and all Alberta policing jurisdictions for a separate provincial comparison. Identify who spent the money. Alberta government policing outlays and spending by all police services operating in Alberta are distinct exposures. Keep their denominators, fiscal periods and accounting breaks explicit. Do not combine the provincial and municipal series or use province-wide spending to explain Edmonton alone.
+
+For each geography with compatible records report Pearson correlations for levels, same-year annual changes and previous-year real per-resident spending changes versus this year's rate changes. Use natural-log differences for the change correlations; add Spearman rank checks. Predefine a direct slowdown test. For each year when the robbery rate **and** real spending per resident both rose, compare the next year's robbery-rate percentage growth to the initial year's. Count slower growth with robberies still rising, an outright fall, unchanged growth, and faster growth. Also report the comparison for other eligible years and show every date. Examine the correlation between spending growth and the following change in robbery growth (percentage points). These comparisons describe timing; selection on a rising outcome can generate a slowdown through ordinary year-to-year variation. Keep any uncertain or small estimated association visible. A causal effect or evidence of negligible impact would require a suitable design and adequate precision.
+
+This amendment supersedes the earlier framing about a policy decision. It was recorded after source scoping and before fitting a spending–crime model in this project.
+
 ## 1. Scope and comparisons
 
 The primary unit is the Edmonton Police Service (EPS) jurisdiction in a calendar year. The project name refers to Alberta, but the question concerns Edmonton. Calgary Police Service is the first descriptive benchmark. Other municipal services qualify for a causal comparison only if their policing boundaries, spending definitions, pre-intervention trends and exposure to the funding change are defensible. The Edmonton metropolitan area includes communities policed by other services. Metropolitan crime totals will not stand in for EPS outcomes.
