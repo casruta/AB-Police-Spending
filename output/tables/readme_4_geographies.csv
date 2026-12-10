@@ -1,0 +1,6 @@
+geography_and_spending_measure,source_series,from_year,to_year,real_spending_per_resident_change_pct,violent_rate_change_pct,nonviolent_rate_change_pct,same_year_violent_r,same_year_pairs,following_year_violent_r,following_year_pairs
+"Edmonton, EPS gross operating expense",Edmonton EPS,2019,2025,-6.300319119,7.185684334,-27.90464145,-0.7084216132,15,-0.04542484822,14
+"Calgary, CPS gross operating expense",Calgary CPS,2019,2025,-9.592378029,-2.746471676,-29.98046858,0.04356642322,13,0.1880158175,12
+"Alberta, consolidated provincial and local police-services expense",Alberta provincial and local,2019,2025,-13.81587984,5.335338757,-25.77327044,0.1977548159,15,-0.1873359692,14
+"Alberta government, regular contract policing and oversight expense",Alberta government contract program,2019,2025,9.284141144,5.335338757,-25.77327044,0.1105494111,15,-0.2468364248,14
+"Alberta government, municipal policing grant payments only",Alberta municipal grant,2019,2025,-24.12015495,5.335338757,-25.77327044,0.06668794106,11,0.1301072237,10

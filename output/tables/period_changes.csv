@@ -1,0 +1,703 @@
+series,from_year,to_year,metric,start,end,absolute_change,percent_change
+Alberta government contract program,2010,2019,gross_actual_cad,174909000,265693000,90784000,51.90356128
+Alberta government contract program,2010,2019,real_total,245471310.5,319722813.4,74251502.9,30.24854626
+Alberta government contract program,2010,2019,real_pc,65.76465518,73.40877422,7.644119038,11.62344578
+Alberta government contract program,2010,2019,population,3732572,4355376,622804,16.68565268
+Alberta government contract program,2010,2019,violent_count,55027,63706,8679,15.77225726
+Alberta government contract program,2010,2019,violent_rate,1474.24,1462.7,-11.54,-0.7827762101
+Alberta government contract program,2010,2019,nonviolent_count,247006,343225,96219,38.95411447
+Alberta government contract program,2010,2019,nonviolent_rate,6617.58,7880.49,1262.91,19.08416672
+Alberta government contract program,2010,2019,robbery_count,3220,3651,431,13.38509317
+Alberta government contract program,2010,2019,robbery_rate,86.27,83.83,-2.44,-2.828329663
+Alberta government contract program,2010,2019,property_rate,4909.05,5894.85,985.8,20.08127846
+Alberta government contract program,2010,2019,other_rate,1708.53,1985.64,277.11,16.21920598
+Alberta government contract program,2010,2019,csi,98.18,120.34,22.16,22.57078835
+Alberta government contract program,2010,2019,violent_csi,98.19,108.36,10.17,10.35747021
+Alberta government contract program,2010,2019,nonviolent_csi,98.18,124.37,26.19,26.67549399
+Alberta government contract program,2010,2025,gross_actual_cad,174909000,403475000,228566000,130.6770949
+Alberta government contract program,2010,2025,real_total,245471310.5,403475000,158003689.5,64.36747706
+Alberta government contract program,2010,2025,real_pc,65.76465518,80.22414843,14.45949325,21.98672404
+Alberta government contract program,2010,2025,population,3732572,5029346,1296774,34.74210276
+Alberta government contract program,2010,2025,violent_count,55027,77489,22462,40.81996111
+Alberta government contract program,2010,2025,violent_rate,1474.24,1540.74,66.5,4.510798784
+Alberta government contract program,2010,2025,nonviolent_count,247006,294188,47182,19.10156029
+Alberta government contract program,2010,2025,nonviolent_rate,6617.58,5849.43,-768.15,-11.60771762
+Alberta government contract program,2010,2025,robbery_count,3220,3183,-37,-1.149068323
+Alberta government contract program,2010,2025,robbery_rate,86.27,63.29,-22.98,-26.6373015
+Alberta government contract program,2010,2025,property_rate,4909.05,4400.13,-508.92,-10.36697528
+Alberta government contract program,2010,2025,other_rate,1708.53,1449.29,-259.24,-15.17327761
+Alberta government contract program,2010,2025,csi,98.18,90.62,-7.56,-7.700142595
+Alberta government contract program,2010,2025,violent_csi,98.19,102.04,3.85,3.920969549
+Alberta government contract program,2010,2025,nonviolent_csi,98.18,86.82,-11.36,-11.57058464
+Alberta government contract program,2019,2025,gross_actual_cad,265693000,403475000,137782000,51.85759504
+Alberta government contract program,2019,2025,real_total,319722813.4,403475000,83752186.58,26.19524884
+Alberta government contract program,2019,2025,real_pc,73.40877422,80.22414843,6.81537421,9.284141144
+Alberta government contract program,2019,2025,population,4355376,5029346,673970,15.47443895
+Alberta government contract program,2019,2025,violent_count,63706,77489,13783,21.63532477
+Alberta government contract program,2019,2025,violent_rate,1462.7,1540.74,78.04,5.335338757
+Alberta government contract program,2019,2025,nonviolent_count,343225,294188,-49037,-14.28712943
+Alberta government contract program,2019,2025,nonviolent_rate,7880.49,5849.43,-2031.06,-25.77327044
+Alberta government contract program,2019,2025,robbery_count,3651,3183,-468,-12.81840592
+Alberta government contract program,2019,2025,robbery_rate,83.83,63.29,-20.54,-24.50196827
+Alberta government contract program,2019,2025,property_rate,5894.85,4400.13,-1494.72,-25.35637039
+Alberta government contract program,2019,2025,other_rate,1985.64,1449.29,-536.35,-27.01144215
+Alberta government contract program,2019,2025,csi,120.34,90.62,-29.72,-24.6966927
+Alberta government contract program,2019,2025,violent_csi,108.36,102.04,-6.32,-5.832410484
+Alberta government contract program,2019,2025,nonviolent_csi,124.37,86.82,-37.55,-30.19216853
+Alberta government contract program,2020,2021,gross_actual_cad,276301000,293689000,17388000,6.293136833
+Alberta government contract program,2020,2021,real_total,328811556.3,338735738.8,9924182.458,3.018197587
+Alberta government contract program,2020,2021,real_pc,74.60282004,76.43764993,1.834829884,2.459464513
+Alberta government contract program,2020,2021,population,4407495,4431530,24035,0.5453210951
+Alberta government contract program,2020,2021,violent_count,64135,67330,3195,4.98167927
+Alberta government contract program,2020,2021,violent_rate,1455.13,1519.34,64.21,4.412664161
+Alberta government contract program,2020,2021,nonviolent_count,297189,281477,-15712,-5.286871318
+Alberta government contract program,2020,2021,nonviolent_rate,6742.81,6351.69,-391.12,-5.800549029
+Alberta government contract program,2020,2021,robbery_count,2950,2878,-72,-2.440677966
+Alberta government contract program,2020,2021,robbery_rate,66.93,64.94,-1.99,-2.97325564
+Alberta government contract program,2020,2021,property_rate,5070.64,4599.4,-471.24,-9.293501412
+Alberta government contract program,2020,2021,other_rate,1672.17,1752.28,80.11,4.790780842
+Alberta government contract program,2020,2021,csi,109.01,101.55,-7.46,-6.843408862
+Alberta government contract program,2020,2021,violent_csi,110.03,114.4,4.37,3.971644097
+Alberta government contract program,2020,2021,nonviolent_csi,108.39,97.27,-11.12,-10.25924901
+Alberta government contract program,2022,2025,gross_actual_cad,341057000,403475000,62418000,18.30133966
+Alberta government contract program,2022,2025,real_total,369603621.1,403475000,33871378.85,9.164244319
+Alberta government contract program,2022,2025,real_pc,81.90242697,80.22414843,-1.678278538,-2.049119422
+Alberta government contract program,2022,2025,population,4512731,5029346,516615,11.44794582
+Alberta government contract program,2022,2025,violent_count,70440,77489,7049,10.00709824
+Alberta government contract program,2022,2025,violent_rate,1560.92,1540.74,-20.18,-1.292827307
+Alberta government contract program,2022,2025,nonviolent_count,305458,294188,-11270,-3.689541606
+Alberta government contract program,2022,2025,nonviolent_rate,6768.81,5849.43,-919.38,-13.58259428
+Alberta government contract program,2022,2025,robbery_count,3016,3183,167,5.537135279
+Alberta government contract program,2022,2025,robbery_rate,66.83,63.29,-3.54,-5.297022295
+Alberta government contract program,2022,2025,property_rate,5059.71,4400.13,-659.58,-13.03592498
+Alberta government contract program,2022,2025,other_rate,1709.1,1449.29,-259.81,-15.20156808
+Alberta government contract program,2022,2025,csi,105.18,90.62,-14.56,-13.84293592
+Alberta government contract program,2022,2025,violent_csi,113.64,102.04,-11.6,-10.20767335
+Alberta government contract program,2022,2025,nonviolent_csi,102.69,86.82,-15.87,-15.45427987
+Alberta government contract program,2023,2025,gross_actual_cad,371457000,403475000,32018000,8.619571041
+Alberta government contract program,2023,2025,real_total,389792171.8,403475000,13682828.15,3.510288082
+Alberta government contract program,2023,2025,real_pc,83.1365796,80.22414843,-2.912431174,-3.503188594
+Alberta government contract program,2023,2025,population,4688576,5029346,340770,7.268091634
+Alberta government contract program,2023,2025,violent_count,75866,77489,1623,2.139298236
+Alberta government contract program,2023,2025,violent_rate,1618.1,1540.74,-77.36,-4.780915889
+Alberta government contract program,2023,2025,nonviolent_count,300372,294188,-6184,-2.058780446
+Alberta government contract program,2023,2025,nonviolent_rate,6406.47,5849.43,-557.04,-8.694959939
+Alberta government contract program,2023,2025,robbery_count,3321,3183,-138,-4.155374887
+Alberta government contract program,2023,2025,robbery_rate,70.83,63.29,-7.54,-10.64520683
+Alberta government contract program,2023,2025,property_rate,4785.87,4400.13,-385.74,-8.059976556
+Alberta government contract program,2023,2025,other_rate,1620.6,1449.29,-171.31,-10.57077626
+Alberta government contract program,2023,2025,csi,104.77,90.62,-14.15,-13.50577455
+Alberta government contract program,2023,2025,violent_csi,117.19,102.04,-15.15,-12.92772421
+Alberta government contract program,2023,2025,nonviolent_csi,100.7,86.82,-13.88,-13.78351539
+Alberta government contract program,2024,2025,gross_actual_cad,391683000,403475000,11792000,3.010597856
+Alberta government contract program,2024,2025,real_total,399335776.2,403475000,4139223.801,1.036527165
+Alberta government contract program,2024,2025,real_pc,81.34718594,80.22414843,-1.123037513,-1.380548694
+Alberta government contract program,2024,2025,population,4909030,5029346,120316,2.450911891
+Alberta government contract program,2024,2025,violent_count,76349,77489,1140,1.493143329
+Alberta government contract program,2024,2025,violent_rate,1555.28,1540.74,-14.54,-0.934879893
+Alberta government contract program,2024,2025,nonviolent_count,288890,294188,5298,1.833916023
+Alberta government contract program,2024,2025,nonviolent_rate,5884.87,5849.43,-35.44,-0.6022223091
+Alberta government contract program,2024,2025,robbery_count,3247,3183,-64,-1.9710502
+Alberta government contract program,2024,2025,robbery_rate,66.14,63.29,-2.85,-4.309041427
+Alberta government contract program,2024,2025,property_rate,4395,4400.13,5.13,0.1167235495
+Alberta government contract program,2024,2025,other_rate,1489.87,1449.29,-40.58,-2.723727574
+Alberta government contract program,2024,2025,csi,97,90.62,-6.38,-6.577319588
+Alberta government contract program,2024,2025,violent_csi,107.94,102.04,-5.9,-5.465999629
+Alberta government contract program,2024,2025,nonviolent_csi,93.45,86.82,-6.63,-7.09470305
+Alberta municipal grant,2019,2025,gross_actual_cad,88207926,93006525.47,4798599.47,5.440100099
+Alberta municipal grant,2019,2025,real_total,106145386.8,93006525.47,-13138861.37,-12.37817466
+Alberta municipal grant,2019,2025,real_pc,24.37111901,18.49276734,-5.878351669,-24.12015495
+Alberta municipal grant,2019,2025,population,4355376,5029346,673970,15.47443895
+Alberta municipal grant,2019,2025,violent_count,63706,77489,13783,21.63532477
+Alberta municipal grant,2019,2025,violent_rate,1462.7,1540.74,78.04,5.335338757
+Alberta municipal grant,2019,2025,nonviolent_count,343225,294188,-49037,-14.28712943
+Alberta municipal grant,2019,2025,nonviolent_rate,7880.49,5849.43,-2031.06,-25.77327044
+Alberta municipal grant,2019,2025,robbery_count,3651,3183,-468,-12.81840592
+Alberta municipal grant,2019,2025,robbery_rate,83.83,63.29,-20.54,-24.50196827
+Alberta municipal grant,2019,2025,property_rate,5894.85,4400.13,-1494.72,-25.35637039
+Alberta municipal grant,2019,2025,other_rate,1985.64,1449.29,-536.35,-27.01144215
+Alberta municipal grant,2019,2025,csi,120.34,90.62,-29.72,-24.6966927
+Alberta municipal grant,2019,2025,violent_csi,108.36,102.04,-6.32,-5.832410484
+Alberta municipal grant,2019,2025,nonviolent_csi,124.37,86.82,-37.55,-30.19216853
+Alberta municipal grant,2020,2021,gross_actual_cad,89760600,89760600,0,0
+Alberta municipal grant,2020,2021,real_total,106819456.3,103528300.9,-3291155.384,-3.081044876
+Alberta municipal grant,2020,2021,real_pc,24.23586555,23.3617511,-0.8741144508,-3.606697887
+Alberta municipal grant,2020,2021,population,4407495,4431530,24035,0.5453210951
+Alberta municipal grant,2020,2021,violent_count,64135,67330,3195,4.98167927
+Alberta municipal grant,2020,2021,violent_rate,1455.13,1519.34,64.21,4.412664161
+Alberta municipal grant,2020,2021,nonviolent_count,297189,281477,-15712,-5.286871318
+Alberta municipal grant,2020,2021,nonviolent_rate,6742.81,6351.69,-391.12,-5.800549029
+Alberta municipal grant,2020,2021,robbery_count,2950,2878,-72,-2.440677966
+Alberta municipal grant,2020,2021,robbery_rate,66.93,64.94,-1.99,-2.97325564
+Alberta municipal grant,2020,2021,property_rate,5070.64,4599.4,-471.24,-9.293501412
+Alberta municipal grant,2020,2021,other_rate,1672.17,1752.28,80.11,4.790780842
+Alberta municipal grant,2020,2021,csi,109.01,101.55,-7.46,-6.843408862
+Alberta municipal grant,2020,2021,violent_csi,110.03,114.4,4.37,3.971644097
+Alberta municipal grant,2020,2021,nonviolent_csi,108.39,97.27,-11.12,-10.25924901
+Alberta municipal grant,2022,2025,gross_actual_cad,89519792,93006525.47,3486733.47,3.894930263
+Alberta municipal grant,2022,2025,real_total,97012638.03,93006525.47,-4006112.556,-4.12947492
+Alberta municipal grant,2022,2025,real_pc,21.49754506,18.49276734,-3.004777718,-13.97730629
+Alberta municipal grant,2022,2025,population,4512731,5029346,516615,11.44794582
+Alberta municipal grant,2022,2025,violent_count,70440,77489,7049,10.00709824
+Alberta municipal grant,2022,2025,violent_rate,1560.92,1540.74,-20.18,-1.292827307
+Alberta municipal grant,2022,2025,nonviolent_count,305458,294188,-11270,-3.689541606
+Alberta municipal grant,2022,2025,nonviolent_rate,6768.81,5849.43,-919.38,-13.58259428
+Alberta municipal grant,2022,2025,robbery_count,3016,3183,167,5.537135279
+Alberta municipal grant,2022,2025,robbery_rate,66.83,63.29,-3.54,-5.297022295
+Alberta municipal grant,2022,2025,property_rate,5059.71,4400.13,-659.58,-13.03592498
+Alberta municipal grant,2022,2025,other_rate,1709.1,1449.29,-259.81,-15.20156808
+Alberta municipal grant,2022,2025,csi,105.18,90.62,-14.56,-13.84293592
+Alberta municipal grant,2022,2025,violent_csi,113.64,102.04,-11.6,-10.20767335
+Alberta municipal grant,2022,2025,nonviolent_csi,102.69,86.82,-15.87,-15.45427987
+Alberta municipal grant,2023,2025,gross_actual_cad,90703336.94,93006525.47,2303188.53,2.539254462
+Alberta municipal grant,2023,2025,real_total,95180466.92,93006525.47,-2173941.447,-2.284020574
+Alberta municipal grant,2023,2025,real_pc,20.30050636,18.49276734,-1.807739018,-8.904896193
+Alberta municipal grant,2023,2025,population,4688576,5029346,340770,7.268091634
+Alberta municipal grant,2023,2025,violent_count,75866,77489,1623,2.139298236
+Alberta municipal grant,2023,2025,violent_rate,1618.1,1540.74,-77.36,-4.780915889
+Alberta municipal grant,2023,2025,nonviolent_count,300372,294188,-6184,-2.058780446
+Alberta municipal grant,2023,2025,nonviolent_rate,6406.47,5849.43,-557.04,-8.694959939
+Alberta municipal grant,2023,2025,robbery_count,3321,3183,-138,-4.155374887
+Alberta municipal grant,2023,2025,robbery_rate,70.83,63.29,-7.54,-10.64520683
+Alberta municipal grant,2023,2025,property_rate,4785.87,4400.13,-385.74,-8.059976556
+Alberta municipal grant,2023,2025,other_rate,1620.6,1449.29,-171.31,-10.57077626
+Alberta municipal grant,2023,2025,csi,104.77,90.62,-14.15,-13.50577455
+Alberta municipal grant,2023,2025,violent_csi,117.19,102.04,-15.15,-12.92772421
+Alberta municipal grant,2023,2025,nonviolent_csi,100.7,86.82,-13.88,-13.78351539
+Alberta municipal grant,2024,2025,gross_actual_cad,90761696,93006525.47,2244829.47,2.473322524
+Alberta municipal grant,2024,2025,real_total,92535015.1,93006525.47,471510.3652,0.5095480502
+Alberta municipal grant,2024,2025,real_pc,18.84995918,18.49276734,-0.3571918343,-1.894920997
+Alberta municipal grant,2024,2025,population,4909030,5029346,120316,2.450911891
+Alberta municipal grant,2024,2025,violent_count,76349,77489,1140,1.493143329
+Alberta municipal grant,2024,2025,violent_rate,1555.28,1540.74,-14.54,-0.934879893
+Alberta municipal grant,2024,2025,nonviolent_count,288890,294188,5298,1.833916023
+Alberta municipal grant,2024,2025,nonviolent_rate,5884.87,5849.43,-35.44,-0.6022223091
+Alberta municipal grant,2024,2025,robbery_count,3247,3183,-64,-1.9710502
+Alberta municipal grant,2024,2025,robbery_rate,66.14,63.29,-2.85,-4.309041427
+Alberta municipal grant,2024,2025,property_rate,4395,4400.13,5.13,0.1167235495
+Alberta municipal grant,2024,2025,other_rate,1489.87,1449.29,-40.58,-2.723727574
+Alberta municipal grant,2024,2025,csi,97,90.62,-6.38,-6.577319588
+Alberta municipal grant,2024,2025,violent_csi,107.94,102.04,-5.9,-5.465999629
+Alberta municipal grant,2024,2025,nonviolent_csi,93.45,86.82,-6.63,-7.09470305
+Alberta provincial and local,2010,2019,gross_actual_cad,890000000,1574000000,684000000,76.85393258
+Alberta provincial and local,2010,2019,real_total,1249046455,1894079665,645033209.8,51.64205121
+Alberta provincial and local,2010,2019,real_pc,334.6342562,434.8831569,100.2489008,29.95775207
+Alberta provincial and local,2010,2019,population,3732572,4355376,622804,16.68565268
+Alberta provincial and local,2010,2019,violent_count,55027,63706,8679,15.77225726
+Alberta provincial and local,2010,2019,violent_rate,1474.24,1462.7,-11.54,-0.7827762101
+Alberta provincial and local,2010,2019,nonviolent_count,247006,343225,96219,38.95411447
+Alberta provincial and local,2010,2019,nonviolent_rate,6617.58,7880.49,1262.91,19.08416672
+Alberta provincial and local,2010,2019,robbery_count,3220,3651,431,13.38509317
+Alberta provincial and local,2010,2019,robbery_rate,86.27,83.83,-2.44,-2.828329663
+Alberta provincial and local,2010,2019,property_rate,4909.05,5894.85,985.8,20.08127846
+Alberta provincial and local,2010,2019,other_rate,1708.53,1985.64,277.11,16.21920598
+Alberta provincial and local,2010,2019,csi,98.18,120.34,22.16,22.57078835
+Alberta provincial and local,2010,2019,violent_csi,98.19,108.36,10.17,10.35747021
+Alberta provincial and local,2010,2019,nonviolent_csi,98.18,124.37,26.19,26.67549399
+Alberta provincial and local,2010,2025,gross_actual_cad,890000000,1885000000,995000000,111.7977528
+Alberta provincial and local,2010,2025,real_total,1249046455,1885000000,635953545.2,50.91512352
+Alberta provincial and local,2010,2025,real_pc,334.6342562,374.8002225,40.16596638,12.0029452
+Alberta provincial and local,2010,2025,population,3732572,5029346,1296774,34.74210276
+Alberta provincial and local,2010,2025,violent_count,55027,77489,22462,40.81996111
+Alberta provincial and local,2010,2025,violent_rate,1474.24,1540.74,66.5,4.510798784
+Alberta provincial and local,2010,2025,nonviolent_count,247006,294188,47182,19.10156029
+Alberta provincial and local,2010,2025,nonviolent_rate,6617.58,5849.43,-768.15,-11.60771762
+Alberta provincial and local,2010,2025,robbery_count,3220,3183,-37,-1.149068323
+Alberta provincial and local,2010,2025,robbery_rate,86.27,63.29,-22.98,-26.6373015
+Alberta provincial and local,2010,2025,property_rate,4909.05,4400.13,-508.92,-10.36697528
+Alberta provincial and local,2010,2025,other_rate,1708.53,1449.29,-259.24,-15.17327761
+Alberta provincial and local,2010,2025,csi,98.18,90.62,-7.56,-7.700142595
+Alberta provincial and local,2010,2025,violent_csi,98.19,102.04,3.85,3.920969549
+Alberta provincial and local,2010,2025,nonviolent_csi,98.18,86.82,-11.36,-11.57058464
+Alberta provincial and local,2019,2025,gross_actual_cad,1574000000,1885000000,311000000,19.75857687
+Alberta provincial and local,2019,2025,real_total,1894079665,1885000000,-9079664.57,-0.4793707857
+Alberta provincial and local,2019,2025,real_pc,434.8831569,374.8002225,-60.08293441,-13.81587984
+Alberta provincial and local,2019,2025,population,4355376,5029346,673970,15.47443895
+Alberta provincial and local,2019,2025,violent_count,63706,77489,13783,21.63532477
+Alberta provincial and local,2019,2025,violent_rate,1462.7,1540.74,78.04,5.335338757
+Alberta provincial and local,2019,2025,nonviolent_count,343225,294188,-49037,-14.28712943
+Alberta provincial and local,2019,2025,nonviolent_rate,7880.49,5849.43,-2031.06,-25.77327044
+Alberta provincial and local,2019,2025,robbery_count,3651,3183,-468,-12.81840592
+Alberta provincial and local,2019,2025,robbery_rate,83.83,63.29,-20.54,-24.50196827
+Alberta provincial and local,2019,2025,property_rate,5894.85,4400.13,-1494.72,-25.35637039
+Alberta provincial and local,2019,2025,other_rate,1985.64,1449.29,-536.35,-27.01144215
+Alberta provincial and local,2019,2025,csi,120.34,90.62,-29.72,-24.6966927
+Alberta provincial and local,2019,2025,violent_csi,108.36,102.04,-6.32,-5.832410484
+Alberta provincial and local,2019,2025,nonviolent_csi,124.37,86.82,-37.55,-30.19216853
+Alberta provincial and local,2020,2021,gross_actual_cad,1578000000,1628000000,50000000,3.168567807
+Alberta provincial and local,2020,2021,real_total,1877896337,1877706631,-189706.3051,-0.01010206481
+Alberta provincial and local,2020,2021,real_pc,426.0688525,423.7152024,-2.353650133,-0.5524107476
+Alberta provincial and local,2020,2021,population,4407495,4431530,24035,0.5453210951
+Alberta provincial and local,2020,2021,violent_count,64135,67330,3195,4.98167927
+Alberta provincial and local,2020,2021,violent_rate,1455.13,1519.34,64.21,4.412664161
+Alberta provincial and local,2020,2021,nonviolent_count,297189,281477,-15712,-5.286871318
+Alberta provincial and local,2020,2021,nonviolent_rate,6742.81,6351.69,-391.12,-5.800549029
+Alberta provincial and local,2020,2021,robbery_count,2950,2878,-72,-2.440677966
+Alberta provincial and local,2020,2021,robbery_rate,66.93,64.94,-1.99,-2.97325564
+Alberta provincial and local,2020,2021,property_rate,5070.64,4599.4,-471.24,-9.293501412
+Alberta provincial and local,2020,2021,other_rate,1672.17,1752.28,80.11,4.790780842
+Alberta provincial and local,2020,2021,csi,109.01,101.55,-7.46,-6.843408862
+Alberta provincial and local,2020,2021,violent_csi,110.03,114.4,4.37,3.971644097
+Alberta provincial and local,2020,2021,nonviolent_csi,108.39,97.27,-11.12,-10.25924901
+Alberta provincial and local,2022,2025,gross_actual_cad,1730000000,1885000000,155000000,8.959537572
+Alberta provincial and local,2022,2025,real_total,1874801762,1885000000,10198237.89,0.5439635321
+Alberta provincial and local,2022,2025,real_pc,415.4472673,374.8002225,-40.64704479,-9.783923975
+Alberta provincial and local,2022,2025,population,4512731,5029346,516615,11.44794582
+Alberta provincial and local,2022,2025,violent_count,70440,77489,7049,10.00709824
+Alberta provincial and local,2022,2025,violent_rate,1560.92,1540.74,-20.18,-1.292827307
+Alberta provincial and local,2022,2025,nonviolent_count,305458,294188,-11270,-3.689541606
+Alberta provincial and local,2022,2025,nonviolent_rate,6768.81,5849.43,-919.38,-13.58259428
+Alberta provincial and local,2022,2025,robbery_count,3016,3183,167,5.537135279
+Alberta provincial and local,2022,2025,robbery_rate,66.83,63.29,-3.54,-5.297022295
+Alberta provincial and local,2022,2025,property_rate,5059.71,4400.13,-659.58,-13.03592498
+Alberta provincial and local,2022,2025,other_rate,1709.1,1449.29,-259.81,-15.20156808
+Alberta provincial and local,2022,2025,csi,105.18,90.62,-14.56,-13.84293592
+Alberta provincial and local,2022,2025,violent_csi,113.64,102.04,-11.6,-10.20767335
+Alberta provincial and local,2022,2025,nonviolent_csi,102.69,86.82,-15.87,-15.45427987
+Alberta provincial and local,2023,2025,gross_actual_cad,1750000000,1885000000,135000000,7.714285714
+Alberta provincial and local,2023,2025,real_total,1836380256,1885000000,48619744.06,2.647585864
+Alberta provincial and local,2023,2025,real_pc,391.6712144,374.8002225,-16.87099191,-4.307437281
+Alberta provincial and local,2023,2025,population,4688576,5029346,340770,7.268091634
+Alberta provincial and local,2023,2025,violent_count,75866,77489,1623,2.139298236
+Alberta provincial and local,2023,2025,violent_rate,1618.1,1540.74,-77.36,-4.780915889
+Alberta provincial and local,2023,2025,nonviolent_count,300372,294188,-6184,-2.058780446
+Alberta provincial and local,2023,2025,nonviolent_rate,6406.47,5849.43,-557.04,-8.694959939
+Alberta provincial and local,2023,2025,robbery_count,3321,3183,-138,-4.155374887
+Alberta provincial and local,2023,2025,robbery_rate,70.83,63.29,-7.54,-10.64520683
+Alberta provincial and local,2023,2025,property_rate,4785.87,4400.13,-385.74,-8.059976556
+Alberta provincial and local,2023,2025,other_rate,1620.6,1449.29,-171.31,-10.57077626
+Alberta provincial and local,2023,2025,csi,104.77,90.62,-14.15,-13.50577455
+Alberta provincial and local,2023,2025,violent_csi,117.19,102.04,-15.15,-12.92772421
+Alberta provincial and local,2023,2025,nonviolent_csi,100.7,86.82,-13.88,-13.78351539
+Alberta provincial and local,2024,2025,gross_actual_cad,1877000000,1885000000,8000000,0.4262120405
+Alberta provincial and local,2024,2025,real_total,1913673179,1885000000,-28673179.4,-1.498332093
+Alberta provincial and local,2024,2025,real_pc,389.8271511,374.8002225,-15.02692853,-3.85476704
+Alberta provincial and local,2024,2025,population,4909030,5029346,120316,2.450911891
+Alberta provincial and local,2024,2025,violent_count,76349,77489,1140,1.493143329
+Alberta provincial and local,2024,2025,violent_rate,1555.28,1540.74,-14.54,-0.934879893
+Alberta provincial and local,2024,2025,nonviolent_count,288890,294188,5298,1.833916023
+Alberta provincial and local,2024,2025,nonviolent_rate,5884.87,5849.43,-35.44,-0.6022223091
+Alberta provincial and local,2024,2025,robbery_count,3247,3183,-64,-1.9710502
+Alberta provincial and local,2024,2025,robbery_rate,66.14,63.29,-2.85,-4.309041427
+Alberta provincial and local,2024,2025,property_rate,4395,4400.13,5.13,0.1167235495
+Alberta provincial and local,2024,2025,other_rate,1489.87,1449.29,-40.58,-2.723727574
+Alberta provincial and local,2024,2025,csi,97,90.62,-6.38,-6.577319588
+Alberta provincial and local,2024,2025,violent_csi,107.94,102.04,-5.9,-5.465999629
+Alberta provincial and local,2024,2025,nonviolent_csi,93.45,86.82,-6.63,-7.09470305
+Calgary CPS,2010,2019,gross_actual_cad,362320045,499177436,136857391,37.77251435
+Calgary CPS,2010,2019,real_total,517642248.5,611501079.9,93858831.4,18.1319882
+Calgary CPS,2010,2019,real_pc,460.6591698,460.1800681,-0.4791017413,-0.1040035177
+Calgary CPS,2010,2019,population,1123699,1328830,205131,18.25497753
+Calgary CPS,2010,2019,violent_count,9368,14302,4934,52.66865927
+Calgary CPS,2010,2019,violent_rate,833.68,1076.29,242.61,29.10109394
+Calgary CPS,2010,2019,nonviolent_count,45972,76540,30568,66.4926477
+Calgary CPS,2010,2019,nonviolent_rate,4091.13,5759.95,1668.82,40.79117505
+Calgary CPS,2010,2019,robbery_count,1320,1341,21,1.590909091
+Calgary CPS,2010,2019,robbery_rate,117.47,100.92,-16.55,-14.0887035
+Calgary CPS,2010,2019,property_rate,3700.1,4707.75,1007.65,27.23304776
+Calgary CPS,2010,2019,other_rate,391.03,1052.2,661.17,169.0842135
+Calgary CPS,2010,2019,csi,77.37,96.48,19.11,24.69949593
+Calgary CPS,2010,2019,violent_csi,84.34,88.73,4.39,5.205122125
+Calgary CPS,2010,2019,nonviolent_csi,74.69,99.04,24.35,32.6014192
+Calgary CPS,2010,2025,gross_actual_cad,362320045,671000000,308679955,85.19538437
+Calgary CPS,2010,2025,real_total,517642248.5,671000000,153357751.5,29.62620458
+Calgary CPS,2010,2025,real_pc,460.6591698,416.0378563,-44.62131349,-9.686405136
+Calgary CPS,2010,2025,population,1123699,1612834,489135,43.52900554
+Calgary CPS,2010,2025,violent_count,9368,16882,7514,80.20922289
+Calgary CPS,2010,2025,violent_rate,833.68,1046.73,213.05,25.55536897
+Calgary CPS,2010,2025,nonviolent_count,45972,65047,19075,41.4926477
+Calgary CPS,2010,2025,nonviolent_rate,4091.13,4033.09,-58.04,-1.418678947
+Calgary CPS,2010,2025,robbery_count,1320,1083,-237,-17.95454545
+Calgary CPS,2010,2025,robbery_rate,117.47,67.15,-50.32,-42.83646889
+Calgary CPS,2010,2025,property_rate,3700.1,3188.24,-511.86,-13.83368017
+Calgary CPS,2010,2025,other_rate,391.03,844.85,453.82,116.0575915
+Calgary CPS,2010,2025,csi,77.37,62.94,-14.43,-18.65063978
+Calgary CPS,2010,2025,violent_csi,84.34,70.68,-13.66,-16.19634811
+Calgary CPS,2010,2025,nonviolent_csi,74.69,60.38,-14.31,-19.15919132
+Calgary CPS,2019,2025,gross_actual_cad,499177436,671000000,171822564,34.42113998
+Calgary CPS,2019,2025,real_total,611501079.9,671000000,59498920.12,9.729977931
+Calgary CPS,2019,2025,real_pc,460.1800681,416.0378563,-44.14221175,-9.592378029
+Calgary CPS,2019,2025,population,1328830,1612834,284004,21.37248557
+Calgary CPS,2019,2025,violent_count,14302,16882,2580,18.03943504
+Calgary CPS,2019,2025,violent_rate,1076.29,1046.73,-29.56,-2.746471676
+Calgary CPS,2019,2025,nonviolent_count,76540,65047,-11493,-15.01567808
+Calgary CPS,2019,2025,nonviolent_rate,5759.95,4033.09,-1726.86,-29.98046858
+Calgary CPS,2019,2025,robbery_count,1341,1083,-258,-19.2393736
+Calgary CPS,2019,2025,robbery_rate,100.92,67.15,-33.77,-33.46214824
+Calgary CPS,2019,2025,property_rate,4707.75,3188.24,-1519.51,-32.27677765
+Calgary CPS,2019,2025,other_rate,1052.2,844.85,-207.35,-19.7063296
+Calgary CPS,2019,2025,csi,96.48,62.94,-33.54,-34.76368159
+Calgary CPS,2019,2025,violent_csi,88.73,70.68,-18.05,-20.34261242
+Calgary CPS,2019,2025,nonviolent_csi,99.04,60.38,-38.66,-39.03473344
+Calgary CPS,2020,2021,gross_actual_cad,494683082,515168000,20484918,4.141018512
+Calgary CPS,2020,2021,real_total,599294708.2,604882454.1,5587745.933,0.932386997
+Calgary CPS,2020,2021,real_pc,444.2415309,445.9821396,1.740608742,0.3918158526
+Calgary CPS,2020,2021,population,1349029,1356293,7264,0.5384613674
+Calgary CPS,2020,2021,violent_count,12786,14209,1423,11.12936024
+Calgary CPS,2020,2021,violent_rate,947.79,1047.63,99.84,10.53397905
+Calgary CPS,2020,2021,nonviolent_count,63952,61427,-2525,-3.948273705
+Calgary CPS,2020,2021,nonviolent_rate,4740.59,4529.04,-211.55,-4.462524707
+Calgary CPS,2020,2021,robbery_count,1013,1195,182,17.96643633
+Calgary CPS,2020,2021,robbery_rate,75.09,88.11,13.02,17.33919297
+Calgary CPS,2020,2021,property_rate,3913.48,3462.3,-451.18,-11.52886945
+Calgary CPS,2020,2021,other_rate,827.11,1066.73,239.62,28.97075359
+Calgary CPS,2020,2021,csi,82.11,75.05,-7.06,-8.598221897
+Calgary CPS,2020,2021,violent_csi,81.6,87.68,6.08,7.450980392
+Calgary CPS,2020,2021,nonviolent_csi,82.1,70.63,-11.47,-13.97076736
+Calgary CPS,2022,2025,population,1395672,1612834,217162,15.55967305
+Calgary CPS,2022,2025,violent_count,13878,16882,3004,21.64577028
+Calgary CPS,2022,2025,violent_rate,994.36,1046.73,52.37,5.266704212
+Calgary CPS,2022,2025,nonviolent_count,69775,65047,-4728,-6.776065926
+Calgary CPS,2022,2025,nonviolent_rate,4999.38,4033.09,-966.29,-19.3281967
+Calgary CPS,2022,2025,robbery_count,1122,1083,-39,-3.475935829
+Calgary CPS,2022,2025,robbery_rate,80.39,67.15,-13.24,-16.46971016
+Calgary CPS,2022,2025,property_rate,3868.67,3188.24,-680.43,-17.58821507
+Calgary CPS,2022,2025,other_rate,1130.71,844.85,-285.86,-25.28146032
+Calgary CPS,2022,2025,csi,80.12,62.94,-17.18,-21.44283575
+Calgary CPS,2022,2025,violent_csi,83.66,70.68,-12.98,-15.51518049
+Calgary CPS,2022,2025,nonviolent_csi,79.39,60.38,-19.01,-23.94508124
+Calgary CPS,2023,2025,gross_actual_cad,592000000,671000000,79000000,13.34459459
+Calgary CPS,2023,2025,real_total,624413959.1,671000000,46586040.91,7.460762245
+Calgary CPS,2023,2025,real_pc,421.9688958,416.0378563,-5.931039408,-1.405563175
+Calgary CPS,2023,2025,population,1479763,1612834,133071,8.992723835
+Calgary CPS,2023,2025,violent_count,15919,16882,963,6.049374961
+Calgary CPS,2023,2025,violent_rate,1075.78,1046.73,-29.05,-2.700366246
+Calgary CPS,2023,2025,nonviolent_count,67150,65047,-2103,-3.13179449
+Calgary CPS,2023,2025,nonviolent_rate,4537.89,4033.09,-504.8,-11.12411275
+Calgary CPS,2023,2025,robbery_count,1251,1083,-168,-13.42925659
+Calgary CPS,2023,2025,robbery_rate,84.54,67.15,-17.39,-20.57014431
+Calgary CPS,2023,2025,property_rate,3471.37,3188.24,-283.13,-8.156145844
+Calgary CPS,2023,2025,other_rate,1066.52,844.85,-221.67,-20.78442036
+Calgary CPS,2023,2025,csi,74.28,62.94,-11.34,-15.26655897
+Calgary CPS,2023,2025,violent_csi,86.72,70.68,-16.04,-18.49630996
+Calgary CPS,2023,2025,nonviolent_csi,69.94,60.38,-9.56,-13.66885902
+Calgary CPS,2024,2025,gross_actual_cad,611000000,671000000,60000000,9.819967267
+Calgary CPS,2024,2025,real_total,623447613.5,671000000,47552386.5,7.627326734
+Calgary CPS,2024,2025,real_pc,396.3407797,416.0378563,19.69707666,4.969732532
+Calgary CPS,2024,2025,population,1573009,1612834,39825,2.53177191
+Calgary CPS,2024,2025,violent_count,16490,16882,392,2.377198302
+Calgary CPS,2024,2025,violent_rate,1048.31,1046.73,-1.58,-0.1507187759
+Calgary CPS,2024,2025,nonviolent_count,59097,65047,5950,10.06819297
+Calgary CPS,2024,2025,nonviolent_rate,3756.94,4033.09,276.15,7.350396866
+Calgary CPS,2024,2025,robbery_count,1241,1083,-158,-12.73166801
+Calgary CPS,2024,2025,robbery_rate,78.89,67.15,-11.74,-14.88148054
+Calgary CPS,2024,2025,property_rate,2899.16,3188.24,289.08,9.971164061
+Calgary CPS,2024,2025,other_rate,857.78,844.85,-12.93,-1.507379515
+Calgary CPS,2024,2025,csi,64.28,62.94,-1.34,-2.084629745
+Calgary CPS,2024,2025,violent_csi,80.9,70.68,-10.22,-12.6328801
+Calgary CPS,2024,2025,nonviolent_csi,58.18,60.38,2.2,3.781368168
+Calgary municipal FIR,2010,2019,gross_actual_cad,368507000,517498000,148991000,40.43098232
+Calgary municipal FIR,2010,2019,real_total,526481476,633944090.8,107462614.9,20.41147121
+Calgary municipal FIR,2010,2019,real_pc,468.5253577,477.0693699,8.5440122,1.823596537
+Calgary municipal FIR,2010,2019,population,1123699,1328830,205131,18.25497753
+Calgary municipal FIR,2010,2019,violent_count,9368,14302,4934,52.66865927
+Calgary municipal FIR,2010,2019,violent_rate,833.68,1076.29,242.61,29.10109394
+Calgary municipal FIR,2010,2019,nonviolent_count,45972,76540,30568,66.4926477
+Calgary municipal FIR,2010,2019,nonviolent_rate,4091.13,5759.95,1668.82,40.79117505
+Calgary municipal FIR,2010,2019,robbery_count,1320,1341,21,1.590909091
+Calgary municipal FIR,2010,2019,robbery_rate,117.47,100.92,-16.55,-14.0887035
+Calgary municipal FIR,2010,2019,property_rate,3700.1,4707.75,1007.65,27.23304776
+Calgary municipal FIR,2010,2019,other_rate,391.03,1052.2,661.17,169.0842135
+Calgary municipal FIR,2010,2019,csi,77.37,96.48,19.11,24.69949593
+Calgary municipal FIR,2010,2019,violent_csi,84.34,88.73,4.39,5.205122125
+Calgary municipal FIR,2010,2019,nonviolent_csi,74.69,99.04,24.35,32.6014192
+Calgary municipal FIR,2010,2025,gross_actual_cad,368507000,690636000,322129000,87.4146217
+Calgary municipal FIR,2010,2025,real_total,526481476,690636000,164154524,31.17954411
+Calgary municipal FIR,2010,2025,real_pc,468.5253577,428.2126989,-40.31265884,-8.604157316
+Calgary municipal FIR,2010,2025,population,1123699,1612834,489135,43.52900554
+Calgary municipal FIR,2010,2025,violent_count,9368,16882,7514,80.20922289
+Calgary municipal FIR,2010,2025,violent_rate,833.68,1046.73,213.05,25.55536897
+Calgary municipal FIR,2010,2025,nonviolent_count,45972,65047,19075,41.4926477
+Calgary municipal FIR,2010,2025,nonviolent_rate,4091.13,4033.09,-58.04,-1.418678947
+Calgary municipal FIR,2010,2025,robbery_count,1320,1083,-237,-17.95454545
+Calgary municipal FIR,2010,2025,robbery_rate,117.47,67.15,-50.32,-42.83646889
+Calgary municipal FIR,2010,2025,property_rate,3700.1,3188.24,-511.86,-13.83368017
+Calgary municipal FIR,2010,2025,other_rate,391.03,844.85,453.82,116.0575915
+Calgary municipal FIR,2010,2025,csi,77.37,62.94,-14.43,-18.65063978
+Calgary municipal FIR,2010,2025,violent_csi,84.34,70.68,-13.66,-16.19634811
+Calgary municipal FIR,2010,2025,nonviolent_csi,74.69,60.38,-14.31,-19.15919132
+Calgary municipal FIR,2019,2025,gross_actual_cad,517498000,690636000,173138000,33.45674766
+Calgary municipal FIR,2019,2025,real_total,633944090.8,690636000,56691909.15,8.94273012
+Calgary municipal FIR,2019,2025,real_pc,477.0693699,428.2126989,-48.85667104,-10.24099934
+Calgary municipal FIR,2019,2025,population,1328830,1612834,284004,21.37248557
+Calgary municipal FIR,2019,2025,violent_count,14302,16882,2580,18.03943504
+Calgary municipal FIR,2019,2025,violent_rate,1076.29,1046.73,-29.56,-2.746471676
+Calgary municipal FIR,2019,2025,nonviolent_count,76540,65047,-11493,-15.01567808
+Calgary municipal FIR,2019,2025,nonviolent_rate,5759.95,4033.09,-1726.86,-29.98046858
+Calgary municipal FIR,2019,2025,robbery_count,1341,1083,-258,-19.2393736
+Calgary municipal FIR,2019,2025,robbery_rate,100.92,67.15,-33.77,-33.46214824
+Calgary municipal FIR,2019,2025,property_rate,4707.75,3188.24,-1519.51,-32.27677765
+Calgary municipal FIR,2019,2025,other_rate,1052.2,844.85,-207.35,-19.7063296
+Calgary municipal FIR,2019,2025,csi,96.48,62.94,-33.54,-34.76368159
+Calgary municipal FIR,2019,2025,violent_csi,88.73,70.68,-18.05,-20.34261242
+Calgary municipal FIR,2019,2025,nonviolent_csi,99.04,60.38,-38.66,-39.03473344
+Calgary municipal FIR,2020,2021,gross_actual_cad,515088000,520784000,5696000,1.10583046
+Calgary municipal FIR,2020,2021,real_total,624014695.2,611476458.1,-12538237.09,-2.009285549
+Calgary municipal FIR,2020,2021,real_pc,462.5658123,450.8439239,-11.72188838,-2.534101757
+Calgary municipal FIR,2020,2021,population,1349029,1356293,7264,0.5384613674
+Calgary municipal FIR,2020,2021,violent_count,12786,14209,1423,11.12936024
+Calgary municipal FIR,2020,2021,violent_rate,947.79,1047.63,99.84,10.53397905
+Calgary municipal FIR,2020,2021,nonviolent_count,63952,61427,-2525,-3.948273705
+Calgary municipal FIR,2020,2021,nonviolent_rate,4740.59,4529.04,-211.55,-4.462524707
+Calgary municipal FIR,2020,2021,robbery_count,1013,1195,182,17.96643633
+Calgary municipal FIR,2020,2021,robbery_rate,75.09,88.11,13.02,17.33919297
+Calgary municipal FIR,2020,2021,property_rate,3913.48,3462.3,-451.18,-11.52886945
+Calgary municipal FIR,2020,2021,other_rate,827.11,1066.73,239.62,28.97075359
+Calgary municipal FIR,2020,2021,csi,82.11,75.05,-7.06,-8.598221897
+Calgary municipal FIR,2020,2021,violent_csi,81.6,87.68,6.08,7.450980392
+Calgary municipal FIR,2020,2021,nonviolent_csi,82.1,70.63,-11.47,-13.97076736
+Calgary municipal FIR,2022,2025,gross_actual_cad,548176000,690636000,142460000,25.98800385
+Calgary municipal FIR,2022,2025,real_total,600220192.4,690636000,90415807.62,15.06377306
+Calgary municipal FIR,2022,2025,real_pc,430.0582031,428.2126989,-1.84550417,-0.4291289311
+Calgary municipal FIR,2022,2025,population,1395672,1612834,217162,15.55967305
+Calgary municipal FIR,2022,2025,violent_count,13878,16882,3004,21.64577028
+Calgary municipal FIR,2022,2025,violent_rate,994.36,1046.73,52.37,5.266704212
+Calgary municipal FIR,2022,2025,nonviolent_count,69775,65047,-4728,-6.776065926
+Calgary municipal FIR,2022,2025,nonviolent_rate,4999.38,4033.09,-966.29,-19.3281967
+Calgary municipal FIR,2022,2025,robbery_count,1122,1083,-39,-3.475935829
+Calgary municipal FIR,2022,2025,robbery_rate,80.39,67.15,-13.24,-16.46971016
+Calgary municipal FIR,2022,2025,property_rate,3868.67,3188.24,-680.43,-17.58821507
+Calgary municipal FIR,2022,2025,other_rate,1130.71,844.85,-285.86,-25.28146032
+Calgary municipal FIR,2022,2025,csi,80.12,62.94,-17.18,-21.44283575
+Calgary municipal FIR,2022,2025,violent_csi,83.66,70.68,-12.98,-15.51518049
+Calgary municipal FIR,2022,2025,nonviolent_csi,79.39,60.38,-19.01,-23.94508124
+Calgary municipal FIR,2023,2025,gross_actual_cad,609290000,690636000,81346000,13.35094947
+Calgary municipal FIR,2023,2025,real_total,642650643.8,690636000,47985356.2,7.466787229
+Calgary municipal FIR,2023,2025,real_pc,434.2929535,428.2126989,-6.080254647,-1.400035298
+Calgary municipal FIR,2023,2025,population,1479763,1612834,133071,8.992723835
+Calgary municipal FIR,2023,2025,violent_count,15919,16882,963,6.049374961
+Calgary municipal FIR,2023,2025,violent_rate,1075.78,1046.73,-29.05,-2.700366246
+Calgary municipal FIR,2023,2025,nonviolent_count,67150,65047,-2103,-3.13179449
+Calgary municipal FIR,2023,2025,nonviolent_rate,4537.89,4033.09,-504.8,-11.12411275
+Calgary municipal FIR,2023,2025,robbery_count,1251,1083,-168,-13.42925659
+Calgary municipal FIR,2023,2025,robbery_rate,84.54,67.15,-17.39,-20.57014431
+Calgary municipal FIR,2023,2025,property_rate,3471.37,3188.24,-283.13,-8.156145844
+Calgary municipal FIR,2023,2025,other_rate,1066.52,844.85,-221.67,-20.78442036
+Calgary municipal FIR,2023,2025,csi,74.28,62.94,-11.34,-15.26655897
+Calgary municipal FIR,2023,2025,violent_csi,86.72,70.68,-16.04,-18.49630996
+Calgary municipal FIR,2023,2025,nonviolent_csi,69.94,60.38,-9.56,-13.66885902
+Calgary municipal FIR,2024,2025,gross_actual_cad,629432000,690636000,61204000,9.723687388
+Calgary municipal FIR,2024,2025,real_total,642255119.9,690636000,48380880.09,7.532969157
+Calgary municipal FIR,2024,2025,real_pc,408.297168,428.2126989,19.91553091,4.877704885
+Calgary municipal FIR,2024,2025,population,1573009,1612834,39825,2.53177191
+Calgary municipal FIR,2024,2025,violent_count,16490,16882,392,2.377198302
+Calgary municipal FIR,2024,2025,violent_rate,1048.31,1046.73,-1.58,-0.1507187759
+Calgary municipal FIR,2024,2025,nonviolent_count,59097,65047,5950,10.06819297
+Calgary municipal FIR,2024,2025,nonviolent_rate,3756.94,4033.09,276.15,7.350396866
+Calgary municipal FIR,2024,2025,robbery_count,1241,1083,-158,-12.73166801
+Calgary municipal FIR,2024,2025,robbery_rate,78.89,67.15,-11.74,-14.88148054
+Calgary municipal FIR,2024,2025,property_rate,2899.16,3188.24,289.08,9.971164061
+Calgary municipal FIR,2024,2025,other_rate,857.78,844.85,-12.93,-1.507379515
+Calgary municipal FIR,2024,2025,csi,64.28,62.94,-1.34,-2.084629745
+Calgary municipal FIR,2024,2025,violent_csi,80.9,70.68,-10.22,-12.6328801
+Calgary municipal FIR,2024,2025,nonviolent_csi,58.18,60.38,2.2,3.781368168
+Edmonton EPS,2010,2019,gross_actual_cad,283409941,450897450,167487509,59.09725975
+Edmonton EPS,2010,2019,real_total,393176525.1,536857648.2,143681123.1,36.54366776
+Edmonton EPS,2010,2019,real_pc,473.0466712,524.6300946,51.5834234,10.90451039
+Edmonton EPS,2010,2019,population,831158,1023307,192149,23.11822782
+Edmonton EPS,2010,2019,violent_count,10624,13227,2603,24.50112952
+Edmonton EPS,2010,2019,violent_rate,1278.22,1292.57,14.35,1.122654942
+Edmonton EPS,2010,2019,nonviolent_count,56073,91511,35438,63.19975746
+Edmonton EPS,2010,2019,nonviolent_rate,6746.37,8942.67,2196.3,32.55528529
+Edmonton EPS,2010,2019,robbery_count,1300,1484,184,14.15384615
+Edmonton EPS,2010,2019,robbery_rate,156.41,145.02,-11.39,-7.282143085
+Edmonton EPS,2010,2019,property_rate,5034.42,6432.48,1398.06,27.77003111
+Edmonton EPS,2010,2019,other_rate,1711.95,2510.19,798.24,46.62753001
+Edmonton EPS,2010,2019,csi,111.29,129.69,18.4,16.53338126
+Edmonton EPS,2010,2019,violent_csi,127.32,129.06,1.74,1.36663525
+Edmonton EPS,2010,2019,nonviolent_csi,105.13,129.62,24.49,23.29496813
+Edmonton EPS,2010,2025,gross_actual_cad,283409941,608717000,325307059,114.783221
+Edmonton EPS,2010,2025,real_total,393176525.1,608717000,215540474.9,54.82028073
+Edmonton EPS,2010,2025,real_pc,473.0466712,491.5767244,18.53005324,3.917172315
+Edmonton EPS,2010,2025,population,831158,1238295,407137,48.98430864
+Edmonton EPS,2010,2025,violent_count,10624,17156,6532,61.48343373
+Edmonton EPS,2010,2025,violent_rate,1278.22,1385.45,107.23,8.389009717
+Edmonton EPS,2010,2025,nonviolent_count,56073,79836,23763,42.37868493
+Edmonton EPS,2010,2025,nonviolent_rate,6746.37,6447.25,-299.12,-4.433791802
+Edmonton EPS,2010,2025,robbery_count,1300,1416,116,8.923076923
+Edmonton EPS,2010,2025,robbery_rate,156.41,114.35,-42.06,-26.89086376
+Edmonton EPS,2010,2025,property_rate,5034.42,4756.7,-277.72,-5.516424931
+Edmonton EPS,2010,2025,other_rate,1711.95,1690.55,-21.4,-1.250036508
+Edmonton EPS,2010,2025,csi,111.29,103.86,-7.43,-6.676251236
+Edmonton EPS,2010,2025,violent_csi,127.32,126.48,-0.84,-0.6597549482
+Edmonton EPS,2010,2025,nonviolent_csi,105.13,95.69,-9.44,-8.979358889
+Edmonton EPS,2019,2025,gross_actual_cad,450897450,608717000,157819550,35.00120704
+Edmonton EPS,2019,2025,real_total,536857648.2,608717000,71859351.78,13.38517799
+Edmonton EPS,2019,2025,real_pc,524.6300946,491.5767244,-33.05337016,-6.300319119
+Edmonton EPS,2019,2025,population,1023307,1238295,214988,21.00913997
+Edmonton EPS,2019,2025,violent_count,13227,17156,3929,29.70439253
+Edmonton EPS,2019,2025,violent_rate,1292.57,1385.45,92.88,7.185684334
+Edmonton EPS,2019,2025,nonviolent_count,91511,79836,-11675,-12.75802909
+Edmonton EPS,2019,2025,nonviolent_rate,8942.67,6447.25,-2495.42,-27.90464145
+Edmonton EPS,2019,2025,robbery_count,1484,1416,-68,-4.582210243
+Edmonton EPS,2019,2025,robbery_rate,145.02,114.35,-30.67,-21.14880706
+Edmonton EPS,2019,2025,property_rate,6432.48,4756.7,-1675.78,-26.05184936
+Edmonton EPS,2019,2025,other_rate,2510.19,1690.55,-819.64,-32.65250838
+Edmonton EPS,2019,2025,csi,129.69,103.86,-25.83,-19.9167245
+Edmonton EPS,2019,2025,violent_csi,129.06,126.48,-2.58,-1.9990702
+Edmonton EPS,2019,2025,nonviolent_csi,129.62,95.69,-33.93,-26.17651597
+Edmonton EPS,2020,2021,gross_actual_cad,469497262,488906000,19408738,4.133940615
+Edmonton EPS,2020,2021,real_total,553208591.4,559452838.9,6244247.558,1.128732933
+Edmonton EPS,2020,2021,real_pc,529.9308489,532.3331277,2.402278834,0.4533193037
+Edmonton EPS,2020,2021,population,1043926,1050945,7019,0.6723656658
+Edmonton EPS,2020,2021,violent_count,12994,12995,1,0.007695859628
+Edmonton EPS,2020,2021,violent_rate,1244.72,1236.51,-8.21,-0.6595860917
+Edmonton EPS,2020,2021,nonviolent_count,74404,70642,-3762,-5.056179775
+Edmonton EPS,2020,2021,nonviolent_rate,7127.33,6721.76,-405.57,-5.690349682
+Edmonton EPS,2020,2021,robbery_count,1188,975,-213,-17.92929293
+Edmonton EPS,2020,2021,robbery_rate,113.8,92.77,-21.03,-18.4797891
+Edmonton EPS,2020,2021,property_rate,5097.87,4453.52,-644.35,-12.63959261
+Edmonton EPS,2020,2021,other_rate,2029.45,2268.24,238.79,11.76624209
+Edmonton EPS,2020,2021,csi,116.62,106.46,-10.16,-8.712056251
+Edmonton EPS,2020,2021,violent_csi,129.24,127.25,-1.99,-1.539770969
+Edmonton EPS,2020,2021,nonviolent_csi,111.81,99.05,-12.76,-11.41221715
+Edmonton EPS,2022,2025,gross_actual_cad,484083000,608717000,124634000,25.74641126
+Edmonton EPS,2022,2025,real_total,521061562.5,608717000,87655437.5,16.82247239
+Edmonton EPS,2022,2025,real_pc,485.0793467,491.5767244,6.497377729,1.339446376
+Edmonton EPS,2022,2025,population,1074178,1238295,164117,15.27838031
+Edmonton EPS,2022,2025,violent_count,15191,17156,1965,12.93529063
+Edmonton EPS,2022,2025,violent_rate,1414.2,1385.45,-28.75,-2.032951492
+Edmonton EPS,2022,2025,nonviolent_count,78076,79836,1760,2.254213843
+Edmonton EPS,2022,2025,nonviolent_rate,7268.44,6447.25,-821.19,-11.29802268
+Edmonton EPS,2022,2025,robbery_count,1194,1416,222,18.59296482
+Edmonton EPS,2022,2025,robbery_rate,111.15,114.35,3.2,2.878992353
+Edmonton EPS,2022,2025,property_rate,5126.25,4756.7,-369.55,-7.208973421
+Edmonton EPS,2022,2025,other_rate,2142.2,1690.55,-451.65,-21.0834656
+Edmonton EPS,2022,2025,csi,112.49,103.86,-8.63,-7.671793048
+Edmonton EPS,2022,2025,violent_csi,128.78,126.48,-2.3,-1.785991614
+Edmonton EPS,2022,2025,nonviolent_csi,106.93,95.69,-11.24,-10.51154961
+Edmonton EPS,2023,2025,gross_actual_cad,510487000,608717000,98230000,19.2424097
+Edmonton EPS,2023,2025,real_total,534303459.2,608717000,74413540.82,13.92720551
+Edmonton EPS,2023,2025,real_pc,474.0166053,491.5767244,17.56011918,3.704536715
+Edmonton EPS,2023,2025,population,1127183,1238295,111112,9.857494302
+Edmonton EPS,2023,2025,violent_count,16407,17156,749,4.565124642
+Edmonton EPS,2023,2025,violent_rate,1455.58,1385.45,-70.13,-4.81801069
+Edmonton EPS,2023,2025,nonviolent_count,71213,79836,8623,12.10874419
+Edmonton EPS,2023,2025,nonviolent_rate,6317.79,6447.25,129.46,2.04913427
+Edmonton EPS,2023,2025,robbery_count,1307,1416,109,8.339709258
+Edmonton EPS,2023,2025,robbery_rate,115.95,114.35,-1.6,-1.379905132
+Edmonton EPS,2023,2025,property_rate,4408.96,4756.7,347.74,7.887120772
+Edmonton EPS,2023,2025,other_rate,1908.83,1690.55,-218.28,-11.43527711
+Edmonton EPS,2023,2025,csi,114.91,103.86,-11.05,-9.616221391
+Edmonton EPS,2023,2025,violent_csi,135.97,126.48,-9.49,-6.979480768
+Edmonton EPS,2023,2025,nonviolent_csi,107.46,95.69,-11.77,-10.95291271
+Edmonton EPS,2024,2025,gross_actual_cad,564376000,608717000,44341000,7.856641672
+Edmonton EPS,2024,2025,real_total,574827407.4,608717000,33889592.59,5.895611823
+Edmonton EPS,2024,2025,real_pc,479.9142803,491.5767244,11.66244417,2.430109844
+Edmonton EPS,2024,2025,population,1197771,1238295,40524,3.383284451
+Edmonton EPS,2024,2025,violent_count,17022,17156,134,0.7872165433
+Edmonton EPS,2024,2025,violent_rate,1421.14,1385.45,-35.69,-2.511364116
+Edmonton EPS,2024,2025,nonviolent_count,73672,79836,6164,8.366815072
+Edmonton EPS,2024,2025,nonviolent_rate,6150.76,6447.25,296.49,4.820379921
+Edmonton EPS,2024,2025,robbery_count,1278,1416,138,10.79812207
+Edmonton EPS,2024,2025,robbery_rate,106.7,114.35,7.65,7.169634489
+Edmonton EPS,2024,2025,property_rate,4320.02,4756.7,436.68,10.10828654
+Edmonton EPS,2024,2025,other_rate,1830.73,1690.55,-140.18,-7.657054836
+Edmonton EPS,2024,2025,csi,111.11,103.86,-7.25,-6.525065251
+Edmonton EPS,2024,2025,violent_csi,122.51,126.48,3.97,3.240551792
+Edmonton EPS,2024,2025,nonviolent_csi,107.49,95.69,-11.8,-10.97776537
+Edmonton municipal FIR,2010,2019,gross_actual_cad,292496000,465928000,173432000,59.29380231
+Edmonton municipal FIR,2010,2019,real_total,405781676.2,554753659.2,148971983.1,36.71234849
+Edmonton municipal FIR,2010,2019,real_pc,488.2124411,542.1185033,53.90606211,11.0415175
+Edmonton municipal FIR,2010,2019,population,831158,1023307,192149,23.11822782
+Edmonton municipal FIR,2010,2019,violent_count,10624,13227,2603,24.50112952
+Edmonton municipal FIR,2010,2019,violent_rate,1278.22,1292.57,14.35,1.122654942
+Edmonton municipal FIR,2010,2019,nonviolent_count,56073,91511,35438,63.19975746
+Edmonton municipal FIR,2010,2019,nonviolent_rate,6746.37,8942.67,2196.3,32.55528529
+Edmonton municipal FIR,2010,2019,robbery_count,1300,1484,184,14.15384615
+Edmonton municipal FIR,2010,2019,robbery_rate,156.41,145.02,-11.39,-7.282143085
+Edmonton municipal FIR,2010,2019,property_rate,5034.42,6432.48,1398.06,27.77003111
+Edmonton municipal FIR,2010,2019,other_rate,1711.95,2510.19,798.24,46.62753001
+Edmonton municipal FIR,2010,2019,csi,111.29,129.69,18.4,16.53338126
+Edmonton municipal FIR,2010,2019,violent_csi,127.32,129.06,1.74,1.36663525
+Edmonton municipal FIR,2010,2019,nonviolent_csi,105.13,129.62,24.49,23.29496813
+Edmonton municipal FIR,2010,2025,gross_actual_cad,292496000,631478000,338982000,115.8928669
+Edmonton municipal FIR,2010,2025,real_total,405781676.2,631478000,225696323.8,55.62013691
+Edmonton municipal FIR,2010,2025,real_pc,488.2124411,509.9576434,21.74520222,4.454045082
+Edmonton municipal FIR,2010,2025,population,831158,1238295,407137,48.98430864
+Edmonton municipal FIR,2010,2025,violent_count,10624,17156,6532,61.48343373
+Edmonton municipal FIR,2010,2025,violent_rate,1278.22,1385.45,107.23,8.389009717
+Edmonton municipal FIR,2010,2025,nonviolent_count,56073,79836,23763,42.37868493
+Edmonton municipal FIR,2010,2025,nonviolent_rate,6746.37,6447.25,-299.12,-4.433791802
+Edmonton municipal FIR,2010,2025,robbery_count,1300,1416,116,8.923076923
+Edmonton municipal FIR,2010,2025,robbery_rate,156.41,114.35,-42.06,-26.89086376
+Edmonton municipal FIR,2010,2025,property_rate,5034.42,4756.7,-277.72,-5.516424931
+Edmonton municipal FIR,2010,2025,other_rate,1711.95,1690.55,-21.4,-1.250036508
+Edmonton municipal FIR,2010,2025,csi,111.29,103.86,-7.43,-6.676251236
+Edmonton municipal FIR,2010,2025,violent_csi,127.32,126.48,-0.84,-0.6597549482
+Edmonton municipal FIR,2010,2025,nonviolent_csi,105.13,95.69,-9.44,-8.979358889
+Edmonton municipal FIR,2019,2025,gross_actual_cad,465928000,631478000,165550000,35.53124088
+Edmonton municipal FIR,2019,2025,real_total,554753659.2,631478000,76724340.78,13.83034425
+Edmonton municipal FIR,2019,2025,real_pc,542.1185033,509.9576434,-32.16085989,-5.932440914
+Edmonton municipal FIR,2019,2025,population,1023307,1238295,214988,21.00913997
+Edmonton municipal FIR,2019,2025,violent_count,13227,17156,3929,29.70439253
+Edmonton municipal FIR,2019,2025,violent_rate,1292.57,1385.45,92.88,7.185684334
+Edmonton municipal FIR,2019,2025,nonviolent_count,91511,79836,-11675,-12.75802909
+Edmonton municipal FIR,2019,2025,nonviolent_rate,8942.67,6447.25,-2495.42,-27.90464145
+Edmonton municipal FIR,2019,2025,robbery_count,1484,1416,-68,-4.582210243
+Edmonton municipal FIR,2019,2025,robbery_rate,145.02,114.35,-30.67,-21.14880706
+Edmonton municipal FIR,2019,2025,property_rate,6432.48,4756.7,-1675.78,-26.05184936
+Edmonton municipal FIR,2019,2025,other_rate,2510.19,1690.55,-819.64,-32.65250838
+Edmonton municipal FIR,2019,2025,csi,129.69,103.86,-25.83,-19.9167245
+Edmonton municipal FIR,2019,2025,violent_csi,129.06,126.48,-2.58,-1.9990702
+Edmonton municipal FIR,2019,2025,nonviolent_csi,129.62,95.69,-33.93,-26.17651597
+Edmonton municipal FIR,2020,2021,gross_actual_cad,483375000,499947000,16572000,3.428394104
+Edmonton municipal FIR,2020,2021,real_total,569560729.1,572087003.4,2526274.261,0.4435478312
+Edmonton municipal FIR,2020,2021,real_pc,545.5949264,544.3548457,-1.24008062,-0.2272896173
+Edmonton municipal FIR,2020,2021,population,1043926,1050945,7019,0.6723656658
+Edmonton municipal FIR,2020,2021,violent_count,12994,12995,1,0.007695859628
+Edmonton municipal FIR,2020,2021,violent_rate,1244.72,1236.51,-8.21,-0.6595860917
+Edmonton municipal FIR,2020,2021,nonviolent_count,74404,70642,-3762,-5.056179775
+Edmonton municipal FIR,2020,2021,nonviolent_rate,7127.33,6721.76,-405.57,-5.690349682
+Edmonton municipal FIR,2020,2021,robbery_count,1188,975,-213,-17.92929293
+Edmonton municipal FIR,2020,2021,robbery_rate,113.8,92.77,-21.03,-18.4797891
+Edmonton municipal FIR,2020,2021,property_rate,5097.87,4453.52,-644.35,-12.63959261
+Edmonton municipal FIR,2020,2021,other_rate,2029.45,2268.24,238.79,11.76624209
+Edmonton municipal FIR,2020,2021,csi,116.62,106.46,-10.16,-8.712056251
+Edmonton municipal FIR,2020,2021,violent_csi,129.24,127.25,-1.99,-1.539770969
+Edmonton municipal FIR,2020,2021,nonviolent_csi,111.81,99.05,-12.76,-11.41221715
+Edmonton municipal FIR,2022,2025,gross_actual_cad,506507000,631478000,124971000,24.67310422
+Edmonton municipal FIR,2022,2025,real_total,545198506.9,631478000,86279493.06,15.82533553
+Edmonton municipal FIR,2022,2025,real_pc,507.5495001,509.9576434,2.408143248,0.4744647069
+Edmonton municipal FIR,2022,2025,population,1074178,1238295,164117,15.27838031
+Edmonton municipal FIR,2022,2025,violent_count,15191,17156,1965,12.93529063
+Edmonton municipal FIR,2022,2025,violent_rate,1414.2,1385.45,-28.75,-2.032951492
+Edmonton municipal FIR,2022,2025,nonviolent_count,78076,79836,1760,2.254213843
+Edmonton municipal FIR,2022,2025,nonviolent_rate,7268.44,6447.25,-821.19,-11.29802268
+Edmonton municipal FIR,2022,2025,robbery_count,1194,1416,222,18.59296482
+Edmonton municipal FIR,2022,2025,robbery_rate,111.15,114.35,3.2,2.878992353
+Edmonton municipal FIR,2022,2025,property_rate,5126.25,4756.7,-369.55,-7.208973421
+Edmonton municipal FIR,2022,2025,other_rate,2142.2,1690.55,-451.65,-21.0834656
+Edmonton municipal FIR,2022,2025,csi,112.49,103.86,-8.63,-7.671793048
+Edmonton municipal FIR,2022,2025,violent_csi,128.78,126.48,-2.3,-1.785991614
+Edmonton municipal FIR,2022,2025,nonviolent_csi,106.93,95.69,-11.24,-10.51154961
+Edmonton municipal FIR,2023,2025,gross_actual_cad,531467000,631478000,100011000,18.81791344
+Edmonton municipal FIR,2023,2025,real_total,556262268.3,631478000,75215731.74,13.52163108
+Edmonton municipal FIR,2023,2025,real_pc,493.4977446,509.9576434,16.45989876,3.335354405
+Edmonton municipal FIR,2023,2025,population,1127183,1238295,111112,9.857494302
+Edmonton municipal FIR,2023,2025,violent_count,16407,17156,749,4.565124642
+Edmonton municipal FIR,2023,2025,violent_rate,1455.58,1385.45,-70.13,-4.81801069
+Edmonton municipal FIR,2023,2025,nonviolent_count,71213,79836,8623,12.10874419
+Edmonton municipal FIR,2023,2025,nonviolent_rate,6317.79,6447.25,129.46,2.04913427
+Edmonton municipal FIR,2023,2025,robbery_count,1307,1416,109,8.339709258
+Edmonton municipal FIR,2023,2025,robbery_rate,115.95,114.35,-1.6,-1.379905132
+Edmonton municipal FIR,2023,2025,property_rate,4408.96,4756.7,347.74,7.887120772
+Edmonton municipal FIR,2023,2025,other_rate,1908.83,1690.55,-218.28,-11.43527711
+Edmonton municipal FIR,2023,2025,csi,114.91,103.86,-11.05,-9.616221391
+Edmonton municipal FIR,2023,2025,violent_csi,135.97,126.48,-9.49,-6.979480768
+Edmonton municipal FIR,2023,2025,nonviolent_csi,107.46,95.69,-11.77,-10.95291271
+Edmonton municipal FIR,2024,2025,gross_actual_cad,587580000,631478000,43898000,7.470982675
+Edmonton municipal FIR,2024,2025,real_total,598461111.1,631478000,33016888.89,5.516964808
+Edmonton municipal FIR,2024,2025,real_pc,499.6456845,509.9576434,10.31195892,2.063854296
+Edmonton municipal FIR,2024,2025,population,1197771,1238295,40524,3.383284451
+Edmonton municipal FIR,2024,2025,violent_count,17022,17156,134,0.7872165433
+Edmonton municipal FIR,2024,2025,violent_rate,1421.14,1385.45,-35.69,-2.511364116
+Edmonton municipal FIR,2024,2025,nonviolent_count,73672,79836,6164,8.366815072
+Edmonton municipal FIR,2024,2025,nonviolent_rate,6150.76,6447.25,296.49,4.820379921
+Edmonton municipal FIR,2024,2025,robbery_count,1278,1416,138,10.79812207
+Edmonton municipal FIR,2024,2025,robbery_rate,106.7,114.35,7.65,7.169634489
+Edmonton municipal FIR,2024,2025,property_rate,4320.02,4756.7,436.68,10.10828654
+Edmonton municipal FIR,2024,2025,other_rate,1830.73,1690.55,-140.18,-7.657054836
+Edmonton municipal FIR,2024,2025,csi,111.11,103.86,-7.25,-6.525065251
+Edmonton municipal FIR,2024,2025,violent_csi,122.51,126.48,3.97,3.240551792
+Edmonton municipal FIR,2024,2025,nonviolent_csi,107.49,95.69,-11.8,-10.97776537

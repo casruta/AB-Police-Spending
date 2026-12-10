@@ -1,0 +1,124 @@
+series,outcome,variant,timing,n,pearson_r
+Alberta government contract program,violent,omit spending change in 2019,same year,14,0.32749503
+Alberta government contract program,violent,omit spending change in 2022,same year,14,0.045566354
+Alberta government contract program,violent,assign fiscal expenditure to ending year,same year,14,-0.23948163
+Alberta government contract program,violent,add verified 2021-22 program contingency only,same year,15,0.11675403
+Alberta government contract program,violent,omit spending change in 2019,next year,13,-0.28447457
+Alberta government contract program,violent,omit spending change in 2022,next year,13,-0.38384833
+Alberta government contract program,violent,assign fiscal expenditure to ending year,next year,13,-0.49987683
+Alberta government contract program,violent,add verified 2021-22 program contingency only,next year,14,-0.1369365
+Alberta government contract program,violent,reversed ordering,crime growth vs following spending growth,14,-0.14514925
+Alberta government contract program,nonviolent,omit spending change in 2019,same year,14,0.057626588
+Alberta government contract program,nonviolent,omit spending change in 2022,same year,14,-0.16470765
+Alberta government contract program,nonviolent,assign fiscal expenditure to ending year,same year,14,-0.15338101
+Alberta government contract program,nonviolent,add verified 2021-22 program contingency only,same year,15,-0.32912663
+Alberta government contract program,nonviolent,omit spending change in 2019,next year,13,-0.42250944
+Alberta government contract program,nonviolent,omit spending change in 2022,next year,13,-0.059210468
+Alberta government contract program,nonviolent,assign fiscal expenditure to ending year,next year,13,-0.059838482
+Alberta government contract program,nonviolent,add verified 2021-22 program contingency only,next year,14,0.27224392
+Alberta government contract program,nonviolent,reversed ordering,crime growth vs following spending growth,14,-0.35524375
+Alberta government contract program,robbery,omit spending change in 2019,same year,14,0.078307872
+Alberta government contract program,robbery,omit spending change in 2022,same year,14,-0.024931106
+Alberta government contract program,robbery,assign fiscal expenditure to ending year,same year,14,0.038429933
+Alberta government contract program,robbery,add verified 2021-22 program contingency only,same year,15,-0.097310919
+Alberta government contract program,robbery,omit spending change in 2019,next year,13,-0.19654533
+Alberta government contract program,robbery,omit spending change in 2022,next year,13,-0.077670108
+Alberta government contract program,robbery,assign fiscal expenditure to ending year,next year,13,-0.28361621
+Alberta government contract program,robbery,add verified 2021-22 program contingency only,next year,14,-0.049683417
+Alberta government contract program,robbery,reversed ordering,crime growth vs following spending growth,14,-0.55336772
+Alberta municipal grant,violent,omit spending change in 2019,same year,10,0.00091648171
+Alberta municipal grant,violent,omit spending change in 2022,same year,10,0.14913581
+Alberta municipal grant,violent,assign fiscal expenditure to ending year,same year,10,0.0015374754
+Alberta municipal grant,violent,omit spending change in 2019,next year,9,0.15795635
+Alberta municipal grant,violent,omit spending change in 2022,next year,9,0.31313743
+Alberta municipal grant,violent,assign fiscal expenditure to ending year,next year,9,0.35992529
+Alberta municipal grant,violent,reversed ordering,crime growth vs following spending growth,10,-0.11417039
+Alberta municipal grant,nonviolent,omit spending change in 2019,same year,10,0.14884232
+Alberta municipal grant,nonviolent,omit spending change in 2022,same year,10,0.42739687
+Alberta municipal grant,nonviolent,assign fiscal expenditure to ending year,same year,10,0.022842149
+Alberta municipal grant,nonviolent,omit spending change in 2019,next year,9,0.41992127
+Alberta municipal grant,nonviolent,omit spending change in 2022,next year,9,0.13561189
+Alberta municipal grant,nonviolent,assign fiscal expenditure to ending year,next year,9,0.33435475
+Alberta municipal grant,nonviolent,reversed ordering,crime growth vs following spending growth,10,0.43107837
+Alberta municipal grant,robbery,omit spending change in 2019,same year,10,-0.059532763
+Alberta municipal grant,robbery,omit spending change in 2022,same year,10,0.014688147
+Alberta municipal grant,robbery,assign fiscal expenditure to ending year,same year,10,-0.38767149
+Alberta municipal grant,robbery,omit spending change in 2019,next year,9,-0.13182151
+Alberta municipal grant,robbery,omit spending change in 2022,next year,9,0.03027777
+Alberta municipal grant,robbery,assign fiscal expenditure to ending year,next year,9,0.059463056
+Alberta municipal grant,robbery,reversed ordering,crime growth vs following spending growth,10,0.12536291
+Alberta provincial and local,violent,omit spending change in 2019,same year,14,-0.56036227
+Alberta provincial and local,violent,omit spending change in 2022,same year,14,0.22269747
+Alberta provincial and local,violent,omit spending change in 2019,next year,13,-0.21324275
+Alberta provincial and local,violent,omit spending change in 2022,next year,13,-0.16206484
+Alberta provincial and local,violent,reversed ordering,crime growth vs following spending growth,14,0.098090624
+Alberta provincial and local,nonviolent,omit spending change in 2019,same year,14,0.015278272
+Alberta provincial and local,nonviolent,omit spending change in 2022,same year,14,0.29063434
+Alberta provincial and local,nonviolent,omit spending change in 2019,next year,13,0.20318193
+Alberta provincial and local,nonviolent,omit spending change in 2022,next year,13,-0.4597149
+Alberta provincial and local,nonviolent,reversed ordering,crime growth vs following spending growth,14,0.043888636
+Alberta provincial and local,robbery,omit spending change in 2019,same year,14,-0.2292015
+Alberta provincial and local,robbery,omit spending change in 2022,same year,14,0.0025626201
+Alberta provincial and local,robbery,omit spending change in 2019,next year,13,-0.30110704
+Alberta provincial and local,robbery,omit spending change in 2022,next year,13,-0.61560836
+Alberta provincial and local,robbery,reversed ordering,crime growth vs following spending growth,14,0.26124293
+Calgary CPS,violent,omit spending change in 2019,same year,12,0.054414143
+Calgary CPS,violent,omit spending change in 2022,same year,13,0.043566423
+Calgary CPS,violent,omit spending change in 2019,next year,11,0.06770765
+Calgary CPS,violent,omit spending change in 2022,next year,12,0.18801582
+Calgary CPS,violent,reversed ordering,crime growth vs following spending growth,12,-0.4050135
+Calgary CPS,nonviolent,omit spending change in 2019,same year,12,0.5870404
+Calgary CPS,nonviolent,omit spending change in 2022,same year,13,0.49804365
+Calgary CPS,nonviolent,omit spending change in 2019,next year,11,-0.36274774
+Calgary CPS,nonviolent,omit spending change in 2022,next year,12,-0.12022178
+Calgary CPS,nonviolent,reversed ordering,crime growth vs following spending growth,12,-0.1758499
+Calgary CPS,robbery,omit spending change in 2019,same year,12,0.02467404
+Calgary CPS,robbery,omit spending change in 2022,same year,13,-0.0051753966
+Calgary CPS,robbery,omit spending change in 2019,next year,11,-0.12059322
+Calgary CPS,robbery,omit spending change in 2022,next year,12,0.014130698
+Calgary CPS,robbery,reversed ordering,crime growth vs following spending growth,12,-0.40620906
+Calgary municipal FIR,violent,omit spending change in 2019,same year,14,0.09373751
+Calgary municipal FIR,violent,omit spending change in 2022,same year,14,0.0001659315
+Calgary municipal FIR,violent,omit spending change in 2019,next year,13,-0.01393239
+Calgary municipal FIR,violent,omit spending change in 2022,next year,13,0.23517094
+Calgary municipal FIR,violent,reversed ordering,crime growth vs following spending growth,14,-0.32862509
+Calgary municipal FIR,nonviolent,omit spending change in 2019,same year,14,0.4597801
+Calgary municipal FIR,nonviolent,omit spending change in 2022,same year,14,0.49410051
+Calgary municipal FIR,nonviolent,omit spending change in 2019,next year,13,-0.19233382
+Calgary municipal FIR,nonviolent,omit spending change in 2022,next year,13,-0.1240424
+Calgary municipal FIR,nonviolent,reversed ordering,crime growth vs following spending growth,14,-0.023325127
+Calgary municipal FIR,robbery,omit spending change in 2019,same year,14,-0.0080080364
+Calgary municipal FIR,robbery,omit spending change in 2022,same year,14,-0.078248948
+Calgary municipal FIR,robbery,omit spending change in 2019,next year,13,-0.14310996
+Calgary municipal FIR,robbery,omit spending change in 2022,next year,13,0.076877284
+Calgary municipal FIR,robbery,reversed ordering,crime growth vs following spending growth,14,-0.32804455
+Edmonton EPS,violent,omit spending change in 2019,same year,14,-0.70935526
+Edmonton EPS,violent,omit spending change in 2022,same year,14,-0.34318468
+Edmonton EPS,violent,omit spending change in 2019,next year,13,-0.033473361
+Edmonton EPS,violent,omit spending change in 2022,next year,13,0.074845693
+Edmonton EPS,violent,reversed ordering,crime growth vs following spending growth,14,-0.052910409
+Edmonton EPS,nonviolent,omit spending change in 2019,same year,14,-0.11065445
+Edmonton EPS,nonviolent,omit spending change in 2022,same year,14,0.12763045
+Edmonton EPS,nonviolent,omit spending change in 2019,next year,13,0.50878893
+Edmonton EPS,nonviolent,omit spending change in 2022,next year,13,-0.04960616
+Edmonton EPS,nonviolent,reversed ordering,crime growth vs following spending growth,14,0.072828901
+Edmonton EPS,robbery,omit spending change in 2019,same year,14,-0.48558215
+Edmonton EPS,robbery,omit spending change in 2022,same year,14,-0.22543897
+Edmonton EPS,robbery,omit spending change in 2019,next year,13,-0.23458243
+Edmonton EPS,robbery,omit spending change in 2022,next year,13,-0.20721751
+Edmonton EPS,robbery,reversed ordering,crime growth vs following spending growth,14,0.3832009
+Edmonton municipal FIR,violent,omit spending change in 2019,same year,14,-0.64481358
+Edmonton municipal FIR,violent,omit spending change in 2022,same year,14,-0.29055472
+Edmonton municipal FIR,violent,omit spending change in 2019,next year,13,-0.084953891
+Edmonton municipal FIR,violent,omit spending change in 2022,next year,13,-0.027915199
+Edmonton municipal FIR,violent,reversed ordering,crime growth vs following spending growth,14,-0.008661719
+Edmonton municipal FIR,nonviolent,omit spending change in 2019,same year,14,0.025899866
+Edmonton municipal FIR,nonviolent,omit spending change in 2022,same year,14,0.28047357
+Edmonton municipal FIR,nonviolent,omit spending change in 2019,next year,13,0.47207077
+Edmonton municipal FIR,nonviolent,omit spending change in 2022,next year,13,-0.03489715
+Edmonton municipal FIR,nonviolent,reversed ordering,crime growth vs following spending growth,14,0.087955158
+Edmonton municipal FIR,robbery,omit spending change in 2019,same year,14,-0.3798749
+Edmonton municipal FIR,robbery,omit spending change in 2022,same year,14,-0.085392664
+Edmonton municipal FIR,robbery,omit spending change in 2019,next year,13,-0.28164407
+Edmonton municipal FIR,robbery,omit spending change in 2022,next year,13,-0.25931711
+Edmonton municipal FIR,robbery,reversed ordering,crime growth vs following spending growth,14,0.3857656

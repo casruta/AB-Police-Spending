@@ -1,0 +1,649 @@
+series,outcome,omitted_raw_year,timing,n,pearson_r
+Alberta government contract program,violent,2010,same year,14,0.25953941
+Alberta government contract program,violent,2010,next year,13,-0.22179557
+Alberta government contract program,violent,2011,same year,13,0.3571829
+Alberta government contract program,violent,2011,next year,12,0.065994375
+Alberta government contract program,violent,2012,same year,13,0.073281323
+Alberta government contract program,violent,2012,next year,11,0.009296205
+Alberta government contract program,violent,2013,same year,13,-0.025456478
+Alberta government contract program,violent,2013,next year,11,-0.05035057
+Alberta government contract program,violent,2014,same year,13,0.087156919
+Alberta government contract program,violent,2014,next year,11,-0.27943007
+Alberta government contract program,violent,2015,same year,13,0.036644488
+Alberta government contract program,violent,2015,next year,11,-0.18535458
+Alberta government contract program,violent,2016,same year,13,-0.0048424995
+Alberta government contract program,violent,2016,next year,11,-0.27133491
+Alberta government contract program,violent,2017,same year,13,0.095624679
+Alberta government contract program,violent,2017,next year,11,-0.12824668
+Alberta government contract program,violent,2018,same year,13,0.39049829
+Alberta government contract program,violent,2018,next year,11,-0.23227901
+Alberta government contract program,violent,2019,same year,13,0.32760414
+Alberta government contract program,violent,2019,next year,11,-0.16079054
+Alberta government contract program,violent,2020,same year,13,0.092030345
+Alberta government contract program,violent,2020,next year,11,-0.30321805
+Alberta government contract program,violent,2021,same year,13,0.0084966259
+Alberta government contract program,violent,2021,next year,11,-0.45000673
+Alberta government contract program,violent,2022,same year,13,0.034803553
+Alberta government contract program,violent,2022,next year,11,-0.41846984
+Alberta government contract program,violent,2023,same year,13,0.037569862
+Alberta government contract program,violent,2023,next year,11,-0.45696989
+Alberta government contract program,violent,2024,same year,13,0.0097659518
+Alberta government contract program,violent,2024,next year,12,-0.32423788
+Alberta government contract program,violent,2025,same year,14,0.09559363
+Alberta government contract program,violent,2025,next year,13,-0.29638317
+Alberta government contract program,nonviolent,2010,same year,14,0.10011279
+Alberta government contract program,nonviolent,2010,next year,13,-0.13008633
+Alberta government contract program,nonviolent,2011,same year,13,0.14722846
+Alberta government contract program,nonviolent,2011,next year,12,-0.12497455
+Alberta government contract program,nonviolent,2012,same year,13,-0.012088272
+Alberta government contract program,nonviolent,2012,next year,11,-0.11814891
+Alberta government contract program,nonviolent,2013,same year,13,-0.014864247
+Alberta government contract program,nonviolent,2013,next year,11,-0.050609692
+Alberta government contract program,nonviolent,2014,same year,13,-0.037073778
+Alberta government contract program,nonviolent,2014,next year,11,-0.03967244
+Alberta government contract program,nonviolent,2015,same year,13,0.029450372
+Alberta government contract program,nonviolent,2015,next year,11,0.066209357
+Alberta government contract program,nonviolent,2016,same year,13,-0.042240864
+Alberta government contract program,nonviolent,2016,next year,11,-0.10507748
+Alberta government contract program,nonviolent,2017,same year,13,-0.085517969
+Alberta government contract program,nonviolent,2017,next year,11,-0.014810575
+Alberta government contract program,nonviolent,2018,same year,13,0.080946217
+Alberta government contract program,nonviolent,2018,next year,11,-0.39917161
+Alberta government contract program,nonviolent,2019,same year,13,0.071733549
+Alberta government contract program,nonviolent,2019,next year,11,-0.41062798
+Alberta government contract program,nonviolent,2020,same year,13,0.012066111
+Alberta government contract program,nonviolent,2020,next year,11,-0.48643364
+Alberta government contract program,nonviolent,2021,same year,13,-0.14432044
+Alberta government contract program,nonviolent,2021,next year,11,-0.081740079
+Alberta government contract program,nonviolent,2022,same year,13,-0.15882253
+Alberta government contract program,nonviolent,2022,next year,11,-0.082035102
+Alberta government contract program,nonviolent,2023,same year,13,-0.11576246
+Alberta government contract program,nonviolent,2023,next year,11,-0.073162793
+Alberta government contract program,nonviolent,2024,same year,13,-0.11882136
+Alberta government contract program,nonviolent,2024,next year,12,-0.17446921
+Alberta government contract program,nonviolent,2025,same year,14,-0.022491955
+Alberta government contract program,nonviolent,2025,next year,13,-0.15600555
+Alberta government contract program,robbery,2010,same year,14,0.13116402
+Alberta government contract program,robbery,2010,next year,13,0.1113392
+Alberta government contract program,robbery,2011,same year,13,0.28067711
+Alberta government contract program,robbery,2011,next year,12,0.1918095
+Alberta government contract program,robbery,2012,same year,13,0.12369952
+Alberta government contract program,robbery,2012,next year,11,0.19845743
+Alberta government contract program,robbery,2013,same year,13,0.029976077
+Alberta government contract program,robbery,2013,next year,11,0.24578869
+Alberta government contract program,robbery,2014,same year,13,0.033310189
+Alberta government contract program,robbery,2014,next year,11,0.20968053
+Alberta government contract program,robbery,2015,same year,13,-0.1034337
+Alberta government contract program,robbery,2015,next year,11,0.33678884
+Alberta government contract program,robbery,2016,same year,13,-0.13376614
+Alberta government contract program,robbery,2016,next year,11,0.036720246
+Alberta government contract program,robbery,2017,same year,13,0.022499719
+Alberta government contract program,robbery,2017,next year,11,0.079632334
+Alberta government contract program,robbery,2018,same year,13,0.13867676
+Alberta government contract program,robbery,2018,next year,11,-0.25785145
+Alberta government contract program,robbery,2019,same year,13,0.096537492
+Alberta government contract program,robbery,2019,next year,11,-0.18229819
+Alberta government contract program,robbery,2020,same year,13,0.067949749
+Alberta government contract program,robbery,2020,next year,11,-0.20513611
+Alberta government contract program,robbery,2021,same year,13,-0.022929263
+Alberta government contract program,robbery,2021,next year,11,-0.09538625
+Alberta government contract program,robbery,2022,same year,13,-0.037416843
+Alberta government contract program,robbery,2022,next year,11,-0.091110615
+Alberta government contract program,robbery,2023,same year,13,0.0026487478
+Alberta government contract program,robbery,2023,next year,11,-0.10276139
+Alberta government contract program,robbery,2024,same year,13,-0.017505639
+Alberta government contract program,robbery,2024,next year,12,-0.0083280588
+Alberta government contract program,robbery,2025,same year,14,0.024280944
+Alberta government contract program,robbery,2025,next year,13,-0.0040156801
+Alberta municipal grant,violent,2014,same year,10,-0.0046206884
+Alberta municipal grant,violent,2014,next year,9,0.33617488
+Alberta municipal grant,violent,2015,same year,9,0.15821229
+Alberta municipal grant,violent,2015,next year,8,0.35002735
+Alberta municipal grant,violent,2016,same year,9,0.21304616
+Alberta municipal grant,violent,2016,next year,7,0.37055625
+Alberta municipal grant,violent,2017,same year,9,0.056560108
+Alberta municipal grant,violent,2017,next year,7,-0.010590355
+Alberta municipal grant,violent,2018,same year,9,-0.0073951109
+Alberta municipal grant,violent,2018,next year,7,0.10039127
+Alberta municipal grant,violent,2019,same year,9,0.070393723
+Alberta municipal grant,violent,2019,next year,7,-0.048507748
+Alberta municipal grant,violent,2020,same year,9,0.15355402
+Alberta municipal grant,violent,2020,next year,7,0.076805407
+Alberta municipal grant,violent,2021,same year,9,0.19248172
+Alberta municipal grant,violent,2021,next year,7,0.26108848
+Alberta municipal grant,violent,2022,same year,9,0.26250152
+Alberta municipal grant,violent,2022,next year,7,0.12790983
+Alberta municipal grant,violent,2023,same year,9,-0.23700074
+Alberta municipal grant,violent,2023,next year,7,-0.37758583
+Alberta municipal grant,violent,2024,same year,9,-0.24329265
+Alberta municipal grant,violent,2024,next year,8,-0.27836185
+Alberta municipal grant,violent,2025,same year,10,0.11053739
+Alberta municipal grant,violent,2025,next year,9,0.015582968
+Alberta municipal grant,nonviolent,2014,same year,10,-0.042426398
+Alberta municipal grant,nonviolent,2014,next year,9,0.15684511
+Alberta municipal grant,nonviolent,2015,same year,9,-0.12807114
+Alberta municipal grant,nonviolent,2015,next year,8,0.038255527
+Alberta municipal grant,nonviolent,2016,same year,9,0.10729822
+Alberta municipal grant,nonviolent,2016,next year,7,-0.025088924
+Alberta municipal grant,nonviolent,2017,same year,9,0.1409985
+Alberta municipal grant,nonviolent,2017,next year,7,0.047386747
+Alberta municipal grant,nonviolent,2018,same year,9,0.14459092
+Alberta municipal grant,nonviolent,2018,next year,7,0.41126493
+Alberta municipal grant,nonviolent,2019,same year,9,0.47775356
+Alberta municipal grant,nonviolent,2019,next year,7,0.66808221
+Alberta municipal grant,nonviolent,2020,same year,9,0.52417437
+Alberta municipal grant,nonviolent,2020,next year,7,0.71246817
+Alberta municipal grant,nonviolent,2021,same year,9,0.40972919
+Alberta municipal grant,nonviolent,2021,next year,7,0.29542607
+Alberta municipal grant,nonviolent,2022,same year,9,0.38638911
+Alberta municipal grant,nonviolent,2022,next year,7,0.04153964
+Alberta municipal grant,nonviolent,2023,same year,9,-0.11949731
+Alberta municipal grant,nonviolent,2023,next year,7,-0.1178525
+Alberta municipal grant,nonviolent,2024,same year,9,0.010177332
+Alberta municipal grant,nonviolent,2024,next year,8,0.17039025
+Alberta municipal grant,nonviolent,2025,same year,10,0.17598278
+Alberta municipal grant,nonviolent,2025,next year,9,0.28110177
+Alberta municipal grant,robbery,2014,same year,10,-0.40185054
+Alberta municipal grant,robbery,2014,next year,9,-0.051171524
+Alberta municipal grant,robbery,2015,same year,9,-0.32058536
+Alberta municipal grant,robbery,2015,next year,8,-0.16410337
+Alberta municipal grant,robbery,2016,same year,9,0.027321058
+Alberta municipal grant,robbery,2016,next year,7,-0.30978519
+Alberta municipal grant,robbery,2017,same year,9,-0.090914291
+Alberta municipal grant,robbery,2017,next year,7,-0.49070711
+Alberta municipal grant,robbery,2018,same year,9,-0.075065298
+Alberta municipal grant,robbery,2018,next year,7,-0.27194265
+Alberta municipal grant,robbery,2019,same year,9,0.21331521
+Alberta municipal grant,robbery,2019,next year,7,-0.11643808
+Alberta municipal grant,robbery,2020,same year,9,0.21743976
+Alberta municipal grant,robbery,2020,next year,7,-0.088123035
+Alberta municipal grant,robbery,2021,same year,9,0.0052072562
+Alberta municipal grant,robbery,2021,next year,7,0.052201331
+Alberta municipal grant,robbery,2022,same year,9,0.11995814
+Alberta municipal grant,robbery,2022,next year,7,0.022801029
+Alberta municipal grant,robbery,2023,same year,9,-0.10890926
+Alberta municipal grant,robbery,2023,next year,7,-0.15047912
+Alberta municipal grant,robbery,2024,same year,9,-0.15298551
+Alberta municipal grant,robbery,2024,next year,8,-0.34127111
+Alberta municipal grant,robbery,2025,same year,10,-0.030974277
+Alberta municipal grant,robbery,2025,next year,9,-0.24061428
+Alberta provincial and local,violent,2010,same year,14,0.27028598
+Alberta provincial and local,violent,2010,next year,13,-0.1734958
+Alberta provincial and local,violent,2011,same year,13,0.28593791
+Alberta provincial and local,violent,2011,next year,12,-0.14948445
+Alberta provincial and local,violent,2012,same year,13,0.35678784
+Alberta provincial and local,violent,2012,next year,11,-0.10198807
+Alberta provincial and local,violent,2013,same year,13,0.31643536
+Alberta provincial and local,violent,2013,next year,11,-0.10687245
+Alberta provincial and local,violent,2014,same year,13,0.17800597
+Alberta provincial and local,violent,2014,next year,11,-0.13096063
+Alberta provincial and local,violent,2015,same year,13,0.22168543
+Alberta provincial and local,violent,2015,next year,11,-0.17007015
+Alberta provincial and local,violent,2016,same year,13,0.28332801
+Alberta provincial and local,violent,2016,next year,11,-0.18257178
+Alberta provincial and local,violent,2017,same year,13,0.26480148
+Alberta provincial and local,violent,2017,next year,11,-0.18525026
+Alberta provincial and local,violent,2018,same year,13,-0.58768943
+Alberta provincial and local,violent,2018,next year,11,-0.25998236
+Alberta provincial and local,violent,2019,same year,13,-0.56731574
+Alberta provincial and local,violent,2019,next year,11,-0.26974438
+Alberta provincial and local,violent,2020,same year,13,0.21970783
+Alberta provincial and local,violent,2020,next year,11,-0.17707252
+Alberta provincial and local,violent,2021,same year,13,0.2535506
+Alberta provincial and local,violent,2021,next year,11,-0.10396512
+Alberta provincial and local,violent,2022,same year,13,0.32439867
+Alberta provincial and local,violent,2022,next year,11,-0.29579068
+Alberta provincial and local,violent,2023,same year,13,0.27502048
+Alberta provincial and local,violent,2023,next year,11,-0.33136472
+Alberta provincial and local,violent,2024,same year,13,0.17095412
+Alberta provincial and local,violent,2024,next year,12,-0.35525994
+Alberta provincial and local,violent,2025,same year,14,0.18500569
+Alberta provincial and local,violent,2025,next year,13,-0.1976614
+Alberta provincial and local,nonviolent,2010,same year,14,0.31477664
+Alberta provincial and local,nonviolent,2010,next year,13,-0.40950819
+Alberta provincial and local,nonviolent,2011,same year,13,0.32388731
+Alberta provincial and local,nonviolent,2011,next year,12,-0.40775249
+Alberta provincial and local,nonviolent,2012,same year,13,0.25479345
+Alberta provincial and local,nonviolent,2012,next year,11,-0.42396001
+Alberta provincial and local,nonviolent,2013,same year,13,0.26335677
+Alberta provincial and local,nonviolent,2013,next year,11,-0.41439188
+Alberta provincial and local,nonviolent,2014,same year,13,0.29161626
+Alberta provincial and local,nonviolent,2014,next year,11,-0.42616362
+Alberta provincial and local,nonviolent,2015,same year,13,0.24648293
+Alberta provincial and local,nonviolent,2015,next year,11,-0.44639665
+Alberta provincial and local,nonviolent,2016,same year,13,0.31968467
+Alberta provincial and local,nonviolent,2016,next year,11,-0.45755843
+Alberta provincial and local,nonviolent,2017,same year,13,0.33392703
+Alberta provincial and local,nonviolent,2017,next year,11,-0.45873973
+Alberta provincial and local,nonviolent,2018,same year,13,0.0082852315
+Alberta provincial and local,nonviolent,2018,next year,11,0.23354653
+Alberta provincial and local,nonviolent,2019,same year,13,-0.068116023
+Alberta provincial and local,nonviolent,2019,next year,11,0.15183192
+Alberta provincial and local,nonviolent,2020,same year,13,0.19457226
+Alberta provincial and local,nonviolent,2020,next year,11,0.17690367
+Alberta provincial and local,nonviolent,2021,same year,13,0.28309264
+Alberta provincial and local,nonviolent,2021,next year,11,-0.51683836
+Alberta provincial and local,nonviolent,2022,same year,13,0.25521183
+Alberta provincial and local,nonviolent,2022,next year,11,-0.66083551
+Alberta provincial and local,nonviolent,2023,same year,13,0.18581626
+Alberta provincial and local,nonviolent,2023,next year,11,-0.68293925
+Alberta provincial and local,nonviolent,2024,same year,13,0.24055716
+Alberta provincial and local,nonviolent,2024,next year,12,-0.59806719
+Alberta provincial and local,nonviolent,2025,same year,14,0.25147598
+Alberta provincial and local,nonviolent,2025,next year,13,-0.41609603
+Alberta provincial and local,robbery,2010,same year,14,0.023181294
+Alberta provincial and local,robbery,2010,next year,13,-0.61584438
+Alberta provincial and local,robbery,2011,same year,13,0.049476809
+Alberta provincial and local,robbery,2011,next year,12,-0.61185074
+Alberta provincial and local,robbery,2012,same year,13,0.023296801
+Alberta provincial and local,robbery,2012,next year,11,-0.62504498
+Alberta provincial and local,robbery,2013,same year,13,0.00702833
+Alberta provincial and local,robbery,2013,next year,11,-0.71219929
+Alberta provincial and local,robbery,2014,same year,13,-0.032068217
+Alberta provincial and local,robbery,2014,next year,11,-0.73951361
+Alberta provincial and local,robbery,2015,same year,13,-0.019474186
+Alberta provincial and local,robbery,2015,next year,11,-0.7674648
+Alberta provincial and local,robbery,2016,same year,13,0.070922703
+Alberta provincial and local,robbery,2016,next year,11,-0.65675433
+Alberta provincial and local,robbery,2017,same year,13,0.052747195
+Alberta provincial and local,robbery,2017,next year,11,-0.63593731
+Alberta provincial and local,robbery,2018,same year,13,-0.25427099
+Alberta provincial and local,robbery,2018,next year,11,-0.24981243
+Alberta provincial and local,robbery,2019,same year,13,-0.36394252
+Alberta provincial and local,robbery,2019,next year,11,-0.3314429
+Alberta provincial and local,robbery,2020,same year,13,-0.11327739
+Alberta provincial and local,robbery,2020,next year,11,-0.32274385
+Alberta provincial and local,robbery,2021,same year,13,0.0013825538
+Alberta provincial and local,robbery,2021,next year,11,-0.62409136
+Alberta provincial and local,robbery,2022,same year,13,0.082882502
+Alberta provincial and local,robbery,2022,next year,11,-0.71330384
+Alberta provincial and local,robbery,2023,same year,13,0.046967037
+Alberta provincial and local,robbery,2023,next year,11,-0.73687509
+Alberta provincial and local,robbery,2024,same year,13,-0.040246484
+Alberta provincial and local,robbery,2024,next year,12,-0.74658157
+Alberta provincial and local,robbery,2025,same year,14,-0.029530554
+Alberta provincial and local,robbery,2025,next year,13,-0.63653045
+Calgary CPS,violent,2010,same year,12,0.059716722
+Calgary CPS,violent,2010,next year,11,0.25809313
+Calgary CPS,violent,2011,same year,11,0.19246961
+Calgary CPS,violent,2011,next year,10,0.37446839
+Calgary CPS,violent,2012,same year,11,0.21633247
+Calgary CPS,violent,2012,next year,9,0.34817425
+Calgary CPS,violent,2013,same year,11,0.15284319
+Calgary CPS,violent,2013,next year,9,0.27691553
+Calgary CPS,violent,2014,same year,11,0.081159051
+Calgary CPS,violent,2014,next year,9,0.15212646
+Calgary CPS,violent,2015,same year,11,-0.033516274
+Calgary CPS,violent,2015,next year,9,0.075988899
+Calgary CPS,violent,2016,same year,11,-0.045534308
+Calgary CPS,violent,2016,next year,9,-0.15494421
+Calgary CPS,violent,2017,same year,11,0.098329028
+Calgary CPS,violent,2017,next year,9,-0.01539261
+Calgary CPS,violent,2018,same year,11,0.15815353
+Calgary CPS,violent,2018,next year,9,0.0021260698
+Calgary CPS,violent,2019,same year,11,-0.13776534
+Calgary CPS,violent,2019,next year,9,0.18347668
+Calgary CPS,violent,2020,same year,11,-0.1510031
+Calgary CPS,violent,2020,next year,9,0.22935212
+Calgary CPS,violent,2021,same year,12,0.023490618
+Calgary CPS,violent,2021,next year,10,0.34236155
+Calgary CPS,violent,2022,same year,13,0.043566423
+Calgary CPS,violent,2022,next year,11,0.23385665
+Calgary CPS,violent,2023,same year,12,-0.046525764
+Calgary CPS,violent,2023,next year,11,0.17297869
+Calgary CPS,violent,2024,same year,11,-0.0082255456
+Calgary CPS,violent,2024,next year,11,0.17297869
+Calgary CPS,violent,2025,same year,12,0.084445529
+Calgary CPS,violent,2025,next year,11,0.17297869
+Calgary CPS,nonviolent,2010,same year,12,0.52008014
+Calgary CPS,nonviolent,2010,next year,11,-0.10318622
+Calgary CPS,nonviolent,2011,same year,11,0.57093508
+Calgary CPS,nonviolent,2011,next year,10,-0.056867722
+Calgary CPS,nonviolent,2012,same year,11,0.56944905
+Calgary CPS,nonviolent,2012,next year,9,0.016910689
+Calgary CPS,nonviolent,2013,same year,11,0.52669736
+Calgary CPS,nonviolent,2013,next year,9,0.22742942
+Calgary CPS,nonviolent,2014,same year,11,0.47861762
+Calgary CPS,nonviolent,2014,next year,9,0.1413662
+Calgary CPS,nonviolent,2015,same year,11,0.42572859
+Calgary CPS,nonviolent,2015,next year,9,0.078875049
+Calgary CPS,nonviolent,2016,same year,11,0.48577694
+Calgary CPS,nonviolent,2016,next year,9,-0.21417961
+Calgary CPS,nonviolent,2017,same year,11,0.57189858
+Calgary CPS,nonviolent,2017,next year,9,-0.15007751
+Calgary CPS,nonviolent,2018,same year,11,0.69182929
+Calgary CPS,nonviolent,2018,next year,9,-0.38997461
+Calgary CPS,nonviolent,2019,same year,11,0.51703783
+Calgary CPS,nonviolent,2019,next year,9,-0.53465495
+Calgary CPS,nonviolent,2020,same year,11,0.4378374
+Calgary CPS,nonviolent,2020,next year,9,-0.56361598
+Calgary CPS,nonviolent,2021,same year,12,0.50993627
+Calgary CPS,nonviolent,2021,next year,10,-0.22192988
+Calgary CPS,nonviolent,2022,same year,13,0.49804365
+Calgary CPS,nonviolent,2022,next year,11,-0.1491104
+Calgary CPS,nonviolent,2023,same year,12,0.32969592
+Calgary CPS,nonviolent,2023,next year,11,-0.065845419
+Calgary CPS,nonviolent,2024,same year,11,0.29730643
+Calgary CPS,nonviolent,2024,next year,11,-0.065845419
+Calgary CPS,nonviolent,2025,same year,12,0.48183751
+Calgary CPS,nonviolent,2025,next year,11,-0.065845419
+Calgary CPS,robbery,2010,same year,12,0.0014195411
+Calgary CPS,robbery,2010,next year,11,0.055988339
+Calgary CPS,robbery,2011,same year,11,0.10574237
+Calgary CPS,robbery,2011,next year,10,0.057577136
+Calgary CPS,robbery,2012,same year,11,0.087091358
+Calgary CPS,robbery,2012,next year,9,0.082889585
+Calgary CPS,robbery,2013,same year,11,-0.016532822
+Calgary CPS,robbery,2013,next year,9,0.14736004
+Calgary CPS,robbery,2014,same year,11,-0.11616577
+Calgary CPS,robbery,2014,next year,9,0.32419992
+Calgary CPS,robbery,2015,same year,11,-0.048041046
+Calgary CPS,robbery,2015,next year,9,0.17834943
+Calgary CPS,robbery,2016,same year,11,0.024279905
+Calgary CPS,robbery,2016,next year,9,-0.090534427
+Calgary CPS,robbery,2017,same year,11,0.014109568
+Calgary CPS,robbery,2017,next year,9,-0.1852922
+Calgary CPS,robbery,2018,same year,11,0.096861975
+Calgary CPS,robbery,2018,next year,9,-0.1592563
+Calgary CPS,robbery,2019,same year,11,-0.15194334
+Calgary CPS,robbery,2019,next year,9,0.025390968
+Calgary CPS,robbery,2020,same year,11,-0.20128454
+Calgary CPS,robbery,2020,next year,9,0.010135671
+Calgary CPS,robbery,2021,same year,12,-0.033065303
+Calgary CPS,robbery,2021,next year,10,0.14515393
+Calgary CPS,robbery,2022,same year,13,-0.0051753966
+Calgary CPS,robbery,2022,next year,11,0.028462088
+Calgary CPS,robbery,2023,same year,12,-0.042307363
+Calgary CPS,robbery,2023,next year,11,-0.1640527
+Calgary CPS,robbery,2024,same year,11,0.097966454
+Calgary CPS,robbery,2024,next year,11,-0.1640527
+Calgary CPS,robbery,2025,same year,12,0.12171638
+Calgary CPS,robbery,2025,next year,11,-0.1640527
+Calgary municipal FIR,violent,2010,same year,14,0.11841334
+Calgary municipal FIR,violent,2010,next year,13,0.23391397
+Calgary municipal FIR,violent,2011,same year,13,0.30333883
+Calgary municipal FIR,violent,2011,next year,12,0.37937194
+Calgary municipal FIR,violent,2012,same year,13,0.26036905
+Calgary municipal FIR,violent,2012,next year,11,0.36036968
+Calgary municipal FIR,violent,2013,same year,13,0.13536885
+Calgary municipal FIR,violent,2013,next year,11,0.23946083
+Calgary municipal FIR,violent,2014,same year,13,0.074316632
+Calgary municipal FIR,violent,2014,next year,11,0.094990586
+Calgary municipal FIR,violent,2015,same year,13,-0.0011240434
+Calgary municipal FIR,violent,2015,next year,11,-0.00063819787
+Calgary municipal FIR,violent,2016,same year,13,0.00075247771
+Calgary municipal FIR,violent,2016,next year,11,-0.18155617
+Calgary municipal FIR,violent,2017,same year,13,0.064034596
+Calgary municipal FIR,violent,2017,next year,11,-0.049321941
+Calgary municipal FIR,violent,2018,same year,13,0.13471346
+Calgary municipal FIR,violent,2018,next year,11,-0.086634685
+Calgary municipal FIR,violent,2019,same year,13,-0.026061135
+Calgary municipal FIR,violent,2019,next year,11,0.054848646
+Calgary municipal FIR,violent,2020,same year,13,0.030028236
+Calgary municipal FIR,violent,2020,next year,11,-0.019863322
+Calgary municipal FIR,violent,2021,same year,13,0.060853628
+Calgary municipal FIR,violent,2021,next year,11,0.29688757
+Calgary municipal FIR,violent,2022,same year,13,-0.024257541
+Calgary municipal FIR,violent,2022,next year,11,0.23293873
+Calgary municipal FIR,violent,2023,same year,13,-0.0076328392
+Calgary municipal FIR,violent,2023,next year,11,0.27162396
+Calgary municipal FIR,violent,2024,same year,13,0.055533207
+Calgary municipal FIR,violent,2024,next year,12,0.15266943
+Calgary municipal FIR,violent,2025,same year,14,0.11845757
+Calgary municipal FIR,violent,2025,next year,13,0.11671507
+Calgary municipal FIR,nonviolent,2010,same year,14,0.40157367
+Calgary municipal FIR,nonviolent,2010,next year,13,-0.0057070066
+Calgary municipal FIR,nonviolent,2011,same year,13,0.47076791
+Calgary municipal FIR,nonviolent,2011,next year,12,0.022717638
+Calgary municipal FIR,nonviolent,2012,same year,13,0.43559572
+Calgary municipal FIR,nonviolent,2012,next year,11,0.042481293
+Calgary municipal FIR,nonviolent,2013,same year,13,0.37053501
+Calgary municipal FIR,nonviolent,2013,next year,11,0.13328802
+Calgary municipal FIR,nonviolent,2014,same year,13,0.21788649
+Calgary municipal FIR,nonviolent,2014,next year,11,0.04829003
+Calgary municipal FIR,nonviolent,2015,same year,13,0.18063399
+Calgary municipal FIR,nonviolent,2015,next year,11,0.0064521098
+Calgary municipal FIR,nonviolent,2016,same year,13,0.3536972
+Calgary municipal FIR,nonviolent,2016,next year,11,-0.16709782
+Calgary municipal FIR,nonviolent,2017,same year,13,0.3904578
+Calgary municipal FIR,nonviolent,2017,next year,11,-0.093845461
+Calgary municipal FIR,nonviolent,2018,same year,13,0.50019405
+Calgary municipal FIR,nonviolent,2018,next year,11,-0.23618642
+Calgary municipal FIR,nonviolent,2019,same year,13,0.40384908
+Calgary municipal FIR,nonviolent,2019,next year,11,-0.23807875
+Calgary municipal FIR,nonviolent,2020,same year,13,0.29344754
+Calgary municipal FIR,nonviolent,2020,next year,11,-0.21306421
+Calgary municipal FIR,nonviolent,2021,same year,13,0.48829741
+Calgary municipal FIR,nonviolent,2021,next year,11,-0.12851236
+Calgary municipal FIR,nonviolent,2022,same year,13,0.53428619
+Calgary municipal FIR,nonviolent,2022,next year,11,-0.0094604255
+Calgary municipal FIR,nonviolent,2023,same year,13,0.24970504
+Calgary municipal FIR,nonviolent,2023,next year,11,0.024289907
+Calgary municipal FIR,nonviolent,2024,same year,13,0.1551046
+Calgary municipal FIR,nonviolent,2024,next year,12,0.160503
+Calgary municipal FIR,nonviolent,2025,same year,14,0.33528151
+Calgary municipal FIR,nonviolent,2025,next year,13,0.061331991
+Calgary municipal FIR,robbery,2010,same year,14,-0.021560965
+Calgary municipal FIR,robbery,2010,next year,13,0.087653606
+Calgary municipal FIR,robbery,2011,same year,13,0.12455915
+Calgary municipal FIR,robbery,2011,next year,12,0.094456603
+Calgary municipal FIR,robbery,2012,same year,13,0.089645795
+Calgary municipal FIR,robbery,2012,next year,11,0.10826935
+Calgary municipal FIR,robbery,2013,same year,13,-0.044683119
+Calgary municipal FIR,robbery,2013,next year,11,0.077868291
+Calgary municipal FIR,robbery,2014,same year,13,-0.20123001
+Calgary municipal FIR,robbery,2014,next year,11,0.28028502
+Calgary municipal FIR,robbery,2015,same year,13,-0.13948481
+Calgary municipal FIR,robbery,2015,next year,11,0.16185216
+Calgary municipal FIR,robbery,2016,same year,13,-0.025973864
+Calgary municipal FIR,robbery,2016,next year,11,-0.011285638
+Calgary municipal FIR,robbery,2017,same year,13,-0.078503052
+Calgary municipal FIR,robbery,2017,next year,11,-0.16701057
+Calgary municipal FIR,robbery,2018,same year,13,0.015426026
+Calgary municipal FIR,robbery,2018,next year,11,-0.19481714
+Calgary municipal FIR,robbery,2019,same year,13,-0.13699169
+Calgary municipal FIR,robbery,2019,next year,11,-0.060220631
+Calgary municipal FIR,robbery,2020,same year,13,-0.097265003
+Calgary municipal FIR,robbery,2020,next year,11,-0.1016311
+Calgary municipal FIR,robbery,2021,same year,13,-0.0076151833
+Calgary municipal FIR,robbery,2021,next year,11,0.17090296
+Calgary municipal FIR,robbery,2022,same year,13,-0.097546314
+Calgary municipal FIR,robbery,2022,next year,11,0.070893689
+Calgary municipal FIR,robbery,2023,same year,13,-0.094287773
+Calgary municipal FIR,robbery,2023,next year,11,-0.054731294
+Calgary municipal FIR,robbery,2024,same year,13,0.039144004
+Calgary municipal FIR,robbery,2024,next year,12,-0.10483057
+Calgary municipal FIR,robbery,2025,same year,14,0.070730923
+Calgary municipal FIR,robbery,2025,next year,13,-0.11884816
+Edmonton EPS,violent,2010,same year,14,-0.68479578
+Edmonton EPS,violent,2010,next year,13,-0.050153978
+Edmonton EPS,violent,2011,same year,13,-0.69978208
+Edmonton EPS,violent,2011,next year,12,-0.0013638504
+Edmonton EPS,violent,2012,same year,13,-0.72753084
+Edmonton EPS,violent,2012,next year,11,0.017209697
+Edmonton EPS,violent,2013,same year,13,-0.7727285
+Edmonton EPS,violent,2013,next year,11,0.085894648
+Edmonton EPS,violent,2014,same year,13,-0.81943049
+Edmonton EPS,violent,2014,next year,11,0.054864819
+Edmonton EPS,violent,2015,same year,13,-0.76570732
+Edmonton EPS,violent,2015,next year,11,-0.13776691
+Edmonton EPS,violent,2016,same year,13,-0.7890585
+Edmonton EPS,violent,2016,next year,11,-0.21198386
+Edmonton EPS,violent,2017,same year,13,-0.78928285
+Edmonton EPS,violent,2017,next year,11,-0.24119021
+Edmonton EPS,violent,2018,same year,13,-0.71076218
+Edmonton EPS,violent,2018,next year,11,-0.049087994
+Edmonton EPS,violent,2019,same year,13,-0.71641888
+Edmonton EPS,violent,2019,next year,11,-0.041384427
+Edmonton EPS,violent,2020,same year,13,-0.71576723
+Edmonton EPS,violent,2020,next year,11,-0.077496459
+Edmonton EPS,violent,2021,same year,13,-0.34555778
+Edmonton EPS,violent,2021,next year,11,0.16919122
+Edmonton EPS,violent,2022,same year,13,-0.2657799
+Edmonton EPS,violent,2022,next year,11,0.095565315
+Edmonton EPS,violent,2023,same year,13,-0.70242065
+Edmonton EPS,violent,2023,next year,11,-0.0064143866
+Edmonton EPS,violent,2024,same year,13,-0.69633798
+Edmonton EPS,violent,2024,next year,12,-0.07240816
+Edmonton EPS,violent,2025,same year,14,-0.69940961
+Edmonton EPS,violent,2025,next year,13,-0.026527515
+Edmonton EPS,nonviolent,2010,same year,14,-0.01290515
+Edmonton EPS,nonviolent,2010,next year,13,0.37433514
+Edmonton EPS,nonviolent,2011,same year,13,0.0080614875
+Edmonton EPS,nonviolent,2011,next year,12,0.35744453
+Edmonton EPS,nonviolent,2012,same year,13,-0.10717762
+Edmonton EPS,nonviolent,2012,next year,11,0.35134064
+Edmonton EPS,nonviolent,2013,same year,13,-0.091660296
+Edmonton EPS,nonviolent,2013,next year,11,0.42720031
+Edmonton EPS,nonviolent,2014,same year,13,-0.100445
+Edmonton EPS,nonviolent,2014,next year,11,0.46023136
+Edmonton EPS,nonviolent,2015,same year,13,-0.30691416
+Edmonton EPS,nonviolent,2015,next year,11,0.41030471
+Edmonton EPS,nonviolent,2016,same year,13,-0.2865434
+Edmonton EPS,nonviolent,2016,next year,11,0.2579941
+Edmonton EPS,nonviolent,2017,same year,13,-0.10902189
+Edmonton EPS,nonviolent,2017,next year,11,0.28613291
+Edmonton EPS,nonviolent,2018,same year,13,-0.09551671
+Edmonton EPS,nonviolent,2018,next year,11,0.50821006
+Edmonton EPS,nonviolent,2019,same year,13,-0.089160975
+Edmonton EPS,nonviolent,2019,next year,11,0.5772317
+Edmonton EPS,nonviolent,2020,same year,13,-0.083986062
+Edmonton EPS,nonviolent,2020,next year,11,0.58035023
+Edmonton EPS,nonviolent,2021,same year,13,0.11931127
+Edmonton EPS,nonviolent,2021,next year,11,-0.035233449
+Edmonton EPS,nonviolent,2022,same year,13,-0.054848513
+Edmonton EPS,nonviolent,2022,next year,11,-0.1173732
+Edmonton EPS,nonviolent,2023,same year,13,-0.20358957
+Edmonton EPS,nonviolent,2023,next year,11,-0.13727012
+Edmonton EPS,nonviolent,2024,same year,13,-0.13084107
+Edmonton EPS,nonviolent,2024,next year,12,0.31022391
+Edmonton EPS,nonviolent,2025,same year,14,-0.13551285
+Edmonton EPS,nonviolent,2025,next year,13,0.32112528
+Edmonton EPS,robbery,2010,same year,14,-0.44463484
+Edmonton EPS,robbery,2010,next year,13,-0.2297882
+Edmonton EPS,robbery,2011,same year,13,-0.45118553
+Edmonton EPS,robbery,2011,next year,12,-0.20431291
+Edmonton EPS,robbery,2012,same year,13,-0.48860855
+Edmonton EPS,robbery,2012,next year,11,-0.2028954
+Edmonton EPS,robbery,2013,same year,13,-0.49508002
+Edmonton EPS,robbery,2013,next year,11,-0.11325009
+Edmonton EPS,robbery,2014,same year,13,-0.58111927
+Edmonton EPS,robbery,2014,next year,11,-0.13021937
+Edmonton EPS,robbery,2015,same year,13,-0.60330926
+Edmonton EPS,robbery,2015,next year,11,-0.14741668
+Edmonton EPS,robbery,2016,same year,13,-0.49315783
+Edmonton EPS,robbery,2016,next year,11,-0.26071263
+Edmonton EPS,robbery,2017,same year,13,-0.47589604
+Edmonton EPS,robbery,2017,next year,11,-0.26693311
+Edmonton EPS,robbery,2018,same year,13,-0.47628852
+Edmonton EPS,robbery,2018,next year,11,-0.25632014
+Edmonton EPS,robbery,2019,same year,13,-0.52232473
+Edmonton EPS,robbery,2019,next year,11,-0.23929343
+Edmonton EPS,robbery,2020,same year,13,-0.59553902
+Edmonton EPS,robbery,2020,next year,11,-0.30122801
+Edmonton EPS,robbery,2021,same year,13,-0.28235234
+Edmonton EPS,robbery,2021,next year,11,-0.22036472
+Edmonton EPS,robbery,2022,same year,13,-0.15542058
+Edmonton EPS,robbery,2022,next year,11,-0.3059693
+Edmonton EPS,robbery,2023,same year,13,-0.46405042
+Edmonton EPS,robbery,2023,next year,11,-0.32934256
+Edmonton EPS,robbery,2024,same year,13,-0.53365012
+Edmonton EPS,robbery,2024,next year,12,-0.288334
+Edmonton EPS,robbery,2025,same year,14,-0.53921126
+Edmonton EPS,robbery,2025,next year,13,-0.24797437
+Edmonton municipal FIR,violent,2010,same year,14,-0.63415444
+Edmonton municipal FIR,violent,2010,next year,13,-0.10212982
+Edmonton municipal FIR,violent,2011,same year,13,-0.65333749
+Edmonton municipal FIR,violent,2011,next year,12,-0.048606937
+Edmonton municipal FIR,violent,2012,same year,13,-0.66710439
+Edmonton municipal FIR,violent,2012,next year,11,-0.029931864
+Edmonton municipal FIR,violent,2013,same year,13,-0.73168871
+Edmonton municipal FIR,violent,2013,next year,11,0.068311359
+Edmonton municipal FIR,violent,2014,same year,13,-0.78239258
+Edmonton municipal FIR,violent,2014,next year,11,0.029370036
+Edmonton municipal FIR,violent,2015,same year,13,-0.71267365
+Edmonton municipal FIR,violent,2015,next year,11,-0.23042555
+Edmonton municipal FIR,violent,2016,same year,13,-0.7019924
+Edmonton municipal FIR,violent,2016,next year,11,-0.32560326
+Edmonton municipal FIR,violent,2017,same year,13,-0.70388051
+Edmonton municipal FIR,violent,2017,next year,11,-0.33851973
+Edmonton municipal FIR,violent,2018,same year,13,-0.64616093
+Edmonton municipal FIR,violent,2018,next year,11,-0.0779314
+Edmonton municipal FIR,violent,2019,same year,13,-0.65581907
+Edmonton municipal FIR,violent,2019,next year,11,-0.072117677
+Edmonton municipal FIR,violent,2020,same year,13,-0.66326384
+Edmonton municipal FIR,violent,2020,next year,11,-0.083025545
+Edmonton municipal FIR,violent,2021,same year,13,-0.29691839
+Edmonton municipal FIR,violent,2021,next year,11,0.104365
+Edmonton municipal FIR,violent,2022,same year,13,-0.19661171
+Edmonton municipal FIR,violent,2022,next year,11,0.010970472
+Edmonton municipal FIR,violent,2023,same year,13,-0.63998512
+Edmonton municipal FIR,violent,2023,next year,11,-0.13880321
+Edmonton municipal FIR,violent,2024,same year,13,-0.62953534
+Edmonton municipal FIR,violent,2024,next year,12,-0.15085792
+Edmonton municipal FIR,violent,2025,same year,14,-0.63501233
+Edmonton municipal FIR,violent,2025,next year,13,-0.079053383
+Edmonton municipal FIR,nonviolent,2010,same year,14,0.10172678
+Edmonton municipal FIR,nonviolent,2010,next year,13,0.31985958
+Edmonton municipal FIR,nonviolent,2011,same year,13,0.130259
+Edmonton municipal FIR,nonviolent,2011,next year,12,0.29911387
+Edmonton municipal FIR,nonviolent,2012,same year,13,0.03546057
+Edmonton municipal FIR,nonviolent,2012,next year,11,0.29208107
+Edmonton municipal FIR,nonviolent,2013,same year,13,0.061457757
+Edmonton municipal FIR,nonviolent,2013,next year,11,0.4235927
+Edmonton municipal FIR,nonviolent,2014,same year,13,0.058289223
+Edmonton municipal FIR,nonviolent,2014,next year,11,0.45764953
+Edmonton municipal FIR,nonviolent,2015,same year,13,-0.19031268
+Edmonton municipal FIR,nonviolent,2015,next year,11,0.40520471
+Edmonton municipal FIR,nonviolent,2016,same year,13,-0.15313073
+Edmonton municipal FIR,nonviolent,2016,next year,11,0.20925915
+Edmonton municipal FIR,nonviolent,2017,same year,13,0.021001389
+Edmonton municipal FIR,nonviolent,2017,next year,11,0.23278133
+Edmonton municipal FIR,nonviolent,2018,same year,13,0.021802698
+Edmonton municipal FIR,nonviolent,2018,next year,11,0.46931939
+Edmonton municipal FIR,nonviolent,2019,same year,13,0.062566882
+Edmonton municipal FIR,nonviolent,2019,next year,11,0.52529208
+Edmonton municipal FIR,nonviolent,2020,same year,13,0.055016956
+Edmonton municipal FIR,nonviolent,2020,next year,11,0.54290754
+Edmonton municipal FIR,nonviolent,2021,same year,13,0.26525531
+Edmonton municipal FIR,nonviolent,2021,next year,11,-0.013882907
+Edmonton municipal FIR,nonviolent,2022,same year,13,0.11278189
+Edmonton municipal FIR,nonviolent,2022,next year,11,-0.094104021
+Edmonton municipal FIR,nonviolent,2023,same year,13,-0.089667112
+Edmonton municipal FIR,nonviolent,2023,next year,11,-0.13377298
+Edmonton municipal FIR,nonviolent,2024,same year,13,0.012687841
+Edmonton municipal FIR,nonviolent,2024,next year,12,0.26981956
+Edmonton municipal FIR,nonviolent,2025,same year,14,0.0065404696
+Edmonton municipal FIR,nonviolent,2025,next year,13,0.28386191
+Edmonton municipal FIR,robbery,2010,same year,14,-0.34911569
+Edmonton municipal FIR,robbery,2010,next year,13,-0.27332785
+Edmonton municipal FIR,robbery,2011,same year,13,-0.35615171
+Edmonton municipal FIR,robbery,2011,next year,12,-0.24620151
+Edmonton municipal FIR,robbery,2012,same year,13,-0.38174285
+Edmonton municipal FIR,robbery,2012,next year,11,-0.24505914
+Edmonton municipal FIR,robbery,2013,same year,13,-0.39230687
+Edmonton municipal FIR,robbery,2013,next year,11,-0.12137129
+Edmonton municipal FIR,robbery,2014,same year,13,-0.47162616
+Edmonton municipal FIR,robbery,2014,next year,11,-0.14192326
+Edmonton municipal FIR,robbery,2015,same year,13,-0.49934602
+Edmonton municipal FIR,robbery,2015,next year,11,-0.17177384
+Edmonton municipal FIR,robbery,2016,same year,13,-0.38452522
+Edmonton municipal FIR,robbery,2016,next year,11,-0.31648705
+Edmonton municipal FIR,robbery,2017,same year,13,-0.38853379
+Edmonton municipal FIR,robbery,2017,next year,11,-0.33237579
+Edmonton municipal FIR,robbery,2018,same year,13,-0.39247001
+Edmonton municipal FIR,robbery,2018,next year,11,-0.29376637
+Edmonton municipal FIR,robbery,2019,same year,13,-0.41579504
+Edmonton municipal FIR,robbery,2019,next year,11,-0.30719353
+Edmonton municipal FIR,robbery,2020,same year,13,-0.51323892
+Edmonton municipal FIR,robbery,2020,next year,11,-0.34862069
+Edmonton municipal FIR,robbery,2021,same year,13,-0.16497089
+Edmonton municipal FIR,robbery,2021,next year,11,-0.26372378
+Edmonton municipal FIR,robbery,2022,same year,13,0.016817321
+Edmonton municipal FIR,robbery,2022,next year,11,-0.34890242
+Edmonton municipal FIR,robbery,2023,same year,13,-0.34772786
+Edmonton municipal FIR,robbery,2023,next year,11,-0.41347582
+Edmonton municipal FIR,robbery,2024,same year,13,-0.41830933
+Edmonton municipal FIR,robbery,2024,next year,12,-0.36291212
+Edmonton municipal FIR,robbery,2025,same year,14,-0.42619682
+Edmonton municipal FIR,robbery,2025,next year,13,-0.29799137
