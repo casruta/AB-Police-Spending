@@ -15,9 +15,9 @@ ROOT = Path(__file__).resolve().parents[1]
 FIGURES = [
     ("01-edmonton-trends.png", "fig1_trends.csv"),
     ("02-violence-mix.png", "fig2_violence_mix.csv"),
-    ("03-violence-timing.png", "fig3_pairs.csv"),
+    ("03-crime-after-budget-increases.png", "budget_and_crime_by_year.csv"),
 ]
-TABLES = ["readme_1_endpoints.csv", "readme_2_correlations.csv",
+TABLES = ["readme_1_endpoints.csv", "readme_2_budget_declines.csv",
           "readme_3_slowdowns.csv", "readme_4_geographies.csv"]
 NOTEBOOKS = {
     "01-source-cleaning.ipynb": [],

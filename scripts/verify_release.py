@@ -99,6 +99,7 @@ def main():
     print("Checking the files as published.", flush=True)
     run(ROOT, "validate_deliverables.py")
     run(ROOT, "report_tables.py", "--check")
+    run(ROOT, "budget_and_crime.py")
     with tempfile.TemporaryDirectory(prefix="edmonton-report-") as temp:
         built = Path(temp) / "study"
         shutil.copytree(ROOT, built, ignore=shutil.ignore_patterns(
@@ -115,6 +116,7 @@ def main():
         run(built, "verify_peer.py")
         if args.notebooks:
             run(built, "make_notebooks.py", "--in-process")
+        run(built, "budget_and_crime.py", "--write")
         run(built, "report_tables.py")
         run(built, "report_tables.py", "--check")
         if args.notebooks:
