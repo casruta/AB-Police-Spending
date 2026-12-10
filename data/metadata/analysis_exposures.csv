@@ -1,0 +1,8 @@
+series,city,file,year_col,amount_col,factor,filter_col,filter_value,start_year,include
+Edmonton EPS,Edmonton,spending_annual.csv,year,gross_actual_cad,1,,,2010,1
+Calgary CPS,Calgary,peer_spending.csv,year,gross_actual_cad,1,,,2010,1
+Alberta provincial and local,Alberta,province_annual.csv,year,consolidated_police_services_cad,1,,,2010,1
+Alberta municipal grant,Alberta,province_annual.csv,year,provincial_municipal_policing_grants_cad,1,,,2014,1
+Edmonton municipal FIR,Edmonton,spending_fir_comparator.csv,year,consolidated_police_expense_cad,1,municipality,Edmonton,2010,1
+Calgary municipal FIR,Calgary,spending_fir_comparator.csv,year,consolidated_police_expense_cad,1,municipality,Calgary,2010,1
+Alberta government contract program,Alberta,province_contract_actual.csv,year,provincial_contract_policing_actual_cad,1,,,2010,1

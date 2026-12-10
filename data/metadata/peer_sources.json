@@ -1,0 +1,84 @@
+{
+  "verified_as_of": "2026-12-10",
+  "sources": [
+    {
+      "id": "review",
+      "url": "https://edmontonpolicecommission.com/wp-content/uploads/2024/08/Police-Budgeting-Final-Report_June-2022-002.pdf",
+      "publisher": "Community Safety Knowledge Alliance; commissioned by Edmonton Police Commission and Peel Regional Police Board",
+      "location": "Appendix D, printed p. 71 (PDF page 75), Actual Gross Expenditures, Calgary row",
+      "reference_years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "source_bytes": 1590876,
+      "download_sha256": "cbc68b9e43dd20ef6636c95b1993c320a49a13efb1ca43bbfe5a88d84d7ef638",
+      "status": "Actual, gross operating expenditures before funding and recoveries",
+      "extraction": "pdftotext -layout, one-based PDF page, regex"
+    },
+    {
+      "id": "2021",
+      "url": "https://www.calgary.ca/content/dam/www/cfod/finance/documents/plans-budgets-and-financial-reports/2023-2026-service-plans-budgets/2023-2026-service-plans-budgets-supplemental-information.pdf",
+      "publisher": "City of Calgary",
+      "location": "C2022-1051, revised attachment 8, Figure 3, printed p. 14 (PDF page 15), Police Services Expenditures, 2021 actuals",
+      "reference_years": [
+        2021
+      ],
+      "source_bytes": 2724875,
+      "download_sha256": "1057751948874388faef3f6e788eed76ec9953f20662fd77d7bdda36d016a8a7",
+      "status": "Actual, gross operating expenditures before funding and recoveries",
+      "extraction": "pdftotext -layout, one-based PDF page, regex"
+    },
+    {
+      "id": "2023",
+      "url": "https://www.calgary.ca/content/dam/www/cps/documents/business-plans-and-budgets/service-action-plans/2023%20Annual%20Report.pdf",
+      "publisher": "Calgary Police Commission and Calgary Police Service",
+      "location": "2023 report, printed and PDF page 38, Operating budget, Total Expenditures, 2023 (Actual)",
+      "reference_years": [
+        2023
+      ],
+      "source_bytes": 22251830,
+      "download_sha256": "948bdd99ec74c9a73f23cac71745a71f22f00df4894bee7957b13bda52032743",
+      "status": "Actual, gross operating expenditures before funding and recoveries",
+      "extraction": "pdftotext -layout, one-based PDF page, regex"
+    },
+    {
+      "id": "2024",
+      "url": "https://www.calgarypolice.ca/transparency-and-accountability/annual-reports/2024-annual-report.html",
+      "publisher": "Calgary Police Commission and Calgary Police Service",
+      "location": "Operating Budget, Total Expenditures row, 2024 (Actual)",
+      "reference_years": [
+        2024
+      ],
+      "source_bytes": 206455,
+      "download_sha256": "d5a82dfd9a9e644b7f0636180973deb8a431909f4be7602dfa5e3dcf4a688309",
+      "status": "Actual, gross operating expenditures before funding and recoveries",
+      "extraction": "lxml, operating table, exact header and row labels"
+    },
+    {
+      "id": "2025",
+      "url": "https://www.calgarypolice.ca/transparency-and-accountability/annual-reports/2025-annual-report.html",
+      "publisher": "Calgary Police Commission and Calgary Police Service",
+      "location": "Operating Budget, Total Expenditures row, 2025 (Actual)",
+      "reference_years": [
+        2025
+      ],
+      "source_bytes": 192109,
+      "download_sha256": "75490023eb41aba1683f8281f269c58d7cd200680e63c54173c6509c99537011",
+      "status": "Actual, gross operating expenditures before funding and recoveries",
+      "extraction": "lxml, operating table, exact header and row labels"
+    }
+  ],
+  "excluded_2022": {
+    "url": "https://www.calgary.ca/content/dam/www/cfod/finance/documents/plans-budgets-and-financial-reports/plans-and-budget-2019-2022/2022-Performance-Report-Service-Pages.pdf#page=207",
+    "reason": "Net operating expenditure $433.1m; unavailable on gross service basis in reviewed publication. No substitution."
+  }
+}

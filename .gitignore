@@ -1,0 +1,8 @@
+work/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+data/raw/crime/ucr_extract.csv.gz
+data/raw/crime/csi_extract.csv.gz
+data/raw/province/statcan_10100005_20261126.zip

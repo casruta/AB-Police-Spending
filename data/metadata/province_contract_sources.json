@@ -1,0 +1,406 @@
+{
+  "program": "Contract Policing and Policing Oversight",
+  "original_source": "Government of Alberta ministerial annual reports, Public Accounts of Alberta",
+  "units": "Current Canadian dollars in thousands in the native schedules",
+  "year": "April 1 fiscal start year. Fiscal year ends March 31 of the next calendar year.",
+  "source_cell_table_sha256": "dcbb2f012efe866ba7d59014eceeb791addc724364c11caa943c9aa0aabcc9b0",
+  "annual_reports": [
+    {
+      "year": 2010,
+      "publisher": "Government of Alberta, Solicitor General and Public Security",
+      "fiscal_year": "2010/11",
+      "title": "Solicitor General and Public Security annual report 2010–2011",
+      "original_pdf_url": "https://open.alberta.ca/dataset/cbe377bb-b8de-4075-ad64-82340b62cb49/resource/30d9ac1d-9d15-4b2b-b841-5b5f1e96bbbc/download/3759360-2010-2011-solicitor-general-and-public-security-annual-report.pdf",
+      "original_pdf_sha256": "5a54b2fd21c303a8e9ddac20142476213c6cce878ec10e29bdd62898b9cd7bd9",
+      "file_bytes": 1227231,
+      "page_refs": [
+        {
+          "type": "regular",
+          "pdf_page_one_based": 101,
+          "schedule": "Schedule 4, comparison of expenses by element to authorized budget, Program 2 Public Security",
+          "source_cell_image": "data/raw/province_contract/cells/2010_regular_p101.png",
+          "crop_box_pdf_points": [
+            0,
+            376.392,
+            612.0,
+            392.392
+          ],
+          "source_cell_sha256": "5ce54bf65d143abd45630cff21817d8ca72d03fad60a929da117fa936ca1678a"
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "publisher": "Government of Alberta, Solicitor General and Public Security",
+      "fiscal_year": "2011/12",
+      "title": "Solicitor General and Public Security annual report 2011–2012",
+      "original_pdf_url": "https://open.alberta.ca/dataset/cbe377bb-b8de-4075-ad64-82340b62cb49/resource/dcbcc0a1-b072-45b5-8619-648452e30e51/download/3759360-2011-2012-solicitor-general-and-public-security-annual-report.pdf",
+      "original_pdf_sha256": "85d3f4278168214b6c903eeffc9483edfa8e83b62c4af86280d402638c080b69",
+      "file_bytes": 1256142,
+      "page_refs": [
+        {
+          "type": "regular",
+          "pdf_page_one_based": 89,
+          "schedule": "Schedule 4, comparison of directly incurred expense by element to authorized spending, Program 2 Public Security",
+          "source_cell_image": "data/raw/province_contract/cells/2011_regular_p89.png",
+          "crop_box_pdf_points": [
+            0,
+            354.234,
+            612.0,
+            370.234
+          ],
+          "source_cell_sha256": "1a8e8b9eb85dc2bbab6007e97aef0b94e7fc9d55c4551db8a4511b4738c9aa3d"
+        }
+      ]
+    },
+    {
+      "year": 2012,
+      "publisher": "Government of Alberta, Justice and Solicitor General",
+      "fiscal_year": "2012/13",
+      "title": "Justice and Solicitor General annual report 2012–2013",
+      "original_pdf_url": "https://open.alberta.ca/dataset/a78bb4dd-3eb5-46f1-ad45-169ae9907bde/resource/d170ac2f-9bf0-44b0-b648-e2111ac14534/download/jsgannualreport2012-2013.pdf",
+      "original_pdf_sha256": "41b95b2d1893a42d002e0f34d79a6bd3d9957240f535b69001a9485f2e3484e0",
+      "file_bytes": 1217914,
+      "page_refs": [
+        {
+          "type": "regular",
+          "pdf_page_one_based": 117,
+          "schedule": "Lapse/Encumbrance, Public Security, operating expense",
+          "source_cell_image": "data/raw/province_contract/cells/2012_regular_p117.png",
+          "crop_box_pdf_points": [
+            0,
+            284.015,
+            792.0,
+            300.015
+          ],
+          "source_cell_sha256": "fdbbfb803feb9b3458f7f9ec0ca316774a928a9d2c02cfaa416b0ec7976d1c3e"
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "publisher": "Government of Alberta, Justice and Solicitor General",
+      "fiscal_year": "2013/14",
+      "title": "Justice and Solicitor General annual report 2013–2014",
+      "original_pdf_url": "https://open.alberta.ca/dataset/a78bb4dd-3eb5-46f1-ad45-169ae9907bde/resource/5eee5567-dd35-49e0-b576-cc1d564c8da7/download/6512995-2013-2014-jsg-annual-report.pdf",
+      "original_pdf_sha256": "0cadf2040183bc7cbbaafc250ca8502cadfd197aade8c49c79b1a759df4ae282",
+      "file_bytes": 1229447,
+      "page_refs": [
+        {
+          "type": "regular",
+          "pdf_page_one_based": 99,
+          "schedule": "Lapse/Encumbrance, Public Security, operating expense",
+          "source_cell_image": "data/raw/province_contract/cells/2013_regular_p99.png",
+          "crop_box_pdf_points": [
+            0,
+            400.656,
+            792.0,
+            416.656
+          ],
+          "source_cell_sha256": "4cc6dda152f12788cd7b3fd9057eeda44779d00dac3e3e97fc95e18f64fc43a8"
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "publisher": "Government of Alberta, Justice and Solicitor General",
+      "fiscal_year": "2014/15",
+      "title": "Justice and Solicitor General annual report 2014–2015",
+      "original_pdf_url": "https://open.alberta.ca/dataset/a78bb4dd-3eb5-46f1-ad45-169ae9907bde/resource/1495e39d-9bb1-4964-b8c9-9f54e4b5feba/download/jsgannualreport2014-2015.pdf",
+      "original_pdf_sha256": "a0965a16da8c894791b8f6929020c555a74dc7674458a937aae4729fb522c729",
+      "file_bytes": 1082695,
+      "page_refs": [
+        {
+          "type": "regular",
+          "pdf_page_one_based": 92,
+          "schedule": "Lapse/Encumbrance, Public Security, operating expense",
+          "source_cell_image": "data/raw/province_contract/cells/2014_regular_p92.png",
+          "crop_box_pdf_points": [
+            0,
+            349.775,
+            792.0,
+            365.775
+          ],
+          "source_cell_sha256": "c3670d24f698006837f873f3e06b779f67a3c9c01ea6dbc8394bb1e6c91ab15a"
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "publisher": "Government of Alberta, Justice and Solicitor General",
+      "fiscal_year": "2015/16",
+      "title": "Justice and Solicitor General annual report 2015–2016",
+      "original_pdf_url": "https://open.alberta.ca/dataset/a78bb4dd-3eb5-46f1-ad45-169ae9907bde/resource/c743cda6-a6dc-4d0a-9076-9c76df970d67/download/jsgannualreport2015-2016.pdf",
+      "original_pdf_sha256": "0aa1281357bffd0e7f8c9f63c641870da651d2f42ddd12df8c4f8d7261e3df1b",
+      "file_bytes": 898315,
+      "page_refs": [
+        {
+          "type": "regular",
+          "pdf_page_one_based": 92,
+          "schedule": "Lapse/Encumbrance, Public Security, operating expense",
+          "source_cell_image": "data/raw/province_contract/cells/2015_regular_p92.png",
+          "crop_box_pdf_points": [
+            0,
+            326.976,
+            792.0,
+            342.976
+          ],
+          "source_cell_sha256": "ab072bf841f917913a90e8f66490ce35907b62f4c5ecc040904b74289e9a7add"
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "publisher": "Government of Alberta, Justice and Solicitor General",
+      "fiscal_year": "2016/17",
+      "title": "Justice and Solicitor General annual report 2016–2017",
+      "original_pdf_url": "https://open.alberta.ca/dataset/a78bb4dd-3eb5-46f1-ad45-169ae9907bde/resource/9a29d4a4-27ce-49c9-8033-dbe1a5646b4d/download/2016-17-annual-report-jsg.pdf",
+      "original_pdf_sha256": "1bd529ad126d572199dc9a8f20b2c2afea51c5493841c4d6a10a6a88ef939cdb",
+      "file_bytes": 2149973,
+      "page_refs": [
+        {
+          "type": "regular",
+          "pdf_page_one_based": 105,
+          "schedule": "Lapse/Encumbrance, Public Security, operating expense",
+          "source_cell_image": "data/raw/province_contract/cells/2016_regular_p105.png",
+          "crop_box_pdf_points": [
+            0,
+            319.321,
+            792.0,
+            335.321
+          ],
+          "source_cell_sha256": "b953df3a003e95d097da47ddc67e291a1e36a90b2af9199880b2ec4602fea6c6"
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "publisher": "Government of Alberta, Justice and Solicitor General",
+      "fiscal_year": "2017/18",
+      "title": "Justice and Solicitor General annual report 2017–2018",
+      "original_pdf_url": "https://open.alberta.ca/dataset/a78bb4dd-3eb5-46f1-ad45-169ae9907bde/resource/551c4547-3897-470b-bbf7-3729eb154382/download/justice-and-solicitor-general-annual-report-2017-2018.pdf",
+      "original_pdf_sha256": "2689101387027104f6fceba1c6e5985550fa25ccb1724dc749afa6516c7f0fd3",
+      "file_bytes": 2271432,
+      "page_refs": [
+        {
+          "type": "regular",
+          "pdf_page_one_based": 112,
+          "schedule": "Lapse/Encumbrance, Public Security, operating expense",
+          "source_cell_image": "data/raw/province_contract/cells/2017_regular_p112.png",
+          "crop_box_pdf_points": [
+            0,
+            331.795,
+            792.0,
+            347.795
+          ],
+          "source_cell_sha256": "5a5aafa850d6e7c2a0453e8ab7e3abe946a92142427ea640258c42ee6f159e30"
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "publisher": "Government of Alberta, Justice and Solicitor General",
+      "fiscal_year": "2018/19",
+      "title": "Justice and Solicitor General annual report 2018–2019",
+      "original_pdf_url": "https://open.alberta.ca/dataset/a78bb4dd-3eb5-46f1-ad45-169ae9907bde/resource/ec0db507-2343-45ef-a39c-7d2fd62fc07c/download/justice-solicitor-general-annual-report-2018-2019-web.pdf",
+      "original_pdf_sha256": "24407b084d18e10e7c4f0fe5c7d6047e367e3986942af3f74787e751dc10cc62",
+      "file_bytes": 1015202,
+      "page_refs": [
+        {
+          "type": "regular",
+          "pdf_page_one_based": 133,
+          "schedule": "Lapse/Encumbrance (unaudited), Public Security, operating expense",
+          "source_cell_image": "data/raw/province_contract/cells/2018_regular_p133.png",
+          "crop_box_pdf_points": [
+            0,
+            610.922,
+            612.0,
+            626.922
+          ],
+          "source_cell_sha256": "26d4e38995afd90ab5baca5fb2e621a7ecf8c4e570a46158f867af7abeb60492"
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "publisher": "Government of Alberta, Justice and Solicitor General",
+      "fiscal_year": "2019/20",
+      "title": "Justice and Solicitor General annual report 2019–2020",
+      "original_pdf_url": "https://open.alberta.ca/dataset/a78bb4dd-3eb5-46f1-ad45-169ae9907bde/resource/a1b44b35-12ee-47f5-a4cf-7c70161030b8/download/jsg-annual-report-2019-2020.pdf",
+      "original_pdf_sha256": "c0adef998f111dcba7d70db3e875b561c3520ce0880bae217c4c8dfdf7ee4566",
+      "file_bytes": 1269877,
+      "page_refs": [
+        {
+          "type": "regular",
+          "pdf_page_one_based": 125,
+          "schedule": "Lapse/Encumbrance (unaudited), Public Security, operating expense",
+          "source_cell_image": "data/raw/province_contract/cells/2019_regular_p125.png",
+          "crop_box_pdf_points": [
+            0,
+            577.543,
+            612.0,
+            593.543
+          ],
+          "source_cell_sha256": "fe446b7dd8fc08c4affdaa49824b9ffad51fc5268668d43d1356a495501a1653"
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "publisher": "Government of Alberta, Justice and Solicitor General",
+      "fiscal_year": "2020/21",
+      "title": "Justice and Solicitor General annual report 2020–2021",
+      "original_pdf_url": "https://open.alberta.ca/dataset/a78bb4dd-3eb5-46f1-ad45-169ae9907bde/resource/e7b9e696-5106-42fb-b58c-c8154bdd7673/download/jsg-annual-report-2020-2021.pdf",
+      "original_pdf_sha256": "013b0c5163e72b239c679a6f38f57fa5b307828542b1e79506ed2ac19651f217",
+      "file_bytes": 1635636,
+      "page_refs": [
+        {
+          "type": "regular",
+          "pdf_page_one_based": 131,
+          "schedule": "Lapse/Encumbrance (unaudited), Public Security, operating expense",
+          "source_cell_image": "data/raw/province_contract/cells/2020_regular_p131.png",
+          "crop_box_pdf_points": [
+            0,
+            579.079,
+            612.0,
+            595.079
+          ],
+          "source_cell_sha256": "3a0e669c76cf8f5bd0a00f135dd3859bbc241261773925be8302d5284c227c65"
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "publisher": "Government of Alberta, Justice and Solicitor General",
+      "fiscal_year": "2021/22",
+      "title": "Justice and Solicitor General annual report 2021–2022",
+      "original_pdf_url": "https://open.alberta.ca/dataset/a78bb4dd-3eb5-46f1-ad45-169ae9907bde/resource/c2624956-7d49-49d2-b5ac-dc52cca3f5fb/download/jsg-annual-report-2021-2022.pdf",
+      "original_pdf_sha256": "96a9844fff02db97230aeee070335fa91ed117a5bcbc6a8791fe19eff98b4142",
+      "file_bytes": 3097861,
+      "page_refs": [
+        {
+          "type": "regular",
+          "pdf_page_one_based": 137,
+          "schedule": "Lapse/Encumbrance (unaudited), Public Security, operating expense",
+          "source_cell_image": "data/raw/province_contract/cells/2021_regular_p137.png",
+          "crop_box_pdf_points": [
+            0,
+            603.661,
+            612.0,
+            619.661
+          ],
+          "source_cell_sha256": "fdd30e4f9f58d6e671b42fb9a0b3f10d382f92e09482a824323982fdfaf9c248"
+        },
+        {
+          "type": "named_contingency",
+          "pdf_page_one_based": 139,
+          "schedule": "Lapse/Encumbrance (unaudited), Public Security, CONTINGENCY",
+          "source_cell_image": "data/raw/province_contract/cells/2021_named_contingency_p139.png",
+          "crop_box_pdf_points": [
+            0,
+            606.894,
+            612.0,
+            622.894
+          ],
+          "source_cell_sha256": "4852262b332dc05f10da5ab0879070ab54be0951bb729974d40eab280dc6be22"
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "publisher": "Government of Alberta, Public Safety and Emergency Services",
+      "fiscal_year": "2022/23",
+      "title": "Public Safety and Emergency Services annual report 2022–2023",
+      "original_pdf_url": "https://open.alberta.ca/dataset/2b228e33-89ac-42d0-9c60-218d9ffb9f30/resource/e739e428-78e0-4486-ba41-b4f9c8cd3f4b/download/pses-annual-report-2022-2023.pdf",
+      "original_pdf_sha256": "f4744befc1a6162f9afaad934a9d0302b58e98796150ab306acc46aabffb539d",
+      "file_bytes": 1306558,
+      "page_refs": [
+        {
+          "type": "regular",
+          "pdf_page_one_based": 81,
+          "schedule": "Lapse/Encumbrance (unaudited), Public Security, operating expense",
+          "source_cell_image": "data/raw/province_contract/cells/2022_regular_p81.png",
+          "crop_box_pdf_points": [
+            0,
+            343.696,
+            612.0,
+            359.696
+          ],
+          "source_cell_sha256": "82e768a1d6f96e35d9c8ca06384b118df23bf91b265f0878abbc91724504aa1d"
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "publisher": "Government of Alberta, Public Safety and Emergency Services",
+      "fiscal_year": "2023/24",
+      "title": "Public Safety and Emergency Services annual report 2023–2024",
+      "original_pdf_url": "https://open.alberta.ca/dataset/2b228e33-89ac-42d0-9c60-218d9ffb9f30/resource/15e58606-1375-4070-97e2-b331fc44cea2/download/pses-annual-report-2023-2024.pdf",
+      "original_pdf_sha256": "c396652dc2f89ce0f2780008dec7ccc442d079eb5862918b47410b596780203e",
+      "file_bytes": 1449102,
+      "page_refs": [
+        {
+          "type": "regular",
+          "pdf_page_one_based": 78,
+          "schedule": "Lapse/Encumbrance (unaudited), Public Security, operating expense",
+          "source_cell_image": "data/raw/province_contract/cells/2023_regular_p78.png",
+          "crop_box_pdf_points": [
+            0,
+            292.98,
+            612.0,
+            308.98
+          ],
+          "source_cell_sha256": "2ac9fbb176f0779b6eeb4e5ef760ba43bbd0bee4de99ce79a29f07290e745e11"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "publisher": "Government of Alberta, Public Safety and Emergency Services",
+      "fiscal_year": "2024/25",
+      "title": "Public Safety and Emergency Services annual report 2024–2025",
+      "original_pdf_url": "https://open.alberta.ca/dataset/2b228e33-89ac-42d0-9c60-218d9ffb9f30/resource/0808ace0-ea4b-4139-bded-c100af68639d/download/pses-annual-report-2024-2025.pdf",
+      "original_pdf_sha256": "a35516394269610083f5c4694da3af99d89a488cb10169f18e3ad0e2fd3d2816",
+      "file_bytes": 1120034,
+      "page_refs": [
+        {
+          "type": "regular",
+          "pdf_page_one_based": 59,
+          "schedule": "Lapse/Encumbrance (unaudited), Public Security, operating expense",
+          "source_cell_image": "data/raw/province_contract/cells/2024_regular_p59.png",
+          "crop_box_pdf_points": [
+            0,
+            303.969,
+            612.0,
+            319.969
+          ],
+          "source_cell_sha256": "a6601f82a10710c472681c34190198a859cd4b89e5ef82618e9fcf9db62c2f68"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "publisher": "Government of Alberta, Public Safety and Emergency Services",
+      "fiscal_year": "2025/26",
+      "title": "Public Safety and Emergency Services annual report 2025–2026",
+      "original_pdf_url": "https://open.alberta.ca/dataset/2b228e33-89ac-42d0-9c60-218d9ffb9f30/resource/b74e4b2b-7a28-4301-b8ae-7be28cca10f6/download/pses-annual-report-2025-2026.pdf",
+      "original_pdf_sha256": "3da55372cf904da04266c5c3ed983a7accf849f9236c9564c56657134192324c",
+      "file_bytes": 3144392,
+      "page_refs": [
+        {
+          "type": "regular",
+          "pdf_page_one_based": 79,
+          "schedule": "Lapse/Encumbrance (unaudited), Public Security, operating expense",
+          "source_cell_image": "data/raw/province_contract/cells/2025_regular_p79.png",
+          "crop_box_pdf_points": [
+            0,
+            301.935,
+            612.0,
+            317.935
+          ],
+          "source_cell_sha256": "95aaac6bb5977679974c94660f0af694b43417ee4303ad7b4fe555e39edc49c2"
+        }
+      ]
+    }
+  ]
+}

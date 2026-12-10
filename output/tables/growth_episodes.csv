@@ -1,0 +1,277 @@
+series,outcome,year,next_year,spending_growth_pct,crime_growth_pct,next_crime_growth_pct,growth_change_pp,group,next_outcome,slower
+Alberta government contract program,violent,2011,2012,5.851771614,-4.771950293,-0.993667595,3.778282698,crime did not rise,outright fall,False
+Alberta government contract program,violent,2012,2013,6.709219566,-0.993667595,-7.179446595,-6.185779,crime did not rise,outright fall,True
+Alberta government contract program,violent,2013,2014,-1.212179394,-7.179446595,-1.862574119,5.316872476,crime did not rise,outright fall,False
+Alberta government contract program,violent,2014,2015,-0.4567508469,-1.862574119,3.965658863,5.828232983,crime did not rise,faster growth,False
+Alberta government contract program,violent,2015,2016,1.867518742,3.965658863,-2.603450503,-6.569109366,both rose,outright fall,True
+Alberta government contract program,violent,2016,2017,-3.514024412,-2.603450503,2.41330359,5.016754092,crime did not rise,faster growth,False
+Alberta government contract program,violent,2017,2018,5.825124883,2.41330359,2.011424219,-0.4018793702,both rose,slower rise,True
+Alberta government contract program,violent,2018,2019,-1.371018861,2.011424219,9.204799128,7.193374909,"crime rose, spending did not",faster growth,False
+Alberta government contract program,violent,2019,2020,-2.040428497,9.204799128,-0.5175360634,-9.722335191,"crime rose, spending did not",outright fall,True
+Alberta government contract program,violent,2020,2021,1.626570989,-0.5175360634,4.412664161,4.930200224,crime did not rise,faster growth,False
+Alberta government contract program,violent,2021,2022,2.459464513,4.412664161,2.736714626,-1.675949535,both rose,slower rise,True
+Alberta government contract program,violent,2022,2023,7.149326339,2.736714626,3.663224252,0.9265096263,both rose,faster growth,False
+Alberta government contract program,violent,2023,2024,1.506857223,3.663224252,-3.882331129,-7.545555381,both rose,outright fall,True
+Alberta government contract program,violent,2024,2025,-2.152354199,-3.882331129,-0.934879893,2.947451236,crime did not rise,outright fall,False
+Alberta government contract program,nonviolent,2011,2012,5.851771614,-9.105896718,-1.810975579,7.294921138,crime did not rise,outright fall,False
+Alberta government contract program,nonviolent,2012,2013,6.709219566,-1.810975579,-1.124099654,0.6868759258,crime did not rise,outright fall,False
+Alberta government contract program,nonviolent,2013,2014,-1.212179394,-1.124099654,1.211198578,2.335298232,crime did not rise,faster growth,False
+Alberta government contract program,nonviolent,2014,2015,-0.4567508469,1.211198578,14.79612209,13.58492351,"crime rose, spending did not",faster growth,False
+Alberta government contract program,nonviolent,2015,2016,1.867518742,14.79612209,2.925020376,-11.87110171,both rose,slower rise,True
+Alberta government contract program,nonviolent,2016,2017,-3.514024412,2.925020376,4.529475024,1.604454648,"crime rose, spending did not",faster growth,False
+Alberta government contract program,nonviolent,2017,2018,5.825124883,4.529475024,0.80181597,-3.727659054,both rose,slower rise,True
+Alberta government contract program,nonviolent,2018,2019,-1.371018861,0.80181597,7.097921913,6.296105943,"crime rose, spending did not",faster growth,False
+Alberta government contract program,nonviolent,2019,2020,-2.040428497,7.097921913,-14.43666574,-21.53458765,"crime rose, spending did not",outright fall,True
+Alberta government contract program,nonviolent,2020,2021,1.626570989,-14.43666574,-5.800549029,8.636116711,crime did not rise,outright fall,False
+Alberta government contract program,nonviolent,2021,2022,2.459464513,-5.800549029,6.567071126,12.36762016,crime did not rise,faster growth,False
+Alberta government contract program,nonviolent,2022,2023,7.149326339,6.567071126,-5.353082743,-11.92015387,both rose,outright fall,True
+Alberta government contract program,nonviolent,2023,2024,1.506857223,-5.353082743,-8.14176918,-2.788686437,crime did not rise,outright fall,True
+Alberta government contract program,nonviolent,2024,2025,-2.152354199,-8.14176918,-0.6022223091,7.539546871,crime did not rise,outright fall,False
+Alberta government contract program,robbery,2011,2012,5.851771614,-10.21212472,-9.398399174,0.8137255509,crime did not rise,outright fall,False
+Alberta government contract program,robbery,2012,2013,6.709219566,-9.398399174,-4.97292676,4.425472414,crime did not rise,outright fall,False
+Alberta government contract program,robbery,2013,2014,-1.212179394,-4.97292676,0.05997900735,5.032905767,crime did not rise,faster growth,False
+Alberta government contract program,robbery,2014,2015,-0.4567508469,0.05997900735,23.9922074,23.9322284,"crime rose, spending did not",faster growth,False
+Alberta government contract program,robbery,2015,2016,1.867518742,23.9922074,-10.780759,-34.77296641,both rose,outright fall,True
+Alberta government contract program,robbery,2016,2017,-3.514024412,-10.780759,4.321322135,15.10208114,crime did not rise,faster growth,False
+Alberta government contract program,robbery,2017,2018,5.825124883,4.321322135,5.609661083,1.288338948,both rose,faster growth,False
+Alberta government contract program,robbery,2018,2019,-1.371018861,5.609661083,3.073896471,-2.535764612,"crime rose, spending did not",slower rise,True
+Alberta government contract program,robbery,2019,2020,-2.040428497,3.073896471,-20.15984731,-23.23374378,"crime rose, spending did not",outright fall,True
+Alberta government contract program,robbery,2020,2021,1.626570989,-20.15984731,-2.97325564,17.18659167,crime did not rise,outright fall,False
+Alberta government contract program,robbery,2021,2022,2.459464513,-2.97325564,2.910378811,5.883634451,crime did not rise,faster growth,False
+Alberta government contract program,robbery,2022,2023,7.149326339,2.910378811,5.985335927,3.074957116,both rose,faster growth,False
+Alberta government contract program,robbery,2023,2024,1.506857223,5.985335927,-6.62148807,-12.606824,both rose,outright fall,True
+Alberta government contract program,robbery,2024,2025,-2.152354199,-6.62148807,-4.309041427,2.312446643,crime did not rise,outright fall,False
+Alberta municipal grant,violent,2015,2016,-0.1489525516,3.965658863,-2.603450503,-6.569109366,"crime rose, spending did not",outright fall,True
+Alberta municipal grant,violent,2016,2017,-0.7770124328,-2.603450503,2.41330359,5.016754092,crime did not rise,faster growth,False
+Alberta municipal grant,violent,2017,2018,-1.803012858,2.41330359,2.011424219,-0.4018793702,"crime rose, spending did not",slower rise,True
+Alberta municipal grant,violent,2018,2019,-2.646469997,2.011424219,9.204799128,7.193374909,"crime rose, spending did not",faster growth,False
+Alberta municipal grant,violent,2019,2020,-2.333952281,9.204799128,-0.5175360634,-9.722335191,"crime rose, spending did not",outright fall,True
+Alberta municipal grant,violent,2020,2021,-0.5549743449,-0.5175360634,4.412664161,4.930200224,crime did not rise,faster growth,False
+Alberta municipal grant,violent,2021,2022,-3.606697887,4.412664161,2.736714626,-1.675949535,"crime rose, spending did not",slower rise,True
+Alberta municipal grant,violent,2022,2023,-7.979735909,2.736714626,3.663224252,0.9265096263,"crime rose, spending did not",faster growth,False
+Alberta municipal grant,violent,2023,2024,-5.568257663,3.663224252,-3.882331129,-7.545555381,"crime rose, spending did not",outright fall,True
+Alberta municipal grant,violent,2024,2025,-7.145374396,-3.882331129,-0.934879893,2.947451236,crime did not rise,outright fall,False
+Alberta municipal grant,nonviolent,2015,2016,-0.1489525516,14.79612209,2.925020376,-11.87110171,"crime rose, spending did not",slower rise,True
+Alberta municipal grant,nonviolent,2016,2017,-0.7770124328,2.925020376,4.529475024,1.604454648,"crime rose, spending did not",faster growth,False
+Alberta municipal grant,nonviolent,2017,2018,-1.803012858,4.529475024,0.80181597,-3.727659054,"crime rose, spending did not",slower rise,True
+Alberta municipal grant,nonviolent,2018,2019,-2.646469997,0.80181597,7.097921913,6.296105943,"crime rose, spending did not",faster growth,False
+Alberta municipal grant,nonviolent,2019,2020,-2.333952281,7.097921913,-14.43666574,-21.53458765,"crime rose, spending did not",outright fall,True
+Alberta municipal grant,nonviolent,2020,2021,-0.5549743449,-14.43666574,-5.800549029,8.636116711,crime did not rise,outright fall,False
+Alberta municipal grant,nonviolent,2021,2022,-3.606697887,-5.800549029,6.567071126,12.36762016,crime did not rise,faster growth,False
+Alberta municipal grant,nonviolent,2022,2023,-7.979735909,6.567071126,-5.353082743,-11.92015387,"crime rose, spending did not",outright fall,True
+Alberta municipal grant,nonviolent,2023,2024,-5.568257663,-5.353082743,-8.14176918,-2.788686437,crime did not rise,outright fall,True
+Alberta municipal grant,nonviolent,2024,2025,-7.145374396,-8.14176918,-0.6022223091,7.539546871,crime did not rise,outright fall,False
+Alberta municipal grant,robbery,2015,2016,-0.1489525516,23.9922074,-10.780759,-34.77296641,"crime rose, spending did not",outright fall,True
+Alberta municipal grant,robbery,2016,2017,-0.7770124328,-10.780759,4.321322135,15.10208114,crime did not rise,faster growth,False
+Alberta municipal grant,robbery,2017,2018,-1.803012858,4.321322135,5.609661083,1.288338948,"crime rose, spending did not",faster growth,False
+Alberta municipal grant,robbery,2018,2019,-2.646469997,5.609661083,3.073896471,-2.535764612,"crime rose, spending did not",slower rise,True
+Alberta municipal grant,robbery,2019,2020,-2.333952281,3.073896471,-20.15984731,-23.23374378,"crime rose, spending did not",outright fall,True
+Alberta municipal grant,robbery,2020,2021,-0.5549743449,-20.15984731,-2.97325564,17.18659167,crime did not rise,outright fall,False
+Alberta municipal grant,robbery,2021,2022,-3.606697887,-2.97325564,2.910378811,5.883634451,crime did not rise,faster growth,False
+Alberta municipal grant,robbery,2022,2023,-7.979735909,2.910378811,5.985335927,3.074957116,"crime rose, spending did not",faster growth,False
+Alberta municipal grant,robbery,2023,2024,-5.568257663,5.985335927,-6.62148807,-12.606824,"crime rose, spending did not",outright fall,True
+Alberta municipal grant,robbery,2024,2025,-7.145374396,-6.62148807,-4.309041427,2.312446643,crime did not rise,outright fall,False
+Alberta provincial and local,violent,2011,2012,4.154094526,-4.771950293,-0.993667595,3.778282698,crime did not rise,outright fall,False
+Alberta provincial and local,violent,2012,2013,2.735316404,-0.993667595,-7.179446595,-6.185779,crime did not rise,outright fall,True
+Alberta provincial and local,violent,2013,2014,4.494954446,-7.179446595,-1.862574119,5.316872476,crime did not rise,outright fall,False
+Alberta provincial and local,violent,2014,2015,-2.474634228,-1.862574119,3.965658863,5.828232983,crime did not rise,faster growth,False
+Alberta provincial and local,violent,2015,2016,1.59949895,3.965658863,-2.603450503,-6.569109366,both rose,outright fall,True
+Alberta provincial and local,violent,2016,2017,3.340048006,-2.603450503,2.41330359,5.016754092,crime did not rise,faster growth,False
+Alberta provincial and local,violent,2017,2018,-5.902081089,2.41330359,2.011424219,-0.4018793702,"crime rose, spending did not",slower rise,True
+Alberta provincial and local,violent,2018,2019,0.511561206,2.011424219,9.204799128,7.193374909,both rose,faster growth,False
+Alberta provincial and local,violent,2019,2020,20.01538117,9.204799128,-0.5175360634,-9.722335191,both rose,outright fall,True
+Alberta provincial and local,violent,2020,2021,-2.026821288,-0.5175360634,4.412664161,4.930200224,crime did not rise,faster growth,False
+Alberta provincial and local,violent,2021,2022,-0.5524107476,4.412664161,2.736714626,-1.675949535,"crime rose, spending did not",slower rise,True
+Alberta provincial and local,violent,2022,2023,-1.951295361,2.736714626,3.663224252,0.9265096263,"crime rose, spending did not",faster growth,False
+Alberta provincial and local,violent,2023,2024,-5.723001388,3.663224252,-3.882331129,-7.545555381,"crime rose, spending did not",outright fall,True
+Alberta provincial and local,violent,2024,2025,-0.4708192259,-3.882331129,-0.934879893,2.947451236,crime did not rise,outright fall,False
+Alberta provincial and local,nonviolent,2011,2012,4.154094526,-9.105896718,-1.810975579,7.294921138,crime did not rise,outright fall,False
+Alberta provincial and local,nonviolent,2012,2013,2.735316404,-1.810975579,-1.124099654,0.6868759258,crime did not rise,outright fall,False
+Alberta provincial and local,nonviolent,2013,2014,4.494954446,-1.124099654,1.211198578,2.335298232,crime did not rise,faster growth,False
+Alberta provincial and local,nonviolent,2014,2015,-2.474634228,1.211198578,14.79612209,13.58492351,"crime rose, spending did not",faster growth,False
+Alberta provincial and local,nonviolent,2015,2016,1.59949895,14.79612209,2.925020376,-11.87110171,both rose,slower rise,True
+Alberta provincial and local,nonviolent,2016,2017,3.340048006,2.925020376,4.529475024,1.604454648,both rose,faster growth,False
+Alberta provincial and local,nonviolent,2017,2018,-5.902081089,4.529475024,0.80181597,-3.727659054,"crime rose, spending did not",slower rise,True
+Alberta provincial and local,nonviolent,2018,2019,0.511561206,0.80181597,7.097921913,6.296105943,both rose,faster growth,False
+Alberta provincial and local,nonviolent,2019,2020,20.01538117,7.097921913,-14.43666574,-21.53458765,both rose,outright fall,True
+Alberta provincial and local,nonviolent,2020,2021,-2.026821288,-14.43666574,-5.800549029,8.636116711,crime did not rise,outright fall,False
+Alberta provincial and local,nonviolent,2021,2022,-0.5524107476,-5.800549029,6.567071126,12.36762016,crime did not rise,faster growth,False
+Alberta provincial and local,nonviolent,2022,2023,-1.951295361,6.567071126,-5.353082743,-11.92015387,"crime rose, spending did not",outright fall,True
+Alberta provincial and local,nonviolent,2023,2024,-5.723001388,-5.353082743,-8.14176918,-2.788686437,crime did not rise,outright fall,True
+Alberta provincial and local,nonviolent,2024,2025,-0.4708192259,-8.14176918,-0.6022223091,7.539546871,crime did not rise,outright fall,False
+Alberta provincial and local,robbery,2011,2012,4.154094526,-10.21212472,-9.398399174,0.8137255509,crime did not rise,outright fall,False
+Alberta provincial and local,robbery,2012,2013,2.735316404,-9.398399174,-4.97292676,4.425472414,crime did not rise,outright fall,False
+Alberta provincial and local,robbery,2013,2014,4.494954446,-4.97292676,0.05997900735,5.032905767,crime did not rise,faster growth,False
+Alberta provincial and local,robbery,2014,2015,-2.474634228,0.05997900735,23.9922074,23.9322284,"crime rose, spending did not",faster growth,False
+Alberta provincial and local,robbery,2015,2016,1.59949895,23.9922074,-10.780759,-34.77296641,both rose,outright fall,True
+Alberta provincial and local,robbery,2016,2017,3.340048006,-10.780759,4.321322135,15.10208114,crime did not rise,faster growth,False
+Alberta provincial and local,robbery,2017,2018,-5.902081089,4.321322135,5.609661083,1.288338948,"crime rose, spending did not",faster growth,False
+Alberta provincial and local,robbery,2018,2019,0.511561206,5.609661083,3.073896471,-2.535764612,both rose,slower rise,True
+Alberta provincial and local,robbery,2019,2020,20.01538117,3.073896471,-20.15984731,-23.23374378,both rose,outright fall,True
+Alberta provincial and local,robbery,2020,2021,-2.026821288,-20.15984731,-2.97325564,17.18659167,crime did not rise,outright fall,False
+Alberta provincial and local,robbery,2021,2022,-0.5524107476,-2.97325564,2.910378811,5.883634451,crime did not rise,faster growth,False
+Alberta provincial and local,robbery,2022,2023,-1.951295361,2.910378811,5.985335927,3.074957116,"crime rose, spending did not",faster growth,False
+Alberta provincial and local,robbery,2023,2024,-5.723001388,5.985335927,-6.62148807,-12.606824,"crime rose, spending did not",outright fall,True
+Alberta provincial and local,robbery,2024,2025,-0.4708192259,-6.62148807,-4.309041427,2.312446643,crime did not rise,outright fall,False
+Calgary CPS,violent,2011,2012,0.02194544102,-7.956290183,-9.773897179,-1.817606995,crime did not rise,outright fall,True
+Calgary CPS,violent,2012,2013,1.960186604,-9.773897179,-3.20502636,6.568870819,crime did not rise,outright fall,False
+Calgary CPS,violent,2013,2014,1.906431705,-3.20502636,7.64742748,10.85245384,crime did not rise,faster growth,False
+Calgary CPS,violent,2014,2015,-3.638578204,7.64742748,5.930053645,-1.717373835,"crime rose, spending did not",slower rise,True
+Calgary CPS,violent,2015,2016,2.257977615,5.930053645,5.715856004,-0.2141976405,both rose,slower rise,True
+Calgary CPS,violent,2016,2017,2.021412531,5.715856004,13.72869397,8.012837969,both rose,faster growth,False
+Calgary CPS,violent,2017,2018,0.7660191429,13.72869397,14.16987745,0.4411834731,both rose,faster growth,False
+Calgary CPS,violent,2018,2019,-2.21982633,14.16987745,2.604459613,-11.56541783,"crime rose, spending did not",slower rise,True
+Calgary CPS,violent,2019,2020,-2.957062831,2.604459613,-11.93916138,-14.54362099,"crime rose, spending did not",outright fall,True
+Calgary CPS,violent,2020,2021,-3.463543577,-11.93916138,10.53397905,22.47314042,crime did not rise,faster growth,False
+Calgary CPS,violent,2021,2022,0.3918158526,10.53397905,-5.084810477,-15.61878952,both rose,outright fall,True
+Calgary CPS,violent,2024,2025,-6.073460942,-2.553496068,-0.1507187759,2.402777292,crime did not rise,outright fall,False
+Calgary CPS,nonviolent,2011,2012,0.02194544102,-9.076465426,-4.802677563,4.273787863,crime did not rise,outright fall,False
+Calgary CPS,nonviolent,2012,2013,1.960186604,-4.802677563,-1.751126047,3.051551517,crime did not rise,outright fall,False
+Calgary CPS,nonviolent,2013,2014,1.906431705,-1.751126047,-2.538270952,-0.7871449054,crime did not rise,outright fall,True
+Calgary CPS,nonviolent,2014,2015,-3.638578204,-2.538270952,30.61197406,33.15024501,crime did not rise,faster growth,False
+Calgary CPS,nonviolent,2015,2016,2.257977615,30.61197406,4.558540292,-26.05343377,both rose,slower rise,True
+Calgary CPS,nonviolent,2016,2017,2.021412531,4.558540292,2.003576118,-2.554964174,both rose,slower rise,True
+Calgary CPS,nonviolent,2017,2018,0.7660191429,2.003576118,11.39451678,9.39094066,both rose,faster growth,False
+Calgary CPS,nonviolent,2018,2019,-2.21982633,11.39451678,9.468956919,-1.925559859,"crime rose, spending did not",slower rise,True
+Calgary CPS,nonviolent,2019,2020,-2.957062831,9.468956919,-17.69737585,-27.16633276,"crime rose, spending did not",outright fall,True
+Calgary CPS,nonviolent,2020,2021,-3.463543577,-17.69737585,-4.462524707,13.23485114,crime did not rise,outright fall,False
+Calgary CPS,nonviolent,2021,2022,0.3918158526,-4.462524707,10.38498225,14.84750695,crime did not rise,faster growth,False
+Calgary CPS,nonviolent,2024,2025,-6.073460942,-17.20954012,7.350396866,24.55993698,crime did not rise,faster growth,False
+Calgary CPS,robbery,2011,2012,0.02194544102,-13.13526858,-22.69698158,-9.561712997,crime did not rise,outright fall,True
+Calgary CPS,robbery,2012,2013,1.960186604,-22.69698158,-1.077586207,21.61939537,crime did not rise,outright fall,False
+Calgary CPS,robbery,2013,2014,1.906431705,-1.077586207,-3.960015379,-2.882429172,crime did not rise,outright fall,True
+Calgary CPS,robbery,2014,2015,-3.638578204,-3.960015379,21.00346944,24.96348482,crime did not rise,faster growth,False
+Calgary CPS,robbery,2015,2016,2.257977615,21.00346944,-19.18835465,-40.1918241,both rose,outright fall,True
+Calgary CPS,robbery,2016,2017,2.021412531,-19.18835465,18.35425764,37.5426123,crime did not rise,faster growth,False
+Calgary CPS,robbery,2017,2018,0.7660191429,18.35425764,13.60544218,-4.748815465,both rose,slower rise,True
+Calgary CPS,robbery,2018,2019,-2.21982633,13.60544218,2.42565716,-11.17978502,"crime rose, spending did not",slower rise,True
+Calgary CPS,robbery,2019,2020,-2.957062831,2.42565716,-25.59453032,-28.02018748,"crime rose, spending did not",outright fall,True
+Calgary CPS,robbery,2020,2021,-3.463543577,-25.59453032,17.33919297,42.93372329,crime did not rise,faster growth,False
+Calgary CPS,robbery,2021,2022,0.3918158526,17.33919297,-8.761775054,-26.10096802,both rose,outright fall,True
+Calgary CPS,robbery,2024,2025,-6.073460942,-6.683226875,-14.88148054,-8.198253668,crime did not rise,outright fall,True
+Calgary municipal FIR,violent,2011,2012,0.5463504364,-7.956290183,-9.773897179,-1.817606995,crime did not rise,outright fall,True
+Calgary municipal FIR,violent,2012,2013,3.032778669,-9.773897179,-3.20502636,6.568870819,crime did not rise,outright fall,False
+Calgary municipal FIR,violent,2013,2014,0.4652736017,-3.20502636,7.64742748,10.85245384,crime did not rise,faster growth,False
+Calgary municipal FIR,violent,2014,2015,-2.819433976,7.64742748,5.930053645,-1.717373835,"crime rose, spending did not",slower rise,True
+Calgary municipal FIR,violent,2015,2016,3.396752546,5.930053645,5.715856004,-0.2141976405,both rose,slower rise,True
+Calgary municipal FIR,violent,2016,2017,1.753257158,5.715856004,13.72869397,8.012837969,both rose,faster growth,False
+Calgary municipal FIR,violent,2017,2018,0.7859923014,13.72869397,14.16987745,0.4411834731,both rose,faster growth,False
+Calgary municipal FIR,violent,2018,2019,-1.190468477,14.16987745,2.604459613,-11.56541783,"crime rose, spending did not",slower rise,True
+Calgary municipal FIR,violent,2019,2020,-3.914671726,2.604459613,-11.93916138,-14.54362099,"crime rose, spending did not",outright fall,True
+Calgary municipal FIR,violent,2020,2021,-3.040135989,-11.93916138,10.53397905,22.47314042,crime did not rise,faster growth,False
+Calgary municipal FIR,violent,2021,2022,-2.534101757,10.53397905,-5.084810477,-15.61878952,"crime rose, spending did not",outright fall,True
+Calgary municipal FIR,violent,2022,2023,-4.610402798,-5.084810477,8.188181343,13.27299182,crime did not rise,faster growth,False
+Calgary municipal FIR,violent,2023,2024,0.9846924082,8.188181343,-2.553496068,-10.74167741,both rose,outright fall,True
+Calgary municipal FIR,violent,2024,2025,-5.985771895,-2.553496068,-0.1507187759,2.402777292,crime did not rise,outright fall,False
+Calgary municipal FIR,nonviolent,2011,2012,0.5463504364,-9.076465426,-4.802677563,4.273787863,crime did not rise,outright fall,False
+Calgary municipal FIR,nonviolent,2012,2013,3.032778669,-4.802677563,-1.751126047,3.051551517,crime did not rise,outright fall,False
+Calgary municipal FIR,nonviolent,2013,2014,0.4652736017,-1.751126047,-2.538270952,-0.7871449054,crime did not rise,outright fall,True
+Calgary municipal FIR,nonviolent,2014,2015,-2.819433976,-2.538270952,30.61197406,33.15024501,crime did not rise,faster growth,False
+Calgary municipal FIR,nonviolent,2015,2016,3.396752546,30.61197406,4.558540292,-26.05343377,both rose,slower rise,True
+Calgary municipal FIR,nonviolent,2016,2017,1.753257158,4.558540292,2.003576118,-2.554964174,both rose,slower rise,True
+Calgary municipal FIR,nonviolent,2017,2018,0.7859923014,2.003576118,11.39451678,9.39094066,both rose,faster growth,False
+Calgary municipal FIR,nonviolent,2018,2019,-1.190468477,11.39451678,9.468956919,-1.925559859,"crime rose, spending did not",slower rise,True
+Calgary municipal FIR,nonviolent,2019,2020,-3.914671726,9.468956919,-17.69737585,-27.16633276,"crime rose, spending did not",outright fall,True
+Calgary municipal FIR,nonviolent,2020,2021,-3.040135989,-17.69737585,-4.462524707,13.23485114,crime did not rise,outright fall,False
+Calgary municipal FIR,nonviolent,2021,2022,-2.534101757,-4.462524707,10.38498225,14.84750695,crime did not rise,faster growth,False
+Calgary municipal FIR,nonviolent,2022,2023,-4.610402798,10.38498225,-9.230944637,-19.61592689,"crime rose, spending did not",outright fall,True
+Calgary municipal FIR,nonviolent,2023,2024,0.9846924082,-9.230944637,-17.20954012,-7.97859548,crime did not rise,outright fall,True
+Calgary municipal FIR,nonviolent,2024,2025,-5.985771895,-17.20954012,7.350396866,24.55993698,crime did not rise,faster growth,False
+Calgary municipal FIR,robbery,2011,2012,0.5463504364,-13.13526858,-22.69698158,-9.561712997,crime did not rise,outright fall,True
+Calgary municipal FIR,robbery,2012,2013,3.032778669,-22.69698158,-1.077586207,21.61939537,crime did not rise,outright fall,False
+Calgary municipal FIR,robbery,2013,2014,0.4652736017,-1.077586207,-3.960015379,-2.882429172,crime did not rise,outright fall,True
+Calgary municipal FIR,robbery,2014,2015,-2.819433976,-3.960015379,21.00346944,24.96348482,crime did not rise,faster growth,False
+Calgary municipal FIR,robbery,2015,2016,3.396752546,21.00346944,-19.18835465,-40.1918241,both rose,outright fall,True
+Calgary municipal FIR,robbery,2016,2017,1.753257158,-19.18835465,18.35425764,37.5426123,crime did not rise,faster growth,False
+Calgary municipal FIR,robbery,2017,2018,0.7859923014,18.35425764,13.60544218,-4.748815465,both rose,slower rise,True
+Calgary municipal FIR,robbery,2018,2019,-1.190468477,13.60544218,2.42565716,-11.17978502,"crime rose, spending did not",slower rise,True
+Calgary municipal FIR,robbery,2019,2020,-3.914671726,2.42565716,-25.59453032,-28.02018748,"crime rose, spending did not",outright fall,True
+Calgary municipal FIR,robbery,2020,2021,-3.040135989,-25.59453032,17.33919297,42.93372329,crime did not rise,faster growth,False
+Calgary municipal FIR,robbery,2021,2022,-2.534101757,17.33919297,-8.761775054,-26.10096802,"crime rose, spending did not",outright fall,True
+Calgary municipal FIR,robbery,2022,2023,-4.610402798,-8.761775054,5.162333624,13.92410868,crime did not rise,faster growth,False
+Calgary municipal FIR,robbery,2023,2024,0.9846924082,5.162333624,-6.683226875,-11.8455605,both rose,outright fall,True
+Calgary municipal FIR,robbery,2024,2025,-5.985771895,-6.683226875,-14.88148054,-8.198253668,crime did not rise,outright fall,True
+Edmonton EPS,violent,2011,2012,3.295686963,-5.202547292,1.148780246,6.351327539,crime did not rise,faster growth,False
+Edmonton EPS,violent,2012,2013,2.257753044,1.148780246,-3.011487876,-4.160268122,both rose,outright fall,True
+Edmonton EPS,violent,2013,2014,0.8397296298,-3.011487876,-1.562171393,1.449316483,crime did not rise,outright fall,False
+Edmonton EPS,violent,2014,2015,-2.541497453,-1.562171393,7.104156697,8.66632809,crime did not rise,faster growth,False
+Edmonton EPS,violent,2015,2016,0.7441402515,7.104156697,-3.483631083,-10.58778778,both rose,outright fall,True
+Edmonton EPS,violent,2016,2017,5.116330823,-3.483631083,7.177401354,10.66103244,crime did not rise,faster growth,False
+Edmonton EPS,violent,2017,2018,1.286586955,7.177401354,1.217941301,-5.959460053,both rose,slower rise,True
+Edmonton EPS,violent,2018,2019,-1.062034133,1.217941301,-1.498963604,-2.716904905,"crime rose, spending did not",outright fall,True
+Edmonton EPS,violent,2019,2020,0.6733374298,-1.498963604,-3.701927168,-2.202963564,crime did not rise,outright fall,True
+Edmonton EPS,violent,2020,2021,1.01037938,-3.701927168,-0.6595860917,3.042341077,crime did not rise,outright fall,False
+Edmonton EPS,violent,2021,2022,0.4533193037,-0.6595860917,14.37028411,15.0298702,crime did not rise,faster growth,False
+Edmonton EPS,violent,2022,2023,-8.876731233,14.37028411,2.926035921,-11.44424818,"crime rose, spending did not",slower rise,True
+Edmonton EPS,violent,2023,2024,-2.280604508,2.926035921,-2.366067135,-5.292103056,"crime rose, spending did not",outright fall,True
+Edmonton EPS,violent,2024,2025,1.244191648,-2.366067135,-2.511364116,-0.1452969814,crime did not rise,outright fall,True
+Edmonton EPS,nonviolent,2011,2012,3.295686963,-13.07858893,-2.907892852,10.17069608,crime did not rise,outright fall,False
+Edmonton EPS,nonviolent,2012,2013,2.257753044,-2.907892852,5.486939538,8.39483239,crime did not rise,faster growth,False
+Edmonton EPS,nonviolent,2013,2014,0.8397296298,5.486939538,3.539341183,-1.947598355,both rose,slower rise,True
+Edmonton EPS,nonviolent,2014,2015,-2.541497453,3.539341183,13.06506885,9.525727668,"crime rose, spending did not",faster growth,False
+Edmonton EPS,nonviolent,2015,2016,0.7441402515,13.06506885,10.67936862,-2.385700232,both rose,slower rise,True
+Edmonton EPS,nonviolent,2016,2017,5.116330823,10.67936862,6.112596057,-4.566772562,both rose,slower rise,True
+Edmonton EPS,nonviolent,2017,2018,1.286586955,6.112596057,5.122028902,-0.9905671552,both rose,slower rise,True
+Edmonton EPS,nonviolent,2018,2019,-1.062034133,5.122028902,3.021167179,-2.100861724,"crime rose, spending did not",slower rise,True
+Edmonton EPS,nonviolent,2019,2020,0.6733374298,3.021167179,-20.29975388,-23.32092106,both rose,outright fall,True
+Edmonton EPS,nonviolent,2020,2021,1.01037938,-20.29975388,-5.690349682,14.60940419,crime did not rise,outright fall,False
+Edmonton EPS,nonviolent,2021,2022,0.4533193037,-5.690349682,8.132988979,13.82333866,crime did not rise,faster growth,False
+Edmonton EPS,nonviolent,2022,2023,-8.876731233,8.132988979,-13.07914766,-21.21213664,"crime rose, spending did not",outright fall,True
+Edmonton EPS,nonviolent,2023,2024,-2.280604508,-13.07914766,-2.643804242,10.43534342,crime did not rise,outright fall,False
+Edmonton EPS,nonviolent,2024,2025,1.244191648,-2.643804242,4.820379921,7.464184162,crime did not rise,faster growth,False
+Edmonton EPS,robbery,2011,2012,3.295686963,-13.36871044,-1.601476015,11.76723443,crime did not rise,outright fall,False
+Edmonton EPS,robbery,2012,2013,2.257753044,-1.601476015,-7.42518563,-5.823709615,crime did not rise,outright fall,True
+Edmonton EPS,robbery,2013,2014,0.8397296298,-7.42518563,-1.660860407,5.764325223,crime did not rise,outright fall,False
+Edmonton EPS,robbery,2014,2015,-2.541497453,-1.660860407,21.67572912,23.33658952,crime did not rise,faster growth,False
+Edmonton EPS,robbery,2015,2016,0.7441402515,21.67572912,-5.856862347,-27.53259146,both rose,outright fall,True
+Edmonton EPS,robbery,2016,2017,5.116330823,-5.856862347,-2.085730725,3.771131622,crime did not rise,outright fall,False
+Edmonton EPS,robbery,2017,2018,1.286586955,-2.085730725,6.353753489,8.439484214,crime did not rise,faster growth,False
+Edmonton EPS,robbery,2018,2019,-1.062034133,6.353753489,0.1588507494,-6.19490274,"crime rose, spending did not",slower rise,True
+Edmonton EPS,robbery,2019,2020,0.6733374298,0.1588507494,-21.52806509,-21.68691584,both rose,outright fall,True
+Edmonton EPS,robbery,2020,2021,1.01037938,-21.52806509,-18.4797891,3.048275991,crime did not rise,outright fall,False
+Edmonton EPS,robbery,2021,2022,0.4533193037,-18.4797891,19.81243937,38.29222847,crime did not rise,faster growth,False
+Edmonton EPS,robbery,2022,2023,-8.876731233,19.81243937,4.318488529,-15.49395084,"crime rose, spending did not",slower rise,True
+Edmonton EPS,robbery,2023,2024,-2.280604508,4.318488529,-7.977576542,-12.29606507,"crime rose, spending did not",outright fall,True
+Edmonton EPS,robbery,2024,2025,1.244191648,-7.977576542,7.169634489,15.14721103,crime did not rise,faster growth,False
+Edmonton municipal FIR,violent,2011,2012,1.993921316,-5.202547292,1.148780246,6.351327539,crime did not rise,faster growth,False
+Edmonton municipal FIR,violent,2012,2013,2.454535571,1.148780246,-3.011487876,-4.160268122,both rose,outright fall,True
+Edmonton municipal FIR,violent,2013,2014,0.9124673863,-3.011487876,-1.562171393,1.449316483,crime did not rise,outright fall,False
+Edmonton municipal FIR,violent,2014,2015,-2.900006063,-1.562171393,7.104156697,8.66632809,crime did not rise,faster growth,False
+Edmonton municipal FIR,violent,2015,2016,0.8695022024,7.104156697,-3.483631083,-10.58778778,both rose,outright fall,True
+Edmonton municipal FIR,violent,2016,2017,5.438834088,-3.483631083,7.177401354,10.66103244,crime did not rise,faster growth,False
+Edmonton municipal FIR,violent,2017,2018,0.6168121154,7.177401354,1.217941301,-5.959460053,both rose,slower rise,True
+Edmonton municipal FIR,violent,2018,2019,0.5442442173,1.217941301,-1.498963604,-2.716904905,both rose,outright fall,True
+Edmonton municipal FIR,violent,2019,2020,0.7923665615,-1.498963604,-3.701927168,-2.202963564,crime did not rise,outright fall,True
+Edmonton municipal FIR,violent,2020,2021,0.6412662686,-3.701927168,-0.6595860917,3.042341077,crime did not rise,outright fall,False
+Edmonton municipal FIR,violent,2021,2022,-0.2272896173,-0.6595860917,14.37028411,15.0298702,crime did not rise,faster growth,False
+Edmonton municipal FIR,violent,2022,2023,-6.761278218,14.37028411,2.926035921,-11.44424818,"crime rose, spending did not",slower rise,True
+Edmonton municipal FIR,violent,2023,2024,-2.768548784,2.926035921,-2.366067135,-5.292103056,"crime rose, spending did not",outright fall,True
+Edmonton municipal FIR,violent,2024,2025,1.245788843,-2.366067135,-2.511364116,-0.1452969814,crime did not rise,outright fall,True
+Edmonton municipal FIR,nonviolent,2011,2012,1.993921316,-13.07858893,-2.907892852,10.17069608,crime did not rise,outright fall,False
+Edmonton municipal FIR,nonviolent,2012,2013,2.454535571,-2.907892852,5.486939538,8.39483239,crime did not rise,faster growth,False
+Edmonton municipal FIR,nonviolent,2013,2014,0.9124673863,5.486939538,3.539341183,-1.947598355,both rose,slower rise,True
+Edmonton municipal FIR,nonviolent,2014,2015,-2.900006063,3.539341183,13.06506885,9.525727668,"crime rose, spending did not",faster growth,False
+Edmonton municipal FIR,nonviolent,2015,2016,0.8695022024,13.06506885,10.67936862,-2.385700232,both rose,slower rise,True
+Edmonton municipal FIR,nonviolent,2016,2017,5.438834088,10.67936862,6.112596057,-4.566772562,both rose,slower rise,True
+Edmonton municipal FIR,nonviolent,2017,2018,0.6168121154,6.112596057,5.122028902,-0.9905671552,both rose,slower rise,True
+Edmonton municipal FIR,nonviolent,2018,2019,0.5442442173,5.122028902,3.021167179,-2.100861724,both rose,slower rise,True
+Edmonton municipal FIR,nonviolent,2019,2020,0.7923665615,3.021167179,-20.29975388,-23.32092106,both rose,outright fall,True
+Edmonton municipal FIR,nonviolent,2020,2021,0.6412662686,-20.29975388,-5.690349682,14.60940419,crime did not rise,outright fall,False
+Edmonton municipal FIR,nonviolent,2021,2022,-0.2272896173,-5.690349682,8.132988979,13.82333866,crime did not rise,faster growth,False
+Edmonton municipal FIR,nonviolent,2022,2023,-6.761278218,8.132988979,-13.07914766,-21.21213664,"crime rose, spending did not",outright fall,True
+Edmonton municipal FIR,nonviolent,2023,2024,-2.768548784,-13.07914766,-2.643804242,10.43534342,crime did not rise,outright fall,False
+Edmonton municipal FIR,nonviolent,2024,2025,1.245788843,-2.643804242,4.820379921,7.464184162,crime did not rise,faster growth,False
+Edmonton municipal FIR,robbery,2011,2012,1.993921316,-13.36871044,-1.601476015,11.76723443,crime did not rise,outright fall,False
+Edmonton municipal FIR,robbery,2012,2013,2.454535571,-1.601476015,-7.42518563,-5.823709615,crime did not rise,outright fall,True
+Edmonton municipal FIR,robbery,2013,2014,0.9124673863,-7.42518563,-1.660860407,5.764325223,crime did not rise,outright fall,False
+Edmonton municipal FIR,robbery,2014,2015,-2.900006063,-1.660860407,21.67572912,23.33658952,crime did not rise,faster growth,False
+Edmonton municipal FIR,robbery,2015,2016,0.8695022024,21.67572912,-5.856862347,-27.53259146,both rose,outright fall,True
+Edmonton municipal FIR,robbery,2016,2017,5.438834088,-5.856862347,-2.085730725,3.771131622,crime did not rise,outright fall,False
+Edmonton municipal FIR,robbery,2017,2018,0.6168121154,-2.085730725,6.353753489,8.439484214,crime did not rise,faster growth,False
+Edmonton municipal FIR,robbery,2018,2019,0.5442442173,6.353753489,0.1588507494,-6.19490274,both rose,slower rise,True
+Edmonton municipal FIR,robbery,2019,2020,0.7923665615,0.1588507494,-21.52806509,-21.68691584,both rose,outright fall,True
+Edmonton municipal FIR,robbery,2020,2021,0.6412662686,-21.52806509,-18.4797891,3.048275991,crime did not rise,outright fall,False
+Edmonton municipal FIR,robbery,2021,2022,-0.2272896173,-18.4797891,19.81243937,38.29222847,crime did not rise,faster growth,False
+Edmonton municipal FIR,robbery,2022,2023,-6.761278218,19.81243937,4.318488529,-15.49395084,"crime rose, spending did not",slower rise,True
+Edmonton municipal FIR,robbery,2023,2024,-2.768548784,4.318488529,-7.977576542,-12.29606507,"crime rose, spending did not",outright fall,True
+Edmonton municipal FIR,robbery,2024,2025,1.245788843,-7.977576542,7.169634489,15.14721103,crime did not rise,faster growth,False

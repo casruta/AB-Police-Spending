@@ -1,0 +1,3 @@
+# Edmonton police spending study
+
+Use the [research harness](docs/data-analysis-harness.md), its [tool selection workflow](docs/TOOL_SELECTION.md), the [approved and amended protocol](docs/study-protocol.md) and the [reproduction instructions](docs/reproduction.md). The empirical question concerns overall recorded violent crime, with nonviolent crime as a separate comparison. Keep public municipal accounts, provincial accounts, transfers, police personnel and scholarly estimates distinct. Document any new vintage or definition. The main report is README.md. Put cleaned analysis tables under data/clean and commit no download cache.

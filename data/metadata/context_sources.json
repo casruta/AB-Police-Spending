@@ -1,0 +1,26 @@
+{
+  "cpi": {
+    "dataset": "18100005",
+    "title_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000501",
+    "zip_url": "https://www150.statcan.gc.ca/n1/tbl/csv/18100005-eng.zip",
+    "table_release_date": "2026-01-19",
+    "archive_version_date": "2026-01-19",
+    "study_access_date": "2026-12-10",
+    "full_zip_sha256": "9b52900a2fc26b7e11ac22d819b3164678fe9a2a5ff241c5db085816a5fe8e0a",
+    "retained_rows_sha256": "f94ee364096539b53e15f177be3ce8632670ffbbbf541739a557b94e4ef94b9e",
+    "metadata_sha256": "65bcb752df96370a352e2bc493585bd59c89307c085aa06f2e113e93ec2e6da1",
+    "retained_columns": "all original fields, selected observations, CSV rows reserialized"
+  },
+  "staff": {
+    "dataset": "35100077",
+    "title_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510007701",
+    "zip_url": "https://www150.statcan.gc.ca/n1/tbl/csv/35100077-eng.zip",
+    "table_release_date": "2026-05-21",
+    "archive_version_date": "2026-08-05",
+    "study_access_date": "2026-12-10",
+    "full_zip_sha256": "5221a4be2ceea9692ead9c4dd121e9a33873d32e9ab90e1783b6f367fd724d57",
+    "retained_rows_sha256": "5f9f13817b46cea312e6924ba2c26c63e812fbbbde7ea3de6e7eae3c935eba72",
+    "metadata_sha256": "0b9485bf318281deb2fc2c1c4aa25b5b0151c00429d48056eb44ac4320c346c4",
+    "retained_columns": "all original fields, selected observations, CSV rows reserialized"
+  }
+}

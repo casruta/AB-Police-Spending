@@ -1,0 +1,97 @@
+@page {
+  size: letter portrait;
+  margin: 0.77in .76in .74in;
+  @top-left {
+    content: "EDMONTON  /  POLICE SPENDING";
+    font: 700 8pt ReportSans, "Liberation Sans", Arial, sans-serif;
+    letter-spacing: .10em;
+    color: #415666;
+    vertical-align: bottom;
+    padding-bottom: .13in;
+    border-bottom: .5pt solid #c4cdd4;
+  }
+  @top-right {
+    content: "RESEARCH REPORT";
+    font: 400 8pt ReportSans, "Liberation Sans", Arial, sans-serif;
+    letter-spacing: .10em;
+    color: #415666;
+    vertical-align: bottom;
+    padding-bottom: .13in;
+    border-bottom: .5pt solid #c4cdd4;
+  }
+  @bottom-left {
+    content: "Alberta police spending and recorded crime";
+    font: 400 8pt ReportSans, "Liberation Sans", Arial, sans-serif;
+    color: #4d5b66;
+    vertical-align: top;
+    padding-top: .13in;
+    border-top: .5pt solid #c4cdd4;
+  }
+  @bottom-right {
+    content: counter(page) "  /  " counter(pages);
+    font: 700 8pt ReportSans, "Liberation Sans", Arial, sans-serif;
+    color: #415666;
+    text-align: right;
+    vertical-align: top;
+    padding-top: .13in;
+    border-top: .5pt solid #c4cdd4;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; padding: .16in 0 .06in; color: #16232d; font: 10.4pt/1.43 ReportSerif, Georgia, "Liberation Serif", serif; }
+section { margin: 0; }
+.kicker { display: block; font: 700 8pt/1.3 ReportSans, Arial, sans-serif; letter-spacing: .13em; color: #285368; margin: .16in 0 .115in; }
+h1, h2, h3, h4 { break-after: avoid-page; page-break-after: avoid; }
+h1 { font: 700 32pt/1.1 ReportSerif, Georgia, "Liberation Serif", serif; color: #0e283a; margin: 0 0 .19in; letter-spacing: -.025em; }
+h2 { font: 700 20pt/1.14 ReportSerif, Georgia, "Liberation Serif", serif; color: #12364a; margin: .23in 0 .10in; letter-spacing: -.018em; }
+h3 { font: 700 11.6pt/1.25 ReportSans, Arial, sans-serif; color: #23485a; margin: .19in 0 .06in; }
+h4 { font: 700 10.2pt/1.25 ReportSans, Arial, sans-serif; margin: .15in 0 .05in; }
+p { margin: 0 0 .09in; orphans: 3; widows: 3; }
+p.figure-wrap, figure { margin: .13in auto .10in; text-align: left; break-inside: avoid-page; line-height: 0; }
+figure img, .figure-wrap img { display: block; width: 100%; height: auto; }
+img { max-width: 100%; }
+figure figcaption, .caption { color: #405463; font: 8.55pt/1.35 ReportSans, Arial, sans-serif; margin: .06in 0 .1in; }
+.source-line { color: #3b4e5a; font: 8.75pt/1.34 ReportSans, Arial, sans-serif; }
+a { text-decoration: underline; text-decoration-thickness: .45pt; text-underline-offset: .12em; color: #145b78; overflow-wrap: break-word; }
+code { font: 0.87em/1.35 "Liberation Mono", monospace; color: #273c46; overflow-wrap: anywhere; }
+pre { font-size: 8.7pt; white-space: pre-wrap; overflow-wrap: anywhere; padding: .1in .13in; background: #f1f4f5; border: .5pt solid #d5dce0; margin: .08in 0 .10in; }
+blockquote { margin: .15in 0 .15in; padding-left: .15in; border-left: 2pt solid #7797a8; color: #2c4759; }
+ul, ol { padding-left: 1.3em; margin: .07in 0 .12in; }
+li { margin: .04in 0; padding-left: .08em; orphans: 2; widows: 2; }
+li > p { margin-bottom: .04in; }
+table { border-collapse: collapse; border-spacing: 0; width: 100%; margin: .10in 0 .12in; border-top: 1.0pt solid #637c8a; border-bottom: .7pt solid #8398a3; font: 8.65pt/1.27 ReportSans, Arial, sans-serif; color: #152838; font-variant-numeric: tabular-nums; }
+thead { display: table-header-group; background: #e7eef1; color: #18384b; }
+tbody tr:nth-child(even) { background: #f4f7f8; }
+tr { break-inside: avoid; }
+th, td { padding: 4.1pt 4.5pt; vertical-align: top; text-align: left; border-bottom: .35pt solid #d6dfe3; }
+td p, th p { margin: 0; }
+table[data-cols="5"], table[data-cols="6"], table[data-cols="7"] { font-size: 8.2pt; }
+table[data-cols="7"] th, table[data-cols="7"] td { padding-left: 3pt; padding-right: 3pt; }
+tfoot { display: table-row-group; }
+hr { border:0; border-top: .5pt solid #c4cdd4; margin: .15in 0 .18in; }
+.front > p:first-of-type { font-family: ReportSans, Arial, sans-serif; color: #344f60; }
+.standalone-section { break-before: page; }
+.standalone-section > h2:first-child { margin-top: .15in; }
+.print-links { font: 9pt/1.38 ReportSans, Arial, sans-serif; }
+.sources li { break-inside: avoid; margin-bottom: .065in; }
+body { font-size: 10.2pt; line-height: 1.39; }
+.report-figure { margin: .1in 0 .14in; }
+.report-figure img { width: 89%; margin: 0 auto; }
+.report-figure figcaption { line-height: 1.36; text-align: left; margin: .06in 0 0; }
+table { break-inside: avoid-page; }
+@page {
+  @top-left { margin-bottom: .09in; padding-bottom: .07in; }
+  @top-right { margin-bottom: .09in; padding-bottom: .07in; }
+  @bottom-left { margin-top: .035in; padding-top: .1in; }
+  @bottom-right { margin-top: .035in; padding-top: .1in; }
+}
+table caption { text-align: left; color: #385567; margin: 0 0 4pt; font: 700 9pt/1.2 ReportSans, Arial, sans-serif; }
+section[data-id="limits-of-the-annual-records"] p, section[data-id="evidence-from-other-studies"] p { break-inside: avoid-page; }
+.private-note { font: 8.7pt/1.35 ReportSans, Arial, sans-serif; color: #3b5768; border-left: 1.6pt solid #78909c; padding-left: 6pt; margin: .10in 0 .12in; }
+/* Five spending definitions fit on one page with each accounting caveat visible. */
+section[data-id="calgary-and-alberta-comparisons"] { font-size: 10pt; line-height: 1.31; }
+section[data-id="calgary-and-alberta-comparisons"] p { margin-bottom: .075in; }
+section[data-id="calgary-and-alberta-comparisons"] table { margin: .075in 0 .09in; }
+section[data-id="calgary-and-alberta-comparisons"] th,
+section[data-id="calgary-and-alberta-comparisons"] td { padding-top: 3pt; padding-bottom: 3pt; }

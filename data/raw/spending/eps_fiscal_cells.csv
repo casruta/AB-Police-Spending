@@ -1,0 +1,229 @@
+source_id,page_or_section,year,measure,status,original_text,unit_multiplier,absolute_expense_convention
+gov2005,13; Police Service,1999,historical_eps,actual,"123,629",1000,0
+gov2005,13; Police Service,2000,historical_eps,actual,"130,542",1000,0
+gov2005,13; Police Service,2001,historical_eps,actual,"142,049",1000,0
+gov2005,13; Police Service,2002,historical_eps,actual,"153,016",1000,0
+gov2005,13; Police Service,2003,historical_eps,actual,"164,815",1000,0
+gov2005,13; Police Service,2004,historical_eps,actual,"176,823",1000,0
+gov2005,13; Police Commission,1999,historical_commission,actual,749,1000,0
+gov2005,13; Police Commission,2000,historical_commission,actual,634,1000,0
+gov2005,13; Police Commission,2001,historical_commission,actual,338,1000,0
+gov2005,13; Police Commission,2002,historical_commission,actual,351,1000,0
+gov2005,13; Police Commission,2003,historical_commission,actual,646,1000,0
+gov2005,13; Police Commission,2004,historical_commission,actual,531,1000,0
+gov2005,13; Edmonton Policing,1999,historical_program,actual,"124,378",1000,0
+gov2005,13; Edmonton Policing,2000,historical_program,actual,"131,176",1000,0
+gov2005,13; Edmonton Policing,2001,historical_program,actual,"142,387",1000,0
+gov2005,13; Edmonton Policing,2002,historical_program,actual,"153,367",1000,0
+gov2005,13; Edmonton Policing,2003,historical_program,actual,"165,461",1000,0
+gov2005,13; Edmonton Policing,2004,historical_program,actual,"177,354",1000,0
+council2006,168; Police Commission,2005,historical_commission,actual,813,1000,0
+council2006,168; Police Commission,2004,historical_commission,actual,531,1000,0
+council2006,168; Police Commission,2003,historical_commission,actual,646,1000,0
+council2006,168; Police Commission,2002,historical_commission,actual,351,1000,0
+council2006,168; Police Commission,2001,historical_commission,actual,337,1000,0
+council2006,168; Unlabelled total row,2005,historical_program,actual,"192,725",1000,0
+council2006,168; Unlabelled total row,2004,historical_program,actual,"177,354",1000,0
+council2006,168; Unlabelled total row,2003,historical_program,actual,"165,462",1000,0
+council2006,168; Unlabelled total row,2002,historical_program,actual,"153,367",1000,0
+council2006,168; Unlabelled total row,2001,historical_program,actual,"142,386",1000,0
+budget2008,44; Police Service / 2006 Actual,2006,historical_summary,actual,"203,170",1000,0
+auditor2012,8; Total Expenditures,2007,gross,actual,"(218,525)",1000,1
+auditor2012,8; Total Expenditures,2008,gross,actual,"(242,978)",1000,1
+auditor2012,8; Total Expenditures,2009,gross,actual,"(252,174)",1000,1
+auditor2012,8; Total Expenditures,2010,gross,actual,"(284,694)",1000,1
+auditor2012,8; Total Personnel Expenses,2007,personnel,actual,"(170,030)",1000,1
+auditor2012,8; Total Personnel Expenses,2008,personnel,actual,"(183,745)",1000,1
+auditor2012,8; Total Personnel Expenses,2009,personnel,actual,"(206,148)",1000,1
+auditor2012,8; Total Personnel Expenses,2010,personnel,actual,"(234,756)",1000,1
+auditor2012,8; Total Revenues,2007,revenue,actual,"50,353",1000,0
+auditor2012,8; Total Revenues,2008,revenue,actual,"54,073",1000,0
+auditor2012,8; Total Revenues,2009,revenue,actual,"43,581",1000,0
+auditor2012,8; Total Revenues,2010,revenue,actual,"59,983",1000,0
+auditor2012,8; Tax Levy,2007,net_levy,actual,"(168,172)",1000,1
+auditor2012,8; Tax Levy,2008,net_levy,actual,"(188,905)",1000,1
+auditor2012,8; Tax Levy,2009,net_levy,actual,"(208,593)",1000,1
+auditor2012,8; Tax Levy,2010,net_levy,actual,"(224,711)",1000,1
+cska2022,75; Actual Gross Expenditures / Edmonton,2010,gross,actual,"283,409,941",1,0
+cska2022,75; Actual Gross Expenditures / Edmonton,2011,gross,actual,"305,132,187",1,0
+cska2022,75; Actual Gross Expenditures / Edmonton,2012,gross,actual,"322,871,037",1,0
+cska2022,75; Actual Gross Expenditures / Edmonton,2013,gross,actual,"340,356,915",1,0
+cska2022,75; Actual Gross Expenditures / Edmonton,2014,gross,actual,"350,579,253",1,0
+cska2022,75; Actual Gross Expenditures / Edmonton,2015,gross,actual,"365,604,779",1,0
+cska2022,75; Actual Gross Expenditures / Edmonton,2016,gross,actual,"397,116,059",1,0
+cska2022,75; Actual Gross Expenditures / Edmonton,2017,gross,actual,"415,939,713",1,0
+cska2022,75; Actual Gross Expenditures / Edmonton,2018,gross,actual,"430,661,545",1,0
+cska2022,75; Actual Gross Expenditures / Edmonton,2019,gross,actual,"450,897,450",1,0
+cska2022,75; Actual Gross Expenditures / Edmonton,2020,gross,actual,"469,497,262",1,0
+cska2022,74; Budget Gross Expenditures / Edmonton,2010,gross,budget,"284,851,748",1,0
+cska2022,74; Budget Gross Expenditures / Edmonton,2011,gross,budget,"305,643,019",1,0
+cska2022,74; Budget Gross Expenditures / Edmonton,2012,gross,budget,"326,602,502",1,0
+cska2022,74; Budget Gross Expenditures / Edmonton,2013,gross,budget,"342,721,214",1,0
+cska2022,74; Budget Gross Expenditures / Edmonton,2014,gross,budget,"350,660,685",1,0
+cska2022,74; Budget Gross Expenditures / Edmonton,2015,gross,budget,"367,467,520",1,0
+cska2022,74; Budget Gross Expenditures / Edmonton,2016,gross,budget,"397,598,382",1,0
+cska2022,74; Budget Gross Expenditures / Edmonton,2017,gross,budget,"410,084,806",1,0
+cska2022,74; Budget Gross Expenditures / Edmonton,2018,gross,budget,"432,195,228",1,0
+cska2022,74; Budget Gross Expenditures / Edmonton,2019,gross,budget,"453,334,116",1,0
+cska2022,74; Budget Gross Expenditures / Edmonton,2020,gross,budget,"472,703,122",1,0
+cska2022,20; Municipal contributions / Edmonton,2010,net_levy,budget,"228,831,567",1,0
+cska2022,20; Municipal contributions / Edmonton,2011,net_levy,budget,"244,569,418",1,0
+cska2022,20; Municipal contributions / Edmonton,2012,net_levy,budget,"264,589,450",1,0
+cska2022,20; Municipal contributions / Edmonton,2013,net_levy,budget,"277,234,450",1,0
+cska2022,20; Municipal contributions / Edmonton,2014,net_levy,budget,"285,310,482",1,0
+cska2022,20; Municipal contributions / Edmonton,2015,net_levy,budget,"280,025,266",1,0
+cska2022,20; Municipal contributions / Edmonton,2016,net_levy,budget,"307,314,041",1,0
+cska2022,20; Municipal contributions / Edmonton,2017,net_levy,budget,"319,508,276",1,0
+cska2022,20; Municipal contributions / Edmonton,2018,net_levy,budget,"337,377,273",1,0
+cska2022,20; Municipal contributions / Edmonton,2019,net_levy,budget,"357,626,889",1,0
+cska2022,20; Municipal contributions / Edmonton,2020,net_levy,budget,"377,006,780",1,0
+epc2019q4,9; EPS Financials / EXPENSE / Actual,2019,gross,actual,"451,011",1000,0
+epc2019q4,9; EPS Financials / Personnel / Actual,2019,personnel,actual,"369,044",1000,0
+epc2019q4,9; EPS Financials / Non-Personnel / Actual,2019,nonpersonnel,actual,"81,967",1000,0
+epc2019q4,9; EPS Financials / REVENUE / Actual,2019,revenue,actual,"94,470",1000,0
+epc2019q4,9; EPS Financials / NET POSITION / Actual,2019,net_levy,actual,"357,624",1000,0
+epc2020q4,14; EPS Financials / EXPENSE / Actual,2020,gross,actual,"467,620",1000,0
+epc2020q4,14; EPS Financials / Personnel / Actual,2020,personnel,actual,"384,712",1000,0
+epc2020q4,14; EPS Financials / Non-Personnel / Actual,2020,nonpersonnel,actual,"82,908",1000,0
+epc2020q4,14; EPS Financials / REVENUE / Actual,2020,revenue,actual,"92,862",1000,0
+epc2020q4,14; EPS Financials / NET POSITION / Actual,2020,net_levy,actual,"377,007",1000,0
+eps2022,46; Total Expense,2021,gross,budget,"488,832",1000,0
+eps2022,46; Total Expense,2021,gross,actual,"488,906",1000,0
+eps2022,46; Total Expense,2022,gross,budget,"488,627",1000,0
+eps2022,46; Total Expense,2022,gross,actual,"484,083",1000,0
+eps2022,46; Personnel,2021,personnel,budget,"386,712",1000,0
+eps2022,46; Personnel,2021,personnel,actual,"394,201",1000,0
+eps2022,46; Personnel,2022,personnel,budget,"394,977",1000,0
+eps2022,46; Personnel,2022,personnel,actual,"394,898",1000,0
+eps2022,46; Total Revenue,2021,revenue,budget,"100,214",1000,0
+eps2022,46; Total Revenue,2021,revenue,actual,"92,899",1000,0
+eps2022,46; Total Revenue,2022,revenue,budget,"98,295",1000,0
+eps2022,46; Total Revenue,2022,revenue,actual,"96,958",1000,0
+eps2022,46; Provincial Grants,2021,grants,budget,"29,751",1000,0
+eps2022,46; Provincial Grants,2021,grants,actual,"29,484",1000,0
+eps2022,46; Provincial Grants,2022,grants,budget,"30,099",1000,0
+eps2022,46; Provincial Grants,2022,grants,actual,"32,256",1000,0
+eps2022,46; Net Position,2021,net_levy,budget,"388,618",1000,0
+eps2022,46; Net Position,2021,net_levy,actual,"388,618",1000,0
+eps2022,46; Net Position,2022,net_levy,budget,"390,332",1000,0
+eps2022,46; Net Position,2022,net_levy,actual,"390,332",1000,0
+eps2022,46; Position before Adjustments,2021,before_adj,budget,"388,618",1000,0
+eps2022,46; Position before Adjustments,2021,before_adj,actual,"396,007",1000,0
+eps2022,46; Position before Adjustments,2022,before_adj,budget,"390,332",1000,0
+eps2022,46; Position before Adjustments,2022,before_adj,actual,"387,125",1000,0
+eps2022alt,24; Total Expense,2021,gross,budget,"488,832",1000,0
+eps2022alt,24; Total Expense,2021,gross,actual,"488,906",1000,0
+eps2022alt,24; Total Expense,2022,gross,budget,"488,627",1000,0
+eps2022alt,24; Total Expense,2022,gross,actual,"484,083",1000,0
+eps2022alt,24; Personnel,2021,personnel,budget,"386,712",1000,0
+eps2022alt,24; Personnel,2021,personnel,actual,"394,201",1000,0
+eps2022alt,24; Personnel,2022,personnel,budget,"394,977",1000,0
+eps2022alt,24; Personnel,2022,personnel,actual,"394,898",1000,0
+eps2022alt,24; Total Revenue,2021,revenue,budget,"100,214",1000,0
+eps2022alt,24; Total Revenue,2021,revenue,actual,"92,899",1000,0
+eps2022alt,24; Total Revenue,2022,revenue,budget,"98,295",1000,0
+eps2022alt,24; Total Revenue,2022,revenue,actual,"96,958",1000,0
+eps2022alt,24; Provincial Grants,2021,grants,budget,"29,751",1000,0
+eps2022alt,24; Provincial Grants,2021,grants,actual,"29,484",1000,0
+eps2022alt,24; Provincial Grants,2022,grants,budget,"30,099",1000,0
+eps2022alt,24; Provincial Grants,2022,grants,actual,"32,256",1000,0
+eps2022alt,24; Net Position,2021,net_levy,budget,"388,618",1000,0
+eps2022alt,24; Net Position,2021,net_levy,actual,"388,618",1000,0
+eps2022alt,24; Net Position,2022,net_levy,budget,"390,332",1000,0
+eps2022alt,24; Net Position,2022,net_levy,actual,"390,332",1000,0
+eps2022alt,24; Position before Adjustments,2021,before_adj,budget,"388,618",1000,0
+eps2022alt,24; Position before Adjustments,2021,before_adj,actual,"396,007",1000,0
+eps2022alt,24; Position before Adjustments,2022,before_adj,budget,"390,332",1000,0
+eps2022alt,24; Position before Adjustments,2022,before_adj,actual,"387,125",1000,0
+eps2024,Financial Summary / Total Expense,2023,gross,budget,"502,187",1000,0
+eps2024,Financial Summary / Total Expense,2023,gross,actual,"510,487",1000,0
+eps2024,Financial Summary / Total Expense,2024,gross,budget,"560,053",1000,0
+eps2024,Financial Summary / Total Expense,2024,gross,actual,"564,376",1000,0
+eps2024,Financial Summary / Personnel,2023,personnel,budget,"403,892",1000,0
+eps2024,Financial Summary / Personnel,2023,personnel,actual,"412,412",1000,0
+eps2024,Financial Summary / Personnel,2024,personnel,budget,"444,623",1000,0
+eps2024,Financial Summary / Personnel,2024,personnel,actual,"456,703",1000,0
+eps2024,Financial Summary / Total Revenue,2023,revenue,budget,"79,643",1000,0
+eps2024,Financial Summary / Total Revenue,2023,revenue,actual,"86,530",1000,0
+eps2024,Financial Summary / Total Revenue,2024,revenue,budget,"92,978",1000,0
+eps2024,Financial Summary / Total Revenue,2024,revenue,actual,"97,823",1000,0
+eps2024,Financial Summary / Provincial Grants,2023,grants,budget,"31,574",1000,0
+eps2024,Financial Summary / Provincial Grants,2023,grants,actual,"40,600",1000,0
+eps2024,Financial Summary / Provincial Grants,2024,grants,budget,"45,278",1000,0
+eps2024,Financial Summary / Provincial Grants,2024,grants,actual,"50,438",1000,0
+eps2024,Financial Summary / Net Position (Tax Levy Funding),2023,net_levy,budget,"$422,544",1000,0
+eps2024,Financial Summary / Net Position (Tax Levy Funding),2023,net_levy,actual,"$422,544",1000,0
+eps2024,Financial Summary / Net Position (Tax Levy Funding),2024,net_levy,budget,"$467,075",1000,0
+eps2024,Financial Summary / Net Position (Tax Levy Funding),2024,net_levy,actual,"$467,075",1000,0
+eps2024,Financial Summary / Position before Adjustments,2023,before_adj,budget,"422,544",1000,0
+eps2024,Financial Summary / Position before Adjustments,2023,before_adj,actual,"423,958",1000,0
+eps2024,Financial Summary / Position before Adjustments,2024,before_adj,budget,"467,075",1000,0
+eps2024,Financial Summary / Position before Adjustments,2024,before_adj,actual,"466,554",1000,0
+eps2024,Financial Summary / Transfer to/(from) EPS Operating Reserve,2023,reserve,actual,"(1,414)",1000,0
+eps2024,Financial Summary / Transfer to/(from) EPS Operating Reserve,2024,reserve,actual,521,1000,0
+eps2024,Financial Summary / Non-Personnel subtotal,2023,nonpersonnel,budget,"98,295",1000,0
+eps2024,Financial Summary / Non-Personnel subtotal,2023,nonpersonnel,actual,"98,075",1000,0
+eps2024,Financial Summary / Non-Personnel subtotal,2024,nonpersonnel,budget,"115,430",1000,0
+eps2024,Financial Summary / Non-Personnel subtotal,2024,nonpersonnel,actual,"107,673",1000,0
+eps2024pdf,27; Total Expense,2023,gross,budget,"502,187",1000,0
+eps2024pdf,27; Total Expense,2023,gross,actual,"510,487",1000,0
+eps2024pdf,27; Total Expense,2024,gross,budget,"560,053",1000,0
+eps2024pdf,27; Total Expense,2024,gross,actual,"564,376",1000,0
+eps2024pdf,27; Personnel,2023,personnel,budget,"403,892",1000,0
+eps2024pdf,27; Personnel,2023,personnel,actual,"412,412",1000,0
+eps2024pdf,27; Personnel,2024,personnel,budget,"444,623",1000,0
+eps2024pdf,27; Personnel,2024,personnel,actual,"456,703",1000,0
+eps2024pdf,27; Total Revenue,2023,revenue,budget,"79,643",1000,0
+eps2024pdf,27; Total Revenue,2023,revenue,actual,"86,530",1000,0
+eps2024pdf,27; Total Revenue,2024,revenue,budget,"92,978",1000,0
+eps2024pdf,27; Total Revenue,2024,revenue,actual,"97,823",1000,0
+eps2024pdf,27; Provincial Grants,2023,grants,budget,"31,574",1000,0
+eps2024pdf,27; Provincial Grants,2023,grants,actual,"40,600",1000,0
+eps2024pdf,27; Provincial Grants,2024,grants,budget,"45,278",1000,0
+eps2024pdf,27; Provincial Grants,2024,grants,actual,"50,438",1000,0
+eps2024pdf,27; Net Position,2023,net_levy,budget,"422,544",1000,0
+eps2024pdf,27; Net Position,2023,net_levy,actual,"422,544",1000,0
+eps2024pdf,27; Net Position,2024,net_levy,budget,"467,075",1000,0
+eps2024pdf,27; Net Position,2024,net_levy,actual,"467,075",1000,0
+eps2024pdf,27; Position before Adjustments,2023,before_adj,budget,"422,544",1000,0
+eps2024pdf,27; Position before Adjustments,2023,before_adj,actual,"423,958",1000,0
+eps2024pdf,27; Position before Adjustments,2024,before_adj,budget,"467,075",1000,0
+eps2024pdf,27; Position before Adjustments,2024,before_adj,actual,"466,554",1000,0
+eps2025variance,3; Total Expense / annual Actual,2024,gross,actual,"563,871",1000,0
+eps2025variance,3; Total Expense / annual Actual,2025,gross,actual,"608,717",1000,0
+eps2025variance,3; Salary and benefits (Note 4) / annual Actual,2024,salary_benefits,actual,"437,645",1000,0
+eps2025variance,3; Salary and benefits (Note 4) / annual Actual,2025,salary_benefits,actual,"480,265",1000,0
+eps2025variance,3; EPS Overtime (Note 5a) / annual Actual,2024,internal_overtime,actual,"18,338",1000,0
+eps2025variance,3; EPS Overtime (Note 5a) / annual Actual,2025,internal_overtime,actual,"18,894",1000,0
+eps2025variance,3; External Overtime (Note 5b) / annual Actual,2024,external_overtime,actual,720,1000,0
+eps2025variance,3; External Overtime (Note 5b) / annual Actual,2025,external_overtime,actual,504,1000,0
+eps2025,Financial Summary / Total Expense,2024,gross,budget,"560,053",1000,0
+eps2025,Financial Summary / Total Expense,2024,gross,actual,"564,376",1000,0
+eps2025,Financial Summary / Total Expense,2025,gross,budget,"598,298",1000,0
+eps2025,Financial Summary / Total Expense,2025,gross,actual,"608,717",1000,0
+eps2025,Financial Summary / Personnel,2024,personnel,budget,"444,623",1000,0
+eps2025,Financial Summary / Personnel,2024,personnel,actual,"456,703",1000,0
+eps2025,Financial Summary / Personnel,2025,personnel,budget,"486,154",1000,0
+eps2025,Financial Summary / Personnel,2025,personnel,actual,"499,663",1000,0
+eps2025,Financial Summary / Total Revenue,2024,revenue,budget,"92,978",1000,0
+eps2025,Financial Summary / Total Revenue,2024,revenue,actual,"97,823",1000,0
+eps2025,Financial Summary / Total Revenue,2025,revenue,budget,"97,235",1000,0
+eps2025,Financial Summary / Total Revenue,2025,revenue,actual,"102,859",1000,0
+eps2025,Financial Summary / Provincial Grants,2024,grants,budget,"45,278",1000,0
+eps2025,Financial Summary / Provincial Grants,2024,grants,actual,"50,438",1000,0
+eps2025,Financial Summary / Provincial Grants,2025,grants,budget,"49,477",1000,0
+eps2025,Financial Summary / Provincial Grants,2025,grants,actual,"50,571",1000,0
+eps2025,Financial Summary / Net Position (Tax Levy Funding),2024,net_levy,budget,"$467,075",1000,0
+eps2025,Financial Summary / Net Position (Tax Levy Funding),2024,net_levy,actual,"$ 467,075",1000,0
+eps2025,Financial Summary / Net Position (Tax Levy Funding),2025,net_levy,budget,"$501,063",1000,0
+eps2025,Financial Summary / Net Position (Tax Levy Funding),2025,net_levy,actual,"$501,063",1000,0
+eps2025,Financial Summary / Position before Adjustments,2024,before_adj,budget,"467,075",1000,0
+eps2025,Financial Summary / Position before Adjustments,2024,before_adj,actual,"466,554",1000,0
+eps2025,Financial Summary / Position before Adjustments,2025,before_adj,budget,"501,063",1000,0
+eps2025,Financial Summary / Position before Adjustments,2025,before_adj,actual,"505,858",1000,0
+eps2025,Financial Summary / Transfer to/(from) EPS Operating Reserve,2024,reserve,actual,521,1000,0
+eps2025,Financial Summary / Transfer to/(from) EPS Operating Reserve,2025,reserve,actual,"(4,795)",1000,0
+eps2025,Financial Summary / Non-Personnel subtotal,2024,nonpersonnel,budget,"115,430",1000,0
+eps2025,Financial Summary / Non-Personnel subtotal,2024,nonpersonnel,actual,"107,673",1000,0
+eps2025,Financial Summary / Non-Personnel subtotal,2025,nonpersonnel,budget,"112,144",1000,0
+eps2025,Financial Summary / Non-Personnel subtotal,2025,nonpersonnel,actual,"109,054",1000,0

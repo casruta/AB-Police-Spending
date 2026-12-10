@@ -1,0 +1,8 @@
+{
+  "checked_on": "2026-12-10",
+  "vectors": 13,
+  "values_equal": 227,
+  "response_sha256": "819f259c381dcf0156d5337ac69da67bd1b359bd8bb58ee58f3c92c1ca77b32c",
+  "url": "https://www150.statcan.gc.ca/t1/wds/rest/getDataFromVectorByReferencePeriodRange?vectorIds=%2241694625%22%2C%2241695216%22%2C%2241695222%22%2C%2265812509%22%2C%2265812510%22%2C%2265812513%22%2C%2265812514%22%2C%2265812515%22%2C%2265812557%22%2C%2265812558%22%2C%2265812561%22%2C%2265812562%22%2C%2265812563%22&startRefPeriod=2007-01-01&endReferencePeriod=2025-12-31",
+  "note": "The two delivery channels share underlying data."
+}
