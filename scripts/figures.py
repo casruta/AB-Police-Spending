@@ -97,37 +97,27 @@ def composition(bar, theme):
     return fig
 
 
-def timing(dots, theme):
-    fig, axes = plt.subplots(1, 2, figsize=(6.4, 4.4), sharex=True, sharey=True)
-    fig.subplots_adjust(left=.13, right=.965, bottom=.22, top=.67, wspace=.13)
-    header(fig, "Spending growth and violent crime",
-           "Edmonton, 2010–2025. Both axes use 100 × log change (≈ % growth).", theme)
-    panels = [
-        ("Same year", "same_year_violent_log_change_100", "o"),
-        ("Following year", "next_year_violent_log_change_100", "D"),
-    ]
-    for ax, (label, variable, marker) in zip(axes, panels):
-        axis(ax, theme)
-        pairs = dots.dropna(subset=[variable])
-        x, y = pairs.spending_log_change_100, pairs[variable]
-        for ref in (ax.axhline, ax.axvline):
-            ref(0, c=theme["muted"], lw=.8, zorder=1)
-        # Both panels measure violent crime. Panel position and shape identify timing.
-        ax.scatter(x, y, color=theme["colors"][0], marker=marker, s=30, zorder=3)
-        ends = np.array([x.min(), x.max()])
-        ax.plot(ends, np.polyval(np.polyfit(x, y, 1), ends), color=theme["colors"][0], ls="--")
-        ax.text(.5, 1.19, label, transform=ax.transAxes, ha="center", va="center",
-                size=SUBTITLE, weight="bold", color=theme["text"])
-        ax.text(.5, 1.066, f"r = {signed(np.corrcoef(x, y)[0, 1], 2)}  ·  {len(pairs)} pairs",
-                transform=ax.transAxes, ha="center", va="center", size=LABEL, color=theme["text"])
-        pt = pairs[pairs.end_year_spending == 2022].iloc[0]
-        ax.annotate("2022", (pt.spending_log_change_100, pt[variable]), xytext=(7, 4),
-                    textcoords="offset points", color=theme["text"], size=LABEL)
-        ax.set(xlim=(-11, 7), ylim=(-8, 18), xticks=[-10, -5, 0, 5], yticks=[-5, 0, 5, 10, 15])
-    axes[0].set_ylabel("Growth in violent crime rate")
-    fig.text(.54, .115, "Growth in real spending per resident",
-             ha="center", size=SUBTITLE, color=theme["text"])
-    footer(fig, MUNICIPAL_SOURCE, theme)
+def budget_outcomes(theme):
+    from budget_and_crime import make
+    eligible = [r for r in make() if r["budget_rose"] and r["violent_fell_next"] != ""]
+    categories = [(1, 1, "Both years"), (1, 0, "Budget year only"),
+                  (0, 1, "Following year only"), (0, 0, "Neither year")]
+    counts = [sum((r["violent_fell_same"], r["violent_fell_next"]) == (a,b) for r in eligible)
+              for a,b,_ in categories]
+    assert sum(counts) == len(eligible)
+    fig, ax = plt.subplots(figsize=(6.4, 4.2))
+    fig.subplots_adjust(left=.29, right=.94, top=.74, bottom=.22)
+    header(fig, "When did the violent-crime rate fall?",
+           f"Edmonton · {len(eligible)} budget increases with two years of crime data", theme)
+    axis(ax, theme)
+    ax.grid(False)
+    ax.barh(range(4), counts, color=theme["colors"][0], height=.52)
+    ax.set_yticks(range(4), [x[2] for x in categories])
+    ax.invert_yaxis()
+    ax.set(xlim=(0, max(counts)+.65), xticks=range(max(counts)+1), xlabel="Number of budget increases")
+    for i,n in enumerate(counts):
+        ax.text(n+.09,i,str(n),va="center",color=theme["text"],fontsize=LABEL)
+    footer(fig, "Sources  ·  EPS operating budgets and Statistics Canada crime rates", theme)
     return fig
 
 
@@ -167,7 +157,7 @@ def render():
         }):
             save(trends(tr, theme), out, "01-edmonton-trends.png", theme)
             save(composition(bar, theme), out, "02-violence-mix.png", theme)
-            save(timing(dots, theme), out, "03-violence-timing.png", theme)
+            save(budget_outcomes(theme), out, "03-crime-after-budget-increases.png", theme)
 
 
 if __name__ == "__main__":

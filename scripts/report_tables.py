@@ -126,21 +126,18 @@ def build():
         endpoints.add([label, unit, lo, hi, change],
                       [label, formats[form](float(lo)), formats[form](float(hi)), signed(change)])
 
-    timings = (LEVEL, SAME, NEXT)
-    corr = Table("readme_2_correlations.csv",
-                 ["edmonton_outcome", "levels_r", "levels_years", "same_year_r", "same_year_pairs",
-                  "following_year_r", "following_year_pairs"], [])
-    for k, label in [("violent", "All violent crime"), ("nonviolent", "Nonviolent crime"),
-                     ("robbery", "Robbery, a subset of violence")]:
-        estimates = [correlation(EPS, k, t) for t in timings]
-        counts = [pair[1] for pair in estimates]
-        header = ["Edmonton outcome", f"Levels, {counts[0]} years", f"Changes in the same year, {counts[1]} pairs",
-                  f"Spending change versus following year's rate change, {counts[2]} pairs"]
-        if corr.header and corr.header != header:
-            raise Mismatch("Edmonton outcomes do not have identical sample sizes for a shared header")
-        corr.header = header
-        corr.add([label] + [cell for pair in estimates for cell in pair],
-                 [label] + [signed(r, 2, "") for r, _ in estimates])
+    from budget_and_crime import make, totals
+    annual_budgets = make()
+    budget = Table("readme_2_budget_declines.csv",
+                   ["series", "increases_with_followup", "fell_same", "fell_next", "fell_both"],
+                   ["Crime rate and budget measure", "Budget increases", "Fell in budget year",
+                    "Fell in following year", "Fell in both years"])
+    for label, indicator, outcome in [
+        ("Violent crime, total budget in current dollars", "budget_rose", "violent"),
+        ("Violent crime, inflation-adjusted budget per resident", "real_budget_per_resident_rose", "violent"),
+        ("Nonviolent crime, total budget in current dollars", "budget_rose", "nonviolent")]:
+        cells = [label, *totals(annual_budgets, indicator, outcome)]
+        budget.add(cells, cells)
 
     slow = Table("readme_3_slowdowns.csv", ["year", "following_year", "real_spending_per_resident_growth_pct",
                  "violent_rate_growth_pct", "following_year_violent_rate_growth_pct", "following_year_outcome"],
@@ -183,7 +180,7 @@ def build():
         nr, nn = correlation(series, "violent", NEXT)
         geos.add([label, series, START, END, *changes, sr, sn, nr, nn],
                  [label, *map(signed, changes), f"{signed(sr, 2, '')} / {signed(nr, 2, '')}"])
-    return [endpoints, corr, slow, geos]
+    return [endpoints, budget, slow, geos]
 
 
 def canonical(text):

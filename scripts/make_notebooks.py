@@ -101,10 +101,10 @@ md("### Check major assumptions\n\nDrop entire raw years before forming differen
 code("""print(s.query("series==@BASE and outcome=='violent' and variant in ['omit pandemic','province CPI','before 2020']").loc[:,["variant","timing","n","pearson_r"]].round(3).to_string(index=False))
 print(a.query("outcome=='violent' and timing in ['same year','next year']").loc[:,["series","timing","n","pearson_r","spearman_rho"]].round(3).to_string(index=False))
 print(pd.read_csv(tables/"omitted_years.csv").query("series==@BASE and outcome=='violent'").groupby("timing").pearson_r.agg(["min","max"]).round(3).to_string())"""),
-md("### Spending and violence in the same year and one year later\n\nEach point represents one annual spending change. The negative same-year association is much smaller when violence is measured one year later. Download the [paired observations](../output/tables/fig3_pairs.csv)."),
+md("### Violent crime after a budget increase\n\nEach bar counts budget increases with a decline in both years, just one year or neither year. The first year is the budget year. [Year-by-year observations](../output/tables/budget_and_crime_by_year.csv)."),
 code("""from figures import render
 render()
-chart("03-violence-timing.png", "Scatter plots compare spending growth with changes in violent crime in the same year and one year later. The same-year relationship is more negative than the following-year relationship.")"""),
+chart("03-crime-after-budget-increases.png", "The violent-crime rate fell in both years after four of thirteen Edmonton police budget increases.")"""),
 md("### Attribution\n\nNo untreated comparison, spending cut-off or quasi-random rollout suitable for a citywide spending effect was established. See the report's identification assessment. The notebook estimates no number of crimes caused or prevented.")]
 }
 def execute_in_process(nb):

@@ -55,3 +55,15 @@ For independent acquisition of the municipal records see [finance](../review/spe
 - The three charts in `figures/` use the GitHub Dark preset. Their counterparts in `figures/print/` use an opaque white page. Each chart's plotted values are available under `output/tables/fig*.csv`. Each displayed table has its own `output/tables/readme_*.csv`.
 - To regenerate the PDF and offline HTML, install Pandoc, Chromium and the packages in [requirements-render.txt](../requirements-render.txt). Run `python scripts/render_report.py --branch main --index index.html`. The PDF links to sources and to project files on the `main` branch.
 - The [publication and verification plan](publication-plan.md) gives the PR sequence and coverage of the research questions. To check the published results, run `python scripts/verify_release.py`. For a full source rebuild and a new execution of all three notebooks, run `python scripts/verify_release.py --from-source --notebooks` from a fresh checkout.
+
+## Crime and spending correlations
+
+Annual growth in the [supplementary spending pairs](../output/tables/fig3_pairs.csv) is 100 times the difference in natural logarithms of consecutive annual values. These values approximate percentage growth. The [same-year and next-year estimates](../output/tables/associations.csv) are Pearson correlations.
+
+The estimated **next-year** association for a 1% difference in the spending growth factor was a **0.07% lower** violent-rate growth factor. The approximate 95% interval for that regression slope ran from **0.95% lower to 0.83% higher**. We used HC3 standard errors, which allow the variability of the errors to differ across observations, with a small-sample *t* reference. An alternative interval allowing one year of serial dependence ran from 0.65% lower to 0.52% higher. With 14 pairs, neither interval supports a precise claim of negligible impact.
+
+The same-year result is sensitive to timing. Dropping the 2022 spending-change pair weakens *r* from −0.71 to −0.34. Omitting 2020 and 2021 before forming differences gives −0.36 in the same year and +0.17 the next. The rank correlations on all eligible pairs are −0.57 and −0.06, respectively. The two-year-lag violent-crime correlation is +0.26 (13 pairs). Using Alberta CPI gives −0.69 in the same year and −0.06 the next. No year was dropped from the main estimates. [Sensitivity checks](../output/tables/sensitivity.csv) · [Year-by-year omissions](../output/tables/omitted_years.csv)
+
+## Budget increases and subsequent crime declines
+
+This descriptive follow-up uses the recorded gross operating budget, separate from the original analysis of actual spending. Run `python scripts/budget_and_crime.py --write` to rebuild the annual comparison. The adjusted budget uses Edmonton CPI at 2025 prices and the EPS service population. For each increase ending in year t, compare the crime rate in t with t−1 and in t+1 with t. Both comparisons must be strict declines for a two-year fall. The last year has blank follow-up fields. Results describe overlapping observations.

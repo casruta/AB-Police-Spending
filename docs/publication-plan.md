@@ -20,7 +20,7 @@ Use the existing [study PR #1](https://github.com/casruta/AB-Police-Spending/pul
 | --- | --- | --- |
 | Did policing dollars buy more per resident? | Spending and population, Table 1 and Figure 1 | [Financial reconciliation](../review/spending.md), [price basis and staffing](../review/prices-and-personnel.md) |
 | Which offences account for the change in violence? What happened to nonviolent crime? | Violent and nonviolent crime, Figure 2 and Table 1 | [Disjoint violent offence groups](../data/clean/crime_violent_composition.csv), [service totals](../data/clean/crime_service_year.csv) |
-| Did spending growth coincide with lower violent-crime growth or precede a slowdown? | Same-year and next-year correlations, Table 2 and Figure 3. Growth after a rise, Table 3. | [Paired observations](../output/tables/fig3_pairs.csv), [prior-rise cases](../output/tables/prior_rising_crime.csv), [independent audit](../review/independent-audit.md) |
+| Did spending growth coincide with lower violent-crime growth or precede a slowdown? | Violent crime after a police budget increase, Table 2 and Figure 3. Growth after a rise, Table 3. | [Paired observations](../output/tables/fig3_pairs.csv), [prior-rise cases](../output/tables/prior_rising_crime.csv), [independent audit](../review/independent-audit.md) |
 | Did Calgary and Alberta show the same pattern? | Calgary and Alberta comparisons, Table 4 | [Calgary](../review/comparison.md), [Alberta series definitions](sources.md) |
 | What can be attributed to spending? | Evidence from other studies and limits of the annual records | [Scholarly review](../review/literature.md), [local comparison and identification](../review/context.md) |
 
