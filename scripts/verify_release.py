@@ -108,16 +108,17 @@ def main():
             run(built, "ensure_source_files.py")
             for script in CLEAN:
                 run(built, script)
-        for script in ["test_crime.py", "analyse.py", "trajectory_checks.py", "figures.py"]:
+        for script in ["test_crime.py", "analyse.py", "trajectory_checks.py"]:
             run(built, script)
+        run(built, "budget_and_crime.py", "--write")
+        run(built, "report_tables.py")
+        run(built, "figures.py")
         if full:
             run(built, "analyze_peer.py")
             run(built, "audit_headlines.py")
         run(built, "verify_peer.py")
         if args.notebooks:
             run(built, "make_notebooks.py", "--in-process")
-        run(built, "budget_and_crime.py", "--write")
-        run(built, "report_tables.py")
         run(built, "report_tables.py", "--check")
         if args.notebooks:
             run(built, "validate_deliverables.py")
@@ -125,7 +126,7 @@ def main():
         figure_files(built)
         compare_charts(ROOT, built)
         print(f"Release checks passed. All {files} clean and result CSVs agreed with the release copy. "
-              "All six chart exports matched at reading scale.", flush=True)
+              f"All {2 * len(FIGURES)} chart exports matched at reading scale.", flush=True)
         if full:
             print("Rebuilt the clean inputs from the pinned source vintage and reran the independent estimates.")
         if args.notebooks:

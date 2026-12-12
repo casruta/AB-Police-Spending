@@ -82,7 +82,8 @@ x = viol[viol.city.eq("Edmonton") & viol.year.isin([2019,2025])].pivot(index="vi
 x["change"] = x[2025] - x[2019]
 print(x.sort_values("change",ascending=False).round(2).to_string())"""),
 md("### Figures and their data\n\nThe lines compare crime rates and spending with their 2019 levels. By 2025, violent crime was higher, while real spending per resident and nonviolent crime were lower. The bars show that level 1 and level 2 assaults made the largest positive contributions among the individually named offences. Download the [trend data](../output/tables/fig1_trends.csv) and [offence data](../output/tables/fig2_violence_mix.csv)."),
-code("""chart("01-edmonton-trends.png", "Indexed lines show Edmonton’s violent crime, nonviolent crime and real police spending per person from 2010 through 2025.")
+code("""chart("00-spending.png", "Spending increased overall but fell per resident after inflation, as did the number of officers per resident.")
+chart("01-edmonton-trends.png", "Percentage changes since 2019 show Edmonton’s violent crime, nonviolent crime and real police spending per person from 2010 through 2025.")
 chart("02-violence-mix.png", "Rate changes by offence group show which categories contributed to the 2019–2025 change in Edmonton’s total violent crime.")""")],
 '03-associations-and-slowdowns':[
 md("# 3 · Does spending growth precede a change in violence?\n\nOverall violent crime is the primary outcome. Nonviolent crime is the parallel comparison. Robbery is one example within violent crime. Calculations are descriptive."),
@@ -101,10 +102,16 @@ md("### Check major assumptions\n\nDrop entire raw years before forming differen
 code("""print(s.query("series==@BASE and outcome=='violent' and variant in ['omit pandemic','province CPI','before 2020']").loc[:,["variant","timing","n","pearson_r"]].round(3).to_string(index=False))
 print(a.query("outcome=='violent' and timing in ['same year','next year']").loc[:,["series","timing","n","pearson_r","spearman_rho"]].round(3).to_string(index=False))
 print(pd.read_csv(tables/"omitted_years.csv").query("series==@BASE and outcome=='violent'").groupby("timing").pearson_r.agg(["min","max"]).round(3).to_string())"""),
-md("### Violent crime after a budget increase\n\nEach bar counts budget increases with a decline in both years, just one year or neither year. The first year is the budget year. [Year-by-year observations](../output/tables/budget_and_crime_by_year.csv)."),
-code("""from figures import render
+md("### Violent crime after a budget increase\n\nEach row compares the violent-crime rate before a budget increase with the rate in the budget year and the year after it. The net change compares the final rate with the starting rate. The first year is the budget year. [Year-by-year observations](../output/tables/budget_and_crime_by_year.csv)."),
+code("""run("budget_and_crime.py", "--write")
+display(pd.read_csv(tables / "increase_outcomes.csv"))
+from figures import render
 render()
 chart("03-crime-after-budget-increases.png", "The violent-crime rate fell in both years after four of thirteen Edmonton police budget increases.")"""),
+md("### Timing, slowdowns and comparison cities\n\nEach dot represents a spending year. The following-year comparison ends in 2024. Check the [annual pairs](../output/tables/fig3_pairs.csv), [six episodes](../output/tables/readme_3_slowdowns.csv) and [city figures](../output/tables/readme_4_geographies.csv)."),
+code("""chart("04-spending-and-violence.png", "The same-year association weakens without 2022. The following-year relationship is nearly flat.")
+chart("05-slowdowns.png", "The rate fell in two of three cases in each spending group.")
+chart("06-city-comparison.png", "Real spending per resident fell in both cities while their violent-crime rates diverged.")"""),
 md("### Attribution\n\nNo untreated comparison, spending cut-off or quasi-random rollout suitable for a citywide spending effect was established. See the report's identification assessment. The notebook estimates no number of crimes caused or prevented.")]
 }
 def execute_in_process(nb):
