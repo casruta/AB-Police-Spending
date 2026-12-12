@@ -13,16 +13,20 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 FIGURES = [
+    ("00-spending.png", "fig0_spending.csv"),
     ("01-edmonton-trends.png", "fig1_trends.csv"),
     ("02-violence-mix.png", "fig2_violence_mix.csv"),
     ("03-crime-after-budget-increases.png", "budget_and_crime_by_year.csv"),
+    ("04-spending-and-violence.png", "fig3_pairs.csv"),
+    ("05-slowdowns.png", "readme_3_slowdowns.csv"),
+    ("06-city-comparison.png", "readme_4_geographies.csv"),
 ]
 TABLES = ["readme_1_endpoints.csv", "readme_2_budget_declines.csv",
           "readme_3_slowdowns.csv", "readme_4_geographies.csv"]
 NOTEBOOKS = {
     "01-source-cleaning.ipynb": [],
-    "02-levels-and-offences.ipynb": [item[0] for item in FIGURES[:2]],
-    "03-associations-and-slowdowns.ipynb": [FIGURES[2][0]],
+    "02-levels-and-offences.ipynb": [name for name, _ in FIGURES[:3]],
+    "03-associations-and-slowdowns.ipynb": [name for name, _ in FIGURES[3:]],
 }
 LINK = re.compile(r"\]\(([^)\s]+)\)")
 
@@ -59,7 +63,7 @@ def markdown_inventory(body):
               if (m := re.fullmatch(r"!\[([^\]]+)\]\(([^)]+)\)", b.strip()))]
     tables = [i for i, b in enumerate(blocks) if b.lstrip().startswith("|")]
     require((len(images), len(tables)) == (len(FIGURES), len(TABLES)),
-            "The README must include the three result figures and four tables.")
+            f"The README must include {len(FIGURES)} result figures and {len(TABLES)} tables.")
     for no, ((i, match), (name, data)) in enumerate(zip(images, FIGURES), 1):
         alt, src = match.groups()
         require(src == f"figures/{name}" and len(alt.split()) >= 6, f"Figure {no} path or alt text")
@@ -72,8 +76,11 @@ def markdown_inventory(body):
         source_note(blocks[i + 1], data)
     require(len(re.findall(r"^# ", body, re.M)) == 1, "Expected a single report title")
     headings = re.findall(r"^## (.+)$", body, re.M)
-    for title in ("Abstract", "Executive summary", "Research questions and measures", "Sources and replication"):
+    for title in ("Abstract", "Executive summary", "How to read the numbers", "Sources and replication"):
         require(title in headings, f"Missing report section: {title}")
+    questions = re.findall(r"^## (\d+)\. .+\?$", body, re.M)
+    require(questions == [str(i) for i in range(1, len(FIGURES) + 1)],
+            "Expected seven numbered research questions in order")
     return headings
 
 
@@ -200,7 +207,7 @@ def check():
     pdf = (ROOT / "output/edmonton-police-spending.pdf").read_bytes()
     require(pdf.startswith(b"%PDF-") and pdf.rstrip().endswith(b"%%EOF"), "Incomplete PDF")
     print(f"Checked {len(p)} annual rows, {len(a)} timing estimates, the two slowdown groups, "
-          f"{links} document links, 3 saved figures in 2 palettes and {n_cells} executed notebook cells.")
+          f"{links} document links, {len(FIGURES)} saved figures in 2 palettes and {n_cells} executed notebook cells.")
 
 
 if __name__ == "__main__":

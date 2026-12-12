@@ -8,6 +8,8 @@ Run commands from the project root. The reference environment used Python 3.12.1
 python -m pip install -r requirements.txt
 python scripts/analyse.py
 python scripts/trajectory_checks.py
+python scripts/budget_and_crime.py --write
+python scripts/report_tables.py
 python scripts/figures.py
 python scripts/analyze_peer.py
 python scripts/verify_peer.py
@@ -38,6 +40,8 @@ python scripts/clean_province_contract.py
 python scripts/test_crime.py
 python scripts/analyse.py
 python scripts/trajectory_checks.py
+python scripts/budget_and_crime.py --write
+python scripts/report_tables.py
 python scripts/figures.py
 python scripts/analyze_peer.py
 python scripts/verify_peer.py
@@ -52,7 +56,7 @@ For independent acquisition of the municipal records see [finance](../review/spe
 - In `associations.csv`, the year list refers to the **spending-change end year**. A following-year pair matches growth ending in year t to crime growth ending in t + 1. For levels, the same list contains the observed calendar years. The acceleration comparison uses the next minus current ordinary growth rates in percentage points.
 - `slope_per1pct` in the change models is 100 × [(1.01)^slope − 1]. It compares the fitted crime-rate growth factors under a 1% difference in annual spending growth factor. HC3 and one-lag HAC are approximate model intervals, not causal bounds. Serial correlation, multiple related analyses and short series limit precision. Use the one-lag HAC check chiefly on Edmonton's fully consecutive main sample.
 - `omitted_years.csv` omits one underlying calendar year and removes every affected difference. Columns labelled `loo_r` in model outputs omit a single usable pair. `additional_checks.csv` documents influential pairs, reverse ordering and fiscal-year alignment.
-- The three charts in `figures/` use the GitHub Dark preset. Their counterparts in `figures/print/` use an opaque white page. Each chart's plotted values are available under `output/tables/fig*.csv`. Each displayed table has its own `output/tables/readme_*.csv`.
+- The seven charts in `figures/` use the GitHub Dark preset. Their counterparts in `figures/print/` use an opaque white page. Each chart's plotted values are available in the CSV linked in its caption under `output/tables/`. Each displayed table has its own `output/tables/readme_*.csv`.
 - To regenerate the PDF and offline HTML, install Pandoc, Chromium and the packages in [requirements-render.txt](../requirements-render.txt). Run `python scripts/render_report.py --branch main --index index.html`. The PDF links to sources and to project files on the `main` branch.
 - The [publication and verification plan](publication-plan.md) gives the PR sequence and coverage of the research questions. To check the published results, run `python scripts/verify_release.py`. For a full source rebuild and a new execution of all three notebooks, run `python scripts/verify_release.py --from-source --notebooks` from a fresh checkout.
 
@@ -67,3 +71,12 @@ The same-year result is sensitive to timing. Dropping the 2022 spending-change p
 ## Budget increases and subsequent crime declines
 
 This descriptive follow-up uses the recorded gross operating budget, separate from the original analysis of actual spending. Run `python scripts/budget_and_crime.py --write` to rebuild the annual comparison. The adjusted budget uses Edmonton CPI at 2025 prices and the EPS service population. For each increase ending in year t, compare the crime rate in t with t−1 and in t+1 with t. Both comparisons must be strict declines for a two-year fall. The last year has blank follow-up fields. Results describe overlapping observations.
+
+
+## Reading the seven figures
+
+Figure numbers follow the questions. The file names of the original three charts are retained for existing links. Figure 2 uses the change from 2019 (the index minus 100). Figure 3 uses the 23 separately rounded offence rates, so their sum can differ slightly from the aggregate. For Figure 5, the solid fit uses all available pairs and the dashed fit omits the spending change ending in 2022. The shaded intervals use HC3 standard errors and a 95% pointwise t interval for the fitted mean. Neighbouring years may be dependent.
+
+The [outcome counts](../output/tables/increase_outcomes.csv) count at least one decline when either annual comparison falls. A lower endpoint compares t+1 directly with t−1. An increase in actual real per-resident spending uses the same tests as a budget increase, with its own eligible years. These overlapping comparisons are descriptive additions to the original protocol.
+
+The [benchmarks](../output/tables/eps_benchmarks.csv) apply the unrounded 2019 real expense and sworn officer ratios to the 2025 EPS population, then subtract actual 2025 levels. The staffing difference is rounded to the nearest officer. The personnel share divides the change in personnel costs by the change in gross operating expense, using both years from the 2025 EPS annual report. All calculations use the existing source vintage.

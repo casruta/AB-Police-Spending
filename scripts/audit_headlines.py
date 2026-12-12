@@ -37,6 +37,44 @@ def model(x,y):
 def relat(curr,prev):return (curr/prev-1)*100
 def labels(growth,next_g):
     return 'outright fall' if next_g<0 else 'flat next year' if next_g==0 else 'slower rise' if next_g<growth else 'same growth' if next_g==growth else 'faster growth'
+def audit_resources(vals):
+    staff = {int(r['REF_DATE']): int(r['VALUE']) for r in table('data/raw/context_staff_rows.csv')
+             if r['VECTOR'] == 'v65812558' and r['REF_DATE'] in ('2019', '2025')}
+    budget, personnel = {}, {}
+    for r in table('data/raw/spending/eps_fiscal_cells.csv'):
+        if r['source_id'] not in ('cska2022', 'eps2022', 'eps2024', 'eps2025'):
+            continue
+        if r['measure'] == 'gross' and r['status'] == 'budget':
+            budget[int(r['year'])] = int(r['original_text'].replace(',', '')) * int(r['unit_multiplier'])
+        if r['source_id'] == 'eps2025' and r['measure'] == 'personnel' and r['status'] == 'actual':
+            personnel[int(r['year'])] = int(r['original_text'].replace(',', '')) * int(r['unit_multiplier'])
+
+    resources, = table('output/tables/eps_benchmarks.csv')
+    officers = staff[2019] * vals[2025]['pop'] / vals[2019]['pop']
+    spending = round(vals[2019]['rpc'] * vals[2025]['pop'])
+    gross_change = vals[2025]['cash'] - vals[2024]['cash']
+    personnel_change = personnel[2025] - personnel[2024]
+    approx(resources['officers_2025_at_2019_ratio'], officers, 1e-6)
+    assert int(resources['additional_officers_nearest']) == round(officers) - staff[2025]
+    assert int(resources['expense_2025_at_2019_real_pc_cad']) == spending
+    assert int(resources['additional_expense_cad']) == spending - vals[2025]['cash']
+    assert int(resources['gross_increase_2024_2025_cad']) == gross_change
+    assert int(resources['personnel_increase_2024_2025_cad']) == personnel_change
+    approx(resources['personnel_share_of_increase_pct'], 100 * personnel_change / gross_change, 1e-6)
+
+    outcomes = {r['increase_indicator']: r for r in table('output/tables/increase_outcomes.csv')}
+    actual = {y: v['rpc'] for y, v in vals.items()}
+    for key, exposure in [('budget_rose', budget), ('real_actual_per_resident_rose', actual)]:
+        years = [y for y in range(2011, 2025) if exposure[y] > exposure[y-1]]
+        same = {y for y in years if vals[y]['violent'] < vals[y-1]['violent']}
+        following = {y for y in years if vals[y+1]['violent'] < vals[y]['violent']}
+        lower = {y for y in years if vals[y+1]['violent'] < vals[y-1]['violent']}
+        for field, dates in [('increases_with_followup', years), ('fell_same', same),
+                             ('fell_next', following), ('fell_both', same & following),
+                             ('fell_at_least_once', same | following), ('finished_lower', lower)]:
+            assert int(outcomes[key][field]) == len(dates), (key, field, dates)
+
+
 def main():
     city='Edmonton, Alberta, municipal [48033]'; pair=defaultdict(dict)
     with gzip.open(ROOT/'data/raw/crime/ucr_extract.csv.gz','rt',encoding='utf-8-sig') as f:
@@ -63,6 +101,7 @@ def main():
         if s==requested:vals[y]['cash']=money
         elif s in ['epc2019q4','epc2020q4']:alternate[y]=money
     for y,v in vals.items():v['rpc']=v['cash']*city_cpi[2025]/city_cpi[y]/v['pop']
+    audit_resources(vals)
     check={(r['outcome'],r['timing']):r for r in table('output/tables/associations.csv') if r['series']=='Edmonton EPS'}
     for a,b in ((2010,2025),(2019,2025)):
         actual=relat(vals[b]['rpc'],vals[a]['rpc'])
@@ -102,12 +141,25 @@ def main():
         y=int(r['year'])
         for a,b in [('real_pc','rpc'),('violent_rate','violent'),('nonviolent_rate','nonviolent')]:
             approx(r[a],100*vals[y][b]/vals[2019][b])
+            approx(r[a + '_change_pct'], relat(vals[y][b], vals[2019][b]))
     for r in table('output/tables/fig3_pairs.csv'):
         y=int(r['end_year_spending']);approx(r['spending_log_change_100'],100*diff('rpc',y))
         approx(r['same_year_violent_log_change_100'],100*diff('violent',y))
         if y<2025:approx(r['next_year_violent_log_change_100'],100*diff('violent',y+1))
     bars=table('output/tables/fig2_violence_mix.csv')
-    approx(sum(float(b['change']) for b in bars),vals[2025]['violent']-vals[2019]['violent'])
+    codes = {int(r['ucr_code']) for r in bars}
+    assert len(codes) == len(bars) == 23
+    # Counts reconcile exactly. The published rates are individually rounded,
+    # so their changes sum to 92.86 while the published total rises by 92.88.
+    for year in (2019, 2025):
+        assert sum(pair[year, code]['Number'] for code in codes) == pair[year, 100]['Number']
+    for row in bars:
+        code = int(row['ucr_code'])
+        before = pair[2019, code]['Rate']
+        after = pair[2025, code]['Rate']
+        approx(row['rate_2019'], before)
+        approx(row['rate_2025'], after)
+        approx(row['change'], after - before)
     # Directly verify the province's functional expenses and labelled cash grants.
     with zipfile.ZipFile(ROOT/'data/raw/province/statcan_10100005_20261126.zip') as z:
         with io.TextIOWrapper(z.open('10100005.csv'),encoding='utf-8-sig') as f:
