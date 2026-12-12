@@ -7,7 +7,15 @@
 
 ## Abstract
 
-Edmonton’s police-reported violent-crime rate fell in both the budget year and the following year after four of 13 increases in the gross police operating budget. A separate analysis of actual spending from 2010 to 2025 found that faster growth in inflation-adjusted spending per resident tended to coincide with slower violent-crime growth that year (correlation −0.71 across 15 annual changes). The following-year correlation was −0.05 across 14 pairs. Omitting the unusually large 2022 change weakened the same-year correlation to −0.34. The annual records show when spending and crime moved together. They cannot tell us how much violent crime a spending increase caused or prevented. [Annual estimates](output/tables/associations.csv) · [Sensitivity checks](output/tables/additional_checks.csv)
+Using annual records from 2010 to 2025, we compared Edmonton’s police budgets and actual spending with police-reported crime rates.
+
+- The violent-crime rate fell in both the budget year and the following year after **4 of 13** increases in the gross police operating budget with two years of crime data. [Budget and crime counts](output/tables/readme_2_budget_declines.csv)
+- Actual gross police operating spending rose **35.0% in current dollars** from 2019 to 2025, while inflation-adjusted spending per resident fell **6.3%**, from $524.63 to $491.58 in 2025 dollars. [Spending and crime rates](output/tables/readme_1_endpoints.csv)
+- From 2019 to 2025, police-reported violent incidents per 100,000 residents rose **7.2%**, and nonviolent incidents per 100,000 residents fell **27.9%**. [Spending and crime rates](output/tables/readme_1_endpoints.csv)
+- Faster growth in inflation-adjusted spending per resident coincided with slower violent-crime rate growth that year (**r = −0.71**, 15 annual changes). Excluding 2022 weakened the correlation to **−0.34**. [Annual estimates](output/tables/associations.csv) · [Sensitivity checks](output/tables/additional_checks.csv)
+- Growth in inflation-adjusted spending per resident showed little correlation with violent-crime rate growth the following year (**r = −0.05**, 14 pairs). [Annual estimates](output/tables/associations.csv)
+
+The annual records show when spending and crime moved together. They cannot tell us how much violent crime a spending increase caused or prevented.
 
 ## Executive summary
 
